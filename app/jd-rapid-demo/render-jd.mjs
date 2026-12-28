@@ -14,14 +14,13 @@ function router(initial,emit){
  let remaining=48000000,count=0;
  return async route=>{
   try{
-   const req=route.request(),u=publicUrl(req.url());
+   const req=route.request();
+   let u=publicUrl(req.url());
    if(initial&&req.resourceType()==='document'&&u.href===initial.url){
     const body=initial.html;initial=null;
     return await route.fulfill({contentType:'text/html; charset=utf-8',body});
    }
    if(++count>260||remaining<=0||!['GET','HEAD'].includes(req.method())||['media','font'].includes(req.resourceType()))return await route.abort();
-   const {address}=await lookup(u.hostname,{family:4});
-   if(!allowed(address))return await route.abort();
    const h=req.headers();
    const headers={'user-agent':h['user-agent']||'JD-Lens','accept':h.accept||'*/*','accept-encoding':'identity','accept-language':'ko-KR,ko;q=0.9'};
    for(const k of ['referer','origin','rsc','next-router-state-tree'])if(h[k])headers[k]=h[k];
@@ -30,16 +29,25 @@ function router(initial,emit){
      headers.referer='https://www.saramin.co.kr/';
      headers['user-agent']='JD-Lens/1.0';
    }
-   const fetchOnce=()=>new Promise((ok,fail)=>(u.protocol==='https:'?https:http).get(u,{
-    headers,agent:false,family:4,lookup:(_,o,cb)=>cb(null,address,4),signal:AbortSignal.timeout(req.resourceType()==='script'?4000:10000)
-   },ok).on('error',fail));
    let res;
-   for(let attempt=1;attempt<=3;attempt++){
-     try{res=await fetchOnce();break}
-     catch(e){
-       if(attempt===3||!initialPoster||req.resourceType()!=='image'||!['ECONNRESET','ETIMEDOUT','ABORT_ERR','EAI_AGAIN'].includes(e.code))throw e;
-       emit('render','공고 이미지 재요청 중 '+(attempt+1)+'/3');
+   for(let hop=0;hop<=3;hop++){
+     const {address}=await lookup(u.hostname,{family:4});
+     if(!allowed(address))return await route.abort();
+     const fetchOnce=()=>new Promise((ok,fail)=>(u.protocol==='https:'?https:http).get(u,{
+       headers,agent:false,family:4,lookup:(_,o,cb)=>cb(null,address,4),signal:AbortSignal.timeout(req.resourceType()==='script'?4000:10000)
+     },ok).on('error',fail));
+     for(let attempt=1;attempt<=3;attempt++){
+       try{res=await fetchOnce();break}
+       catch(e){
+         if(attempt===3||!initialPoster||req.resourceType()!=='image'||!['ECONNRESET','ETIMEDOUT','ABORT_ERR','EAI_AGAIN'].includes(e.code))throw e;
+         emit('render','공고 이미지 재요청 중 '+(attempt+1)+'/3');
+       }
      }
+     // Follow image redirects here so each hop uses the same public-IP checks.
+     if(req.resourceType()!=='image'||![301,302,303,307,308].includes(res.statusCode)||!res.headers.location)break;
+     res.destroy();
+     if(hop===3||++count>260)return await route.abort();
+     u=publicUrl(new URL(res.headers.location,u).href);
    }
    const chunks=[];let size=0;
    for await(const b of res){
@@ -75,7 +83,7 @@ async function recognize(shots,emit){
   return output;
  }finally{clearTimeout(timeout);await worker.terminate()}
 }
-export async function rendered(url,emit,initial){
+export async function rendered(url,emit,initial,{ocr=false}={}){
  const {chromium}=await import('playwright-core');
  const browser=await chromium.launch({headless:true,chromiumSandbox:true,
    channel:existsSync(chromium.executablePath())?undefined:'chrome',
@@ -102,17 +110,16 @@ export async function rendered(url,emit,initial){
   const texts=await Promise.all(frames.map(f=>f.locator('body').innerText({timeout:1300}).catch(()=>'')));
   const best=[...new Set(texts.filter(Boolean))].join('\n');
   emit('render',title.slice(0,65)+' · 프레임 '+frames.length+'개 · 업무 '+(best?.length||0)+'자');
+  if(!ocr)return [title,best].filter(Boolean).join('\n');
   const imageFrames=[];
   await Promise.all(frames.map(async f=>{
    const list=await f.locator('img').evaluateAll(all=>all.map((e,i)=>({i,w:e.naturalWidth,h:e.naturalHeight,visible:e.clientWidth>300})).filter(x=>x.visible&&x.w>=420&&x.h>=300)).catch(()=>[]);
    for(const img of list)imageFrames.push({...img,frame:f});
   }));
-  // 이미지형이면 본문 분량이 충분해도 인식 결과를 함께 쓴다.
-  if(enough(best)&&!initial?.poster&&!imageFrames.length)return title+'\n'+best;
-  title+='\n'+best;
   if(/로봇이 아닙니다|captcha|접근이 제한/i.test(texts[0]))throw Error();
   const images=imageFrames;
-  emit('ocr','이미지 '+images.length+'개 확인'+(enough(best)?' · 본문도 있음':' · 본문 부족')+' · 인식 시작');
+  if(!images.length)return '';
+  emit('ocr','공고 이미지 후보 '+images.length+'개 · 인식 시작');
   for(const {frame,i} of images.sort((a,b)=>b.h-a.h).slice(0,5)){
    const pieces=await frame.locator('img').nth(i).evaluate((img,max)=>{
     const w=Math.min(1400,img.naturalWidth),h=Math.round(w*img.naturalHeight/img.naturalWidth);
@@ -140,18 +147,10 @@ export async function rendered(url,emit,initial){
    shots.push(...pieces.map(x=>Buffer.from(x,'base64')));
    if(shots.length>=6)break;
   }
-  if(!shots.length){
-   const cdp=await context.newCDPSession(page);
-   const {cssContentSize}=await cdp.send('Page.getLayoutMetrics');
-   for(let y=0;y<cssContentSize.height&&shots.length<6;y+=1140){
-    const clip={x:0,y,width:1280,height:Math.min(1200,cssContentSize.height-y),scale:1};
-    const {data}=await cdp.send('Page.captureScreenshot',{format:'png',captureBeyondViewport:true,clip});
-    shots.push(Buffer.from(data,'base64'));
-   }
-  }
  }catch(e){if(!shots.length)throw e}finally{clearTimeout(timer);await browser.close()}
+ if(!shots.length)return '';
  const text=await recognize(shots,emit);
  const clean=text.replace(/[ \t]+/g,' ').trim();
  emit('ocr','인식 '+text.length+'자 · 본문 확인 필요');
- return [title,clean].filter(Boolean).join('\n').trim();
+ return clean;
 }

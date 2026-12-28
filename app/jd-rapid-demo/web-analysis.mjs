@@ -1,6 +1,7 @@
 import {mkdir,writeFile} from 'node:fs/promises';
 import {randomUUID} from 'node:crypto';
 import {solar} from './run.mjs';
+import {mappingDuties,unitShortlist} from './mapping-input.mjs';
 import {validateBlocks} from './block-mapping.mjs';
 import {fullCatalog,datasetVersion} from './ncs-units.mjs';
 
@@ -85,12 +86,16 @@ export async function analyze(source,text,manual,emit,referenceItems,extractOnly
      if(found.length!==1)warnings.push(roleId+'번 · 세분류 '+name+(found.length?' 동명 후보 병기':' 목록에 없음'));
      return found;
    }))];
+   const keys=[...new Set((r.sources||[]).map(normalizeSourceKey))];
+   for(const key of keys)if(!doc.cells.has(key))warnings.push(roleId+'번 · 원문 번호 오류 '+key);
+   const duties=referenceItems
+     ?keys.flatMap(key=>(doc.cells.get(key)||'').split(/(?<=\s)(?=[ㆍ•▪])/u).map(quote=>({key,quote:quote.trim()})).filter(item=>item.quote))
+     :mappingDuties(doc.cells,keys,{singleRole:first.roles.length===1,roleName:r.name||''});
    const extra=new Set();
-   for(const key of new Set((r.sources||[]).map(normalizeSourceKey))){
-     const text=doc.cells.get(key);
-     if(!text)continue;
-     const [best]=suggestions(text,codes);
-     if(best&&!codes.includes(best))extra.add(best);
+   const candidateTexts=referenceItems?keys.map(key=>doc.cells.get(key)).filter(Boolean):duties.map(duty=>duty.quote);
+   for(const quote of candidateTexts){
+     const [best]=suggestions(quote,codes);
+     if(best&&!codes.includes(best)&&(referenceItems||codes.some(code=>code.slice(0,4)===best.slice(0,4))))extra.add(best);
    }
    codes.push(...[...extra].slice(0,6));
    const valid=codes.filter(x=>catalog.has(x));
@@ -103,25 +108,28 @@ export async function analyze(source,text,manual,emit,referenceItems,extractOnly
      })};
    }
    const role={roleId,team:String(r.team||''),name:String(r.name||''),location:String(r.location||''),requirements:String(r.requirements||''),codes:valid};
-   for(const key of new Set((r.sources||[]).map(normalizeSourceKey))){
-     const quote=doc.cells.get(key);
-     if(!quote){warnings.push(roleId+'번 · 원문 번호 오류 '+key);continue}
-     for(const part of quote.split(/(?<=\s)(?=[ㆍ•▪])/u).map(x=>x.trim()).filter(Boolean)){
-       tasks.push({roleId,blockId:tasks.length+1,sourceId:key,quote:part,task:role.name,codes:valid});
-     }
+   const units=valid.flatMap(code=>catalog.get(code).units);
+   for(const {key,quote} of duties){
+     const task={roleId,blockId:tasks.length+1,sourceId:key,quote,task:role.name,codes:valid};
+     if(!referenceItems)task.unitIds=unitShortlist(quote,units);
+     tasks.push(task);
    }
    if(!tasks.some(t=>t.roleId===roleId))warnings.push(roleId+'번 · 업무 근거 없음');
    return role;
  });
  emit('split',roles.length+'개 직무 · '+tasks.length+'개 업무 블록');
- if(!tasks.length)throw Error('No grounded tasks');
+ if(referenceItems&&!tasks.length)throw Error('No grounded tasks');
+ const unitsByBlock=tasks.map(({blockId,quote,unitIds})=>({
+   blockKey:'B'+blockId,quote,candidates:unitIds?.map(id=>[pool.get(id).name,id])
+ }));
+ const shortlisted=new Set(tasks.flatMap(task=>task.unitIds||[]));
  await save('candidates',{roles,tasks,groups,warnings});
- emit('ncs',Object.keys(groups).length+'개 세분류 · '+pool.size+'개 단위');
- emit('solar','2/3 · 활동별 의미 비교 중');
- const second=await call('mapping',referenceItems?match+' 업무 외에 자격 및 우대사항도 항목별 역량으로 비교한다. 일반 태도나 단순 협업 등 구체적 역량 근거가 부족하면 미배정한다.':match,
-   {source:referenceItems?referenceItems:doc.source,roles,catalog:groups,
-    blocks:tasks.map(({blockId,...task})=>({blockKey:'B'+blockId,...task}))},
-   mappingResponseFormat(tasks,groups));
+ emit('ncs',referenceItems?Object.keys(groups).length+'개 세분류 · '+pool.size+'개 단위':shortlisted.size+'개 후보 능력단위');
+ emit('solar',tasks.length?'2/3 · 활동별 의미 비교 중':'담당 업무 근거 없음 · 매핑 건너뜀');
+ const second=tasks.length?await call('mapping',referenceItems?match+' 업무 외에 자격 및 우대사항도 항목별 역량으로 비교한다. 일반 태도나 단순 협업 등 구체적 역량 근거가 부족하면 미배정한다.':
+   common+'각 blocks 항목의 quote에서 실제로 수행하는 활동과 대상에 맞는 능력단위만 해당 항목의 candidates에서 선택한다. 각 후보는 [능력단위명, 버전 포함 분류번호]다. 직함이나 키워드만으로는 배정하지 않는다. 블록마다 최대 2개만 반환한다. 가장 적합한 단위 하나를 우선하고, 별개 활동이 명시된 경우에만 두 번째 단위를 추가한다. 적합한 단위가 없으면 빈 배열을 반환한다. 모든 blockKey를 byBlock에 한 번씩 반환하고 후보의 두 번째 값인 분류번호만 복사한다. {"byBlock":{"B1":[]}}',
+   referenceItems?{source:referenceItems,roles,catalog:groups,blocks:tasks.map(({blockId,...task})=>({blockKey:'B'+blockId,...task}))}:{blocks:unitsByBlock},
+   mappingResponseFormat(tasks,groups)):{byBlock:{}};
  const blocks=resolveUnitCodes(second,tasks,groups,warnings);
  const rows=blocks.flatMap(b=>{
    const {roleId,blockId,task,quote}=b;
@@ -139,7 +147,7 @@ export async function analyze(source,text,manual,emit,referenceItems,extractOnly
    role.review=checks.length===1?checks[0]:{verdict:'검토 필요',reason:'검수 응답 누락 또는 중복'};
  }
  const tokens=usage(ctx.requests);
- const report={requests:ctx.requests,tokens,source,manual,version:datasetVersion,model:ctx.model,title:String(first.title),meta:roles.length+'개 모집 직무 · Solar 3회',summary:String(first.summary),roles,blocks,rows,warnings,audit,note:'AI 분석 초안 · 검수 의견은 자동 반영하지 않습니다. 공식 NCS 매핑 검증 및 정확도 측정은 별도입니다.'};
+ const report={requests:ctx.requests,tokens,source,manual,version:datasetVersion,model:ctx.model,title:String(first.title),meta:roles.length+'개 모집 직무 · Solar '+ctx.calls+'회',summary:String(first.summary),roles,blocks,rows,warnings,audit,note:'AI 분석 초안 · 검수 의견은 자동 반영하지 않습니다. 공식 NCS 매핑 검증 및 정확도 측정은 별도입니다.'};
  await save('analysis',report);
  emit('review','검수 완료 · '+(tokens.total??'사용량 미보고')+' 토큰');
  return report;
@@ -162,10 +170,10 @@ function closedObject(properties){
 export function mappingResponseFormat(tasks,groups){
  const definitions={},properties={};
  for(const task of tasks){
-   const key='role'+task.roleId;
+   const key=task.unitIds?'block'+task.blockId:'role'+task.roleId;
    if(!definitions[key]){
-     const ids=[...new Set(task.codes.flatMap(code=>groups[code].units.map(([,id])=>id)))];
-     definitions[key]=ids.length?{type:'array',items:{type:'string',enum:ids}}:{type:'array',items:{type:'string'},maxItems:0};
+     const ids=task.unitIds??[...new Set(task.codes.flatMap(code=>groups[code].units.map(([,id])=>id)))];
+     definitions[key]=ids.length?{type:'array',items:{type:'string',enum:ids},...(task.unitIds?{maxItems:2}:{})}:{type:'array',items:{type:'string'},maxItems:0};
    }
    properties['B'+task.blockId]={$ref:'#/$defs/'+key};
  }
@@ -182,14 +190,16 @@ export function resolveUnitCodes(response,tasks,groups,warnings){
  return tasks.map(task=>{
    const key='B'+task.blockId;
    const allowed=new Map(task.codes.flatMap(code=>catalog.get(code).units.map(unit=>[unit.id,unit])));
+   const shortlisted=task.unitIds?new Set(task.unitIds):null;
    const issues=[], mappings=[];
    const codes=byBlock[key];
    const seen=new Set();
    if(!Array.isArray(codes))issues.push('블록 응답 누락 또는 형식 오류');
    else for(const id of codes){
      const unit=allowed.get(id);
-     if(!unit){issues.push('후보 외 분류번호 · '+id);continue;}
+     if(!unit||(shortlisted&&!shortlisted.has(id))){issues.push('후보 외 분류번호 · '+id);continue;}
      if(seen.has(id)){issues.push('능력단위 중복');continue;}
+     if(shortlisted&&mappings.length>=2){issues.push('블록당 최대 2개 연결');break;}
      seen.add(id);
      mappings.push({id,unit:unit.name,classification:id.slice(0,8),occupation:unit.occupation,
        evidence:task.quote,activity:task.quote,fit:'부분',reason:'Solar가 이 업무 블록에 연결한 공식 능력단위'});

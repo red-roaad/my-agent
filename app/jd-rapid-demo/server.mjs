@@ -9,7 +9,8 @@ const host='127.0.0.1:'+port, origin='http://'+host;
 const pages={'/':['index.html','text/html'],'/example':['example.json','application/json']};
 let busy=false,posterCache;
 import {extract,publicUrl} from './public-jd.mjs';
-import {enough,rendered} from './render-jd.mjs';
+import {rendered} from './render-jd.mjs';
+import {localDutyStatus,mergePreviewLines,previewDecision} from './preview-duty.mjs';
 createServer(async(req,res)=>{
  const stream=req.headers.accept==='application/x-ndjson';
  const emit=(step,message)=>{if(stream)res.write(JSON.stringify({step,message})+'\n')};
@@ -26,7 +27,7 @@ createServer(async(req,res)=>{
  try{
    let raw='';req.setEncoding('utf8');
    for await(const chunk of req){raw+=chunk;if(raw.length>600000)return send(413,{error:'본문을 60,000자 이내로 줄여 주세요.'})}
-   const {url,text,fromUrl,referenceItems,extractOnly}=JSON.parse(raw);
+   const {url,text,fromUrl,referenceItems,extractOnly,forceOcr}=JSON.parse(raw);
    if(evaluation && req.url==='/analyze' && extractOnly===true){
      if(typeof text!=='string'||!text.trim()||text.length>60000)return send(422,{error:'Invalid evaluation input'});
      return send(200,await analyze(null,text,true,emit,[],true));
@@ -44,13 +45,13 @@ createServer(async(req,res)=>{
    if(stream)res.writeHead(200,{'Content-Type':'application/x-ndjson; charset=utf-8','Cache-Control':'no-store'});
    if(req.url==='/preview'){
      if(!source)return send(422,{error:'공고 URL을 입력하세요.'});
-     if(posterCache?.url===source&&posterCache.until>Date.now()){
+     if(forceOcr!==true&&posterCache?.url===source&&posterCache.until>Date.now()){
        emit('html','같은 링크의 최근 OCR 결과 사용');
        emit('ocr','저장된 인식 본문 · '+posterCache.body.length+'자');
        return send(200,{body:posterCache.body});
      }
      emit('html','공개 HTML 확인 중');
-     let initial;
+     let initial,detailText=false;
      let body=await extract(source,page=>{initial=page}).catch(()=>'');
      const parsed=new URL(source);
      const rec=parsed.searchParams.get('rec_idx')?.replace(/\\$/,'')||parsed.pathname.match(/\/idx\/(\d+)/)?.[1];
@@ -64,7 +65,7 @@ createServer(async(req,res)=>{
        }
        if(detail&&(!detailPage?.html.match(/<img\b/i)||/<table\b/i.test(detailPage.html)&&detail.includes('|')||detail.length>400)){
          const title=initial?.html.match(/<title[^>]*>([^<]+)<\/title>/i)?.[1]||'';
-         body=(title+'\n'+detail).trim();initial=null;
+         body=(title+'\n'+detail).trim();initial=detailPage;detailText=true;
          emit('html','사람인 상세 본문 '+detail.length+'자');
        }else if(detailPage&&/<img\b/i.test(detailPage.html)){
          const title=initial?.html.match(/<title[^>]*>([^<]+)<\/title>/i)?.[1];
@@ -72,32 +73,31 @@ createServer(async(req,res)=>{
          emit('html','사람인 이미지형 상세 공고 확인');
        }
      }
-     emit('html',body.length+'자 · '+(enough(body)?'업무 본문 확인':'업무 정보 부족'));
-     const hasImgInHtml=initial?.html.match(/<img\b/i)?true:false;
-     if(initial?.poster||!enough(body)||initial?.html.includes('<iframe')||hasImgInHtml){
-       emit('render','Chromium 렌더링 중');
-       try{const extra=await rendered(source,emit,initial);body=initial?.poster?extra:[...new Set([body,extra].filter(Boolean))].join('\n')}
-       catch(e){emit('render',e.code==='ERR_MODULE_NOT_FOUND'?'선택 패키지 설치 필요':'자동 추출 중단');console.warn(e.name,e.code);if(initial?.poster)body=''}
+     body=mergePreviewLines(body);
+     emit('html','추출 본문 '+body.length+'자');
+     if(!forceOcr&&!initial?.poster&&!detailText&&!localDutyStatus(body)&&(!body||initial?.html.includes('<iframe')||body.length<80)){
+       emit('render','Chromium에서 텍스트 확인 중');
+       try{body=mergePreviewLines(body,await rendered(source,emit,initial))}
+       catch(e){emit('render',e.code==='ERR_MODULE_NOT_FOUND'?'선택 패키지 설치 필요':'자동 추출 중단')}
      }
-     if(!enough(body)||hasImgInHtml){
-       emit('ocr','이미지 존재 · 인식 진행');
-       try{
-         const extra=await rendered(source,emit,{...(initial||{}),url:source,poster:true});
-         if(enough(extra))body=initial?.poster?extra:[...new Set([body,extra].filter(Boolean))].join('\n');
-         else if(initial?.poster)body='';
-       }catch(e){emit('ocr',e.code==='ERR_MODULE_NOT_FOUND'?'선택 패키지 설치 필요':'이미지 인식 중단');console.warn(e.name,e.code)}
-     }
-     if(!enough(body)){
-       emit('ocr','본문 부족 · 화면 전체 캡처 후 재인식');
-       try{
-         const extra=await rendered(source,emit,{...(initial||{}),url:source,poster:true});
-         if(enough(extra))body=initial?.poster?extra:[...new Set([body,extra].filter(Boolean))].join('\n');
-         else if(initial?.poster)body='';
-       }catch(e){emit('ocr',e.code==='ERR_MODULE_NOT_FOUND'?'선택 패키지 설치 필요':'화면 캡처 재인식 중단');console.warn(e.name,e.code)}
-     }
+     const canJudge=Boolean(process.env.UPSTAGE_API_KEY)&&!forceOcr&&!initial?.poster&&Boolean(body)&&!localDutyStatus(body);
+     if(canJudge)emit('gate','추출된 담당 업무 확인 중');
+     const decision=await previewDecision(body,{poster:initial?.poster,forceOcr:forceOcr===true,canJudge});
+     if(canJudge)emit('gate',({sufficient:'담당 업무 확인',insufficient:'담당 업무 부족',uncertain:'판정 불확실'}[decision.status])
+       +(decision.inputTokens==null?'':' · 입력 '+decision.inputTokens+' 토큰'));
+     let ocrText='';
+     if(decision.status==='insufficient'){
+       emit('ocr','상세 공고 이미지 확인 중');
+       try{ocrText=await rendered(source,emit,initial,{ocr:true})}
+       catch(e){emit('ocr',e.code==='ERR_MODULE_NOT_FOUND'?'선택 패키지 설치 필요':'이미지 인식 중단')}
+       if(!ocrText)emit('ocr','추가로 인식된 본문 없음');
+     }else emit('ocr','자동 인식 건너뜀');
+     if(forceOcr===true&&typeof text==='string'&&text.trim())body=text.trim();
+     else if(initial?.poster)body=initial.heading||'';
+     body=mergePreviewLines(body,ocrText);
      if(!body)return send(422,{paste:true,error:'업무 내용을 자동으로 읽지 못했습니다. 원문에서 회사명과 주요 업무를 복사해 아래에 붙여넣어 주세요.'});
-     if(initial?.poster)posterCache={url:source,body,until:Date.now()+600000};
-     return send(200,{body});
+     if(initial?.poster&&ocrText&&forceOcr!==true)posterCache={url:source,body,until:Date.now()+600000};
+     return send(200,{body,canReadImage:decision.status==='uncertain'||(decision.status==='insufficient'&&!ocrText&&forceOcr!==true)});
    }
    const body=text;
    if(!body||!body.trim()||body.length>60000)return send(422,{paste:true,error:'본문을 확인할 수 없습니다. 공고 제목과 주요 업무를 60,000자 이내로 붙여넣어 주세요.'});

@@ -42,3 +42,25 @@ assert.equal(resolved[0].mappings[0].unit,prediction.unit);
 assert.equal(resolved[0].issues.length,1);
 assert.equal(resolved[1].status,'미배정');
 assert.equal(resolveUnitCodes({byBlock:{}},codeTasks,groups,[])[1].issues.length,1);
+
+const {sourceRows}=await import('./web-analysis.mjs');
+const {mappingDuties,unitShortlist}=await import('./mapping-input.mjs');
+const ocr=[
+ '담당업무',
+ '-클로벌 시장 및 소비자 트렌드 분석을 통한 상품 전략 및 연간 신제품 로드맵 수립',
+ 'ㅡ 시제포이 BME 서브 HIS! 5% Ol lI +13) XH2E 718)',
+ '-글로벌 시장 및 소비자 트렌드 분석을 통한 상품 전략 및 연간 신제품 로드맵 수립',
+ '- 협력사와 함께 제품 개발, 생산 및 품질 관리',
+ '자격요건 및 우대사항',
+ '- 관련 경력 5년 이상'
+].join('\n');
+const ocrCells=sourceRows(ocr).cells;
+assert.deepEqual(mappingDuties(ocrCells,[...ocrCells.keys()]).map(d=>d.key),['4.1','5.1']);
+const table=sourceRows('모집부문 | 주요업무 | 자격요건\n상품기획 | 시장·고객 분석 및 상품 판매전략 수립 | 상품기획 경험').cells;
+assert.deepEqual(mappingDuties(table,[...table.keys()]).map(d=>d.key),['2.2']);
+assert.deepEqual(unitShortlist('상품 판매전략 수립',[
+ {id:'unrelated',name:'위생 검사'},{id:'related',name:'상품 판매전략 수립'}
+]),['related']);
+const restricted={...codeTasks[0],unitIds:[]};
+assert.equal(mappingResponseFormat([restricted],groups).json_schema.schema.$defs.block1.maxItems,0);
+assert.equal(resolveUnitCodes({byBlock:{B1:[prediction.id]}},[restricted],groups,[])[0].mappings.length,0);

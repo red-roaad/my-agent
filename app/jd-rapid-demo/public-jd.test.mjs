@@ -12,3 +12,21 @@ console.log('URL and extraction checks passed');
 const {enough}=await import('./render-jd.mjs');
 assert.equal(enough('모집 부문 직무내용\nㆍ신규 기능 및 서비스 고도화 기획\nㆍ프로젝트 일정과 리소스 관리 및 개발팀과 소통\nㆍ기업 고객 요구사항 분석과 화면 기획\nㆍ개발 산출물과 품질 검수 총괄\n자격요건 및 우대사항'),true);
 assert.equal(enough('제목만 표시'),false);
+
+const {judgeDuties,localDutyStatus,mergePreviewLines,previewDecision}=await import('./preview-duty.mjs');
+const table='모집부문 | 주요업무 | 자격요건 및 우대사항\n상품기획 경력직 | 시장·고객·경쟁 분석을 통한 상품기획 및 상품성 검토 | 경력 7년';
+assert.equal(localDutyStatus(table),true);
+assert.equal(localDutyStatus(table+'\n서비스기획 경력직 |  | 경력 3년'),false);
+assert.equal(localDutyStatus('회사 소개\n신규 상품을 개발하고 판매 전략을 수립합니다.'),false);
+const unexpected=()=>assert.fail('판정 호출이 필요 없는 경로');
+assert.equal((await previewDecision(table,{canJudge:true},unexpected)).status,'sufficient');
+assert.equal((await previewDecision('이미지형 공고',{poster:true,canJudge:true},unexpected)).status,'insufficient');
+assert.equal((await previewDecision('회사 소개',{canJudge:true},async()=>({status:'insufficient'}))).status,'insufficient');
+assert.equal((await previewDecision('회사 소개',{canJudge:true},async()=>({status:'uncertain'}))).status,'uncertain');
+assert.equal((await judgeDuties('서비스 개편 업무',async()=>({status:'sufficient',evidence:[99]}))).status,'uncertain');
+assert.equal((await judgeDuties('서비스 개편 업무',async(_stage,_prompt,{lines},ctx)=>{
+ assert.equal(ctx.maxTokens,250);
+ assert.deepEqual(lines,[{line:1,text:'서비스 개편 업무'}]);
+ return {status:'sufficient',evidence:[1]};
+})).status,'sufficient');
+assert.equal(mergePreviewLines('업무   내용\n원문','업무 내용\n추가 인식'), '업무   내용\n원문\n추가 인식');

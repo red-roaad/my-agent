@@ -86,7 +86,7 @@ export async function solar(stage,sys,payload,ctx,responseFormat){
   let r;try{r=await fetch('https://api.upstage.ai/v1/chat/completions',{method:'POST',headers:{'Content-Type':'application/json','Authorization':`Bearer ${process.env.UPSTAGE_API_KEY}`},body:JSON.stringify({model:ctx.model,messages:[{role:'system',content:sys},{role:'user',content:JSON.stringify(payload)}],temperature:0,reasoning_effort:'none',max_tokens:ctx.maxTokens,stream:false,...(responseFormat?{response_format:responseFormat}:{})}),redirect:'error',signal:AbortSignal.timeout(Math.min(ctx.timeout,Math.ceil(remaining)))});}catch(e){ctx.requests.push({stage,error:errorText(e),ms:Math.round(performance.now()-started)});throw e;}
   if(!r.ok){ctx.requests.push({stage,http:r.status,ms:Math.round(performance.now()-started)});const e=Error(`Solar API HTTP ${r.status}`);e.httpStatus=r.status;throw e;}
   const data=await r.json();const choice=data.choices?.[0];ctx.requests.push({stage,http:r.status,model:data.model??null,finish_reason:choice?.finish_reason??null,usage:data.usage??null,ms:Math.round(performance.now()-started)});
-  const raw=choice?.message?.content;if(typeof raw==='string')await write(join(ctx.dir,`${stage}.raw.txt`),raw);
+  const raw=choice?.message?.content;if(ctx.dir&&typeof raw==='string')await write(join(ctx.dir,`${stage}.raw.txt`),raw);
   if(choice?.finish_reason!=='stop'||typeof raw!=='string')throw Error(`Solar output incomplete (${choice?.finish_reason??'unknown'})`);
   return parseJSON(raw);
 }
