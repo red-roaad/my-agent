@@ -1,0 +1,90 @@
+version: 0.2.0
+standard: NCS
+scope: 결과는 기존 능력단위요소와 KSA까지; 참조는 전체 NCS 및 수행준거·능력단위 수준 포함
+policy: ncs_first_with_custom_extension
+source_preservation:
+  - 고정된 JD 본문 및 원천 업무 원문을 보존한다.
+  - 복합 업무는 독립된 행동과 대상을 기준으로 분해하고 원천 ID에 연결한다.
+  - 원문에 없는 업무, 도구, 대상, 성과, 목적을 만들어내지 않는다.
+  - 의미가 동일한 경우에만 중복 업무를 통합하고 모든 원천 ID와 근거를 유지한다.
+  - 직무명만을 근거로 업무 또는 KSA를 추가하지 않는다.
+reference_data:
+  authority: 실제 조회한 공식 NCS 참조 데이터
+  execution_stage: STEP 1 로컬 참조 준비; STEP 2 원문 고정 및 LLM 전처리 후 STEP 3 호출 전에 업무 문장별 관련 후보 제공
+  snapshot_policy: 분석과 검수에 동일 버전 및 동일 후보/coverage 사용; 공식 원본과 자체 확장 분류 분리
+  local_lookup_policy: 전체 산업 대상 업무 문장별 다중 필드 텍스트 검색; 추가 LLM/임베딩 API 및 벡터 DB 없음
+  coverage_policy: 원문 인용 범위별 충분성은 시스템이 기록하며 모델이 임의로 승격하지 않음
+  failure_policy: 자료 없음 또는 조회 실패 시 unverified; 해당 업무에 NCS 공식 매핑을 주장하지 않음
+  acquisition_policy: GitHub 기본 내장; 실제 공식 출처·재배포 조건 확인 전 데이터 동봉 금지
+  version_required: true
+  identifiers: 분류 코드 및 버전, 능력단위 코드, 능력단위요소 식별자
+  code_generation: forbidden
+  retrieval_algorithm: 다중 필드 텍스트 검색 (명칭 일치 + 키워드 유사도); 가중치·토큰화·후보 수는 TBD
+  search_fields: [classification_name, unit_name, element_name, performance_criteria, ksa, keywords]
+  storage: reference/ncs/ 대분류별 계층형 JSON; 공식 자료와 자체 확장 분리
+  included_fields: [classification, unit, element, ksa, performance_criteria, unit_level]
+  manifest_fields: [dataset_version, source_version, source_url, retrieved_at, updated_at, checksum, license, coverage, compatible_schema_versions]
+  version_policy: 서비스/명세와 독립 버전; 검증 후 수동 갱신; 실행 중 고정; Git 이력으로 추적
+  candidate_policy: 업무별 후보 ID 연결 및 중복 레코드 제거; 검색 점수는 후보 선정에만 사용
+  context_policy: 관련 후보만 전달; 한도에 따라 잘린 범위는 미검증 처리
+  reference_only_fields: 수행준거와 능력단위 수준은 판단용이며 기업 요구사항으로 승격 금지
+  verification_policy: 동일 검색 후보 전체 비교 및 상태 적절성 검수; 검수 중 독립 재검색 없음
+  adequacy_threshold: TBD; 근거가 없는 충분성은 false로 기록
+  redistribution_license: TBD
+  failure_status: unverified
+mapping_policy:
+  - JD 원문의 행동, 대상, 목적 및 범위를 공식 후보 정의와 비교한다.
+  - 정확 일치를 먼저 판단한다. 일부만 공유하면 부분 일치로 분리한다.
+  - 충분한 후보 조회 후 적합 항목이 없는 경우에만 custom_task로 처리한다.
+  - 후보 조회가 불완전하거나 참조가 없으면 unverified로 처리한다.
+  - 원문 의미 자체를 파악할 수 없는 경우 unclassified로 처리한다.
+  - 동일 수준의 후보를 결정하기 어려운 경우 ambiguous로 처리한다.
+statuses:
+  exact_match:
+    taxonomy_source: ncs
+    normalized_name: 검증된 대표 NCS 능력단위요소 공식 명칭
+    ncs_mapping: 정확 일치 대표 1개; 추가 후보는 candidate로 보존 가능
+    accepted_match_kind: exact
+  partial_match:
+    taxonomy_source: custom
+    normalized_name: 원문 의미에 충실한 자체 명칭
+    ncs_mapping: 검증된 partial 매핑 1개 이상; 차이점 필수
+    accepted_match_kind: partial
+  custom_task:
+    taxonomy_source: custom
+    normalized_name: 원문 의미에 충실한 자체 명칭
+    ncs_mapping: 빈 배열
+    condition: 충분한 공식 후보 조회와 의미 비교 완료
+  ambiguous:
+    taxonomy_source: unresolved
+    normalized_name: 원문에 근거한 잠정 명칭 또는 null
+    ncs_mapping: 검증된 candidate 2개 이상
+  unclassified:
+    taxonomy_source: unresolved
+    normalized_name: 원문에 근거한 잠정 명칭 또는 null
+    ncs_mapping: 빈 배열
+  unverified:
+    taxonomy_source: unresolved
+    normalized_name: 원문에 근거한 잠정 명칭 또는 null
+    ncs_mapping: 빈 배열 (검증되지 않은 공식 코드 금지)
+custom_labels:
+  format: 행동과 대상을 포함한 간결한 업무 명사구
+  aliases: 의미가 동등한 검색용 표현만 저장; 유관 직무명과 상하위 개념은 별칭에서 제외
+  ncs_code: 생성 금지
+  canonical_global_id: TBD (v0.1 문서 내 task_id는 전역 분류 ID가 아님)
+  example: 고객 요구사항 분석
+ksa_policy:
+  allowed_types: [knowledge, skill, attitude]
+  origins:
+    jd_explicit:
+      inferred: false
+      evidence: JD 원문에 직접 명시된 항목
+    ncs_reference:
+      inferred: false
+      evidence: 실제 NCS 능력단위요소 KSA 레코드 및 관련 JD 업무 근거
+    llm_inferred:
+      inferred: true
+      evidence: 관련 JD 근거 및 추론 가능한 최소 의미
+  merge_policy: 명칭이 같아도 출처가 다르면 별도 항목으로 저장
+  requirement_policy: ncs_reference와 llm_inferred는 기업의 필수 요건으로 간주하지 않음
+  inference_scope: 명시된 수행 업무에서 직접 뒷받침할 수 있는 수준에 제한; 숙련도 및 업무 중요도 추정 금지

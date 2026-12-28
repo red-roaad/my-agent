@@ -1,0 +1,809 @@
+{
+  "13": {
+    "1301": {
+      "130101": {
+        "13010100": {
+          "name_20260427": "음식조리공통직무",
+          "occupation_definition": "음식조리 기본직무 (공통)는 조리작업에 기본적인 위생과 안전수칙을 이해하고 실행하며, 메뉴·구매·재료관리 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1301010001_21v1",
+              "name": "음식 위생관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "1301010002_21v1",
+              "name": "음식 안전관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "1301010003_21v1",
+              "name": "음식 메뉴관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1301010004_21v1",
+              "name": "음식 구매관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "1301010005_21v1",
+              "name": "음식 재료관리"
+            }
+          ]
+        },
+        "13010101": {
+          "name_20260427": "한식조리",
+          "occupation_definition": "한식조리는 조리사가 메뉴를 계획하고, 식재료를 구매, 관리, 손질하여 정해진 조리법에 의해 조리하며 식품위생과 조리기구, 조리 시설을 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "03",
+              "classification_number": "1301010103_21v4",
+              "name": "한식 면류조리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1301010104_21v4",
+              "name": "한식 국 · 탕조리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1301010106_21v4",
+              "name": "한식  찜 · 선조리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1301010109_21v4",
+              "name": "한식  구이조리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1301010111_21v4",
+              "name": "김치조리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1301010112_21v4",
+              "name": "음청류조리"
+            },
+            {
+              "code": "13",
+              "classification_number": "1301010113_21v4",
+              "name": "한과조리"
+            },
+            {
+              "code": "14",
+              "classification_number": "1301010114_21v4",
+              "name": "장아찌조리"
+            },
+            {
+              "code": "20",
+              "classification_number": "1301010120_21v4",
+              "name": "한식기초조리실무"
+            },
+            {
+              "code": "21",
+              "classification_number": "1301010121_21v4",
+              "name": "한식 밥조리"
+            },
+            {
+              "code": "22",
+              "classification_number": "1301010122_21v4",
+              "name": "한식 죽조리"
+            },
+            {
+              "code": "23",
+              "classification_number": "1301010123_21v4",
+              "name": "한식 찌개조리"
+            },
+            {
+              "code": "24",
+              "classification_number": "1301010124_21v4",
+              "name": "한식 전골조리"
+            },
+            {
+              "code": "25",
+              "classification_number": "1301010125_21v4",
+              "name": "한식 조림·초조리"
+            },
+            {
+              "code": "26",
+              "classification_number": "1301010126_21v4",
+              "name": "한식 볶음조리"
+            },
+            {
+              "code": "27",
+              "classification_number": "1301010127_21v4",
+              "name": "한식 전 ·적조리"
+            },
+            {
+              "code": "28",
+              "classification_number": "1301010128_21v4",
+              "name": "한식 튀김조리"
+            },
+            {
+              "code": "29",
+              "classification_number": "1301010129_21v4",
+              "name": "한식 생채 ·회조리"
+            },
+            {
+              "code": "30",
+              "classification_number": "1301010130_21v4",
+              "name": "한식 숙채조리"
+            }
+          ]
+        },
+        "13010102": {
+          "name_20260427": "양식조리",
+          "occupation_definition": "양식조리는 서양식 음식을 조리사가 메뉴를 계획하고, 식재료를 구매, 관리, 손질하여 정해진 조리법에 의해 조리하며 식품위생과 조리기구, 조리 시설을 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "1301010202_21v4",
+              "name": "양식 스톡조리"
+            },
+            {
+              "code": "03",
+              "classification_number": "1301010203_21v4",
+              "name": "양식 소스조리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1301010204_21v4",
+              "name": "양식 수프조리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1301010207_21v4",
+              "name": "양식 어패류조리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1301010208_21v4",
+              "name": "양식 육류조리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1301010209_21v4",
+              "name": "양식 파스타조리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1301010210_21v4",
+              "name": "양식 조식조리"
+            },
+            {
+              "code": "16",
+              "classification_number": "1301010216_21v4",
+              "name": "양식 기초 조리실무"
+            },
+            {
+              "code": "17",
+              "classification_number": "1301010217_21v4",
+              "name": "양식 샌드위치조리"
+            },
+            {
+              "code": "18",
+              "classification_number": "1301010218_21v4",
+              "name": "양식 사이드 디쉬 조리"
+            },
+            {
+              "code": "19",
+              "classification_number": "1301010219_21v2",
+              "name": "양식 디저트조리"
+            },
+            {
+              "code": "20",
+              "classification_number": "1301010220_21v2",
+              "name": "연회조리"
+            },
+            {
+              "code": "21",
+              "classification_number": "1301010221_21v2",
+              "name": "푸드 플레이팅"
+            },
+            {
+              "code": "22",
+              "classification_number": "1301010222_21v2",
+              "name": "조리외식경영"
+            },
+            {
+              "code": "23",
+              "classification_number": "1301010223_21v4",
+              "name": "양식 전채·샐러드 조리"
+            }
+          ]
+        },
+        "13010103": {
+          "name_20260427": "중식조리",
+          "occupation_definition": "중식조리는 중국음식을 제공하기 위하여 메뉴를 계획하고, 식재료를 구매, 관리, 손질하여 정해진 조리법에 의해 조리하며 식품위생과 조리기구, 조리 시설을 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "1301010302_21v4",
+              "name": "중식 절임·무침조리"
+            },
+            {
+              "code": "03",
+              "classification_number": "1301010303_21v4",
+              "name": "중식 육수·소스조리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1301010304_21v4",
+              "name": "중식 냉채조리"
+            },
+            {
+              "code": "05",
+              "classification_number": "1301010305_21v4",
+              "name": "중식 딤섬조리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1301010306_21v4",
+              "name": "중식 수프·탕조리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1301010307_21v4",
+              "name": "중식 볶음조리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1301010308_21v4",
+              "name": "중식 튀김조리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1301010309_21v4",
+              "name": "중식 찜조리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1301010310_21v4",
+              "name": "중식 조림조리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1301010311_21v4",
+              "name": "중식 구이조리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1301010312_21v4",
+              "name": "중식 면조리"
+            },
+            {
+              "code": "13",
+              "classification_number": "1301010313_21v4",
+              "name": "중식 밥조리"
+            },
+            {
+              "code": "14",
+              "classification_number": "1301010314_21v4",
+              "name": "중식 후식조리"
+            },
+            {
+              "code": "20",
+              "classification_number": "1301010320_21v4",
+              "name": "중식 기초 조리실무"
+            },
+            {
+              "code": "21",
+              "classification_number": "1301010321_21v2",
+              "name": "중식 식품조각"
+            }
+          ]
+        },
+        "13010104": {
+          "name_20260427": "일식조리",
+          "occupation_definition": "일식 조리는 다양한 식재료를 이용하여 재료 본연의 맛과 계절감을 살려 위생적으로 조리하는 일이다. 복어조리는 다양한 식재료와 식용 가능한 복어를 선별하여 안전하게 제독 처리하고 손질한 후 재료 본연의 맛과 계절감을 살려 위생적이고, 다양한 조리법으로 조리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "1301010402_21v4",
+              "name": "일식 초회조리"
+            },
+            {
+              "code": "03",
+              "classification_number": "1301010403_21v4",
+              "name": "일식 무침조리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1301010404_21v4",
+              "name": "일식 국물조리"
+            },
+            {
+              "code": "05",
+              "classification_number": "1301010405_21v4",
+              "name": "일식 냄비조리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1301010406_21v4",
+              "name": "일식 조림조리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1301010407_21v4",
+              "name": "일식 찜 조리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1301010409_21v4",
+              "name": "일식 튀김조리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1301010410_21v4",
+              "name": "일식 구이조리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1301010411_21v4",
+              "name": "일식 면류조리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1301010412_21v4",
+              "name": "일식 밥류조리"
+            },
+            {
+              "code": "14",
+              "classification_number": "1301010414_21v4",
+              "name": "일식 굳힘조리"
+            },
+            {
+              "code": "35",
+              "classification_number": "1301010435_21v4",
+              "name": "일식 기초조리 실무"
+            },
+            {
+              "code": "36",
+              "classification_number": "1301010436_21v4",
+              "name": "일식 흰살생선 회조리"
+            },
+            {
+              "code": "37",
+              "classification_number": "1301010437_21v4",
+              "name": "일식 붉은살생선 회조리"
+            },
+            {
+              "code": "38",
+              "classification_number": "1301010438_21v4",
+              "name": "일식 패류(조개류) 회조리"
+            },
+            {
+              "code": "39",
+              "classification_number": "1301010439_21v4",
+              "name": "일식 롤 초밥조리"
+            },
+            {
+              "code": "40",
+              "classification_number": "1301010440_21v4",
+              "name": "일식 모둠 초밥조리"
+            },
+            {
+              "code": "41",
+              "classification_number": "1301010441_21v4",
+              "name": "일식 알 초밥조리"
+            }
+          ]
+        },
+        "13010105": {
+          "name_20260427": "복어조리",
+          "occupation_definition": "복어조리는 식용 가능한 복어를 선별하여 안전하게 제독 처리하고 손질한 후 재료 본연의 맛과 계절감을 살려 위생적으로 조리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1301010501_21v3",
+              "name": "복어 부재료 손질"
+            },
+            {
+              "code": "02",
+              "classification_number": "1301010502_21v3",
+              "name": "복어 양념장 준비"
+            },
+            {
+              "code": "03",
+              "classification_number": "1301010503_21v3",
+              "name": "복어 껍질굳힘조리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1301010504_21v3",
+              "name": "복어 껍질초회조리"
+            },
+            {
+              "code": "05",
+              "classification_number": "1301010505_21v3",
+              "name": "복어 구이조리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1301010506_21v3",
+              "name": "복어 튀김조리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1301010507_21v3",
+              "name": "복어 찜조리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1301010508_21v3",
+              "name": "복어 죽조리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1301010509_21v3",
+              "name": "복어 술제조"
+            },
+            {
+              "code": "10",
+              "classification_number": "1301010510_21v2",
+              "name": "복어 기초조리실무"
+            },
+            {
+              "code": "11",
+              "classification_number": "1301010511_21v3",
+              "name": "복어 선별·손질관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1301010512_21v3",
+              "name": "복어 회 학모양조리"
+            },
+            {
+              "code": "13",
+              "classification_number": "1301010513_21v3",
+              "name": "복어 회 국화모양조리"
+            },
+            {
+              "code": "14",
+              "classification_number": "1301010514_21v3",
+              "name": "복어 샤브샤브 조리"
+            },
+            {
+              "code": "15",
+              "classification_number": "1301010515_21v3",
+              "name": "복어 맑은탕조리"
+            },
+            {
+              "code": "16",
+              "classification_number": "1301010516_21v3",
+              "name": "복어 초밥조리"
+            },
+            {
+              "code": "17",
+              "classification_number": "1301010517_21v3",
+              "name": "복어 구슬초밥조리"
+            }
+          ]
+        }
+      },
+      "130102": {
+        "13010201": {
+          "name_20260427": "식음료접객",
+          "occupation_definition": "식음료접객이란 식음료 영업장에서 고객을 맞이하여 고객의 필요에 따른 식음료 서비스를 제공하고, 고객만족향상을 위하여 고객을 응대하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1301020101_22v3",
+              "name": "식음료 영업 준비"
+            },
+            {
+              "code": "02",
+              "classification_number": "1301020102_22v3",
+              "name": "식음료 영업장 예약 관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "1301020103_22v3",
+              "name": "환영 환송"
+            },
+            {
+              "code": "04",
+              "classification_number": "1301020104_22v3",
+              "name": "식음료 주문"
+            },
+            {
+              "code": "05",
+              "classification_number": "1301020105_22v3",
+              "name": "음료 서비스"
+            },
+            {
+              "code": "06",
+              "classification_number": "1301020106_22v3",
+              "name": "음식 서비스"
+            },
+            {
+              "code": "07",
+              "classification_number": "1301020107_22v3",
+              "name": "식음료 영업장 마감"
+            },
+            {
+              "code": "08",
+              "classification_number": "1301020108_22v3",
+              "name": "식음료 영업장 위생 안전 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1301020109_22v3",
+              "name": "식음료 고객 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1301020110_22v3",
+              "name": "식음료 영업장 관리"
+            }
+          ]
+        },
+        "13010202": {
+          "name_20260427": "소믈리에",
+          "occupation_definition": "소믈리에 직무는 식음료 영업장에서 고객을 대상으로 서비스 하기 위해 와인의 선정·구매, 관리, 추천·판매, 테이스팅, 장비·비품 관리, 포도품종 · 와인 양조 분류, 구세계와 신세계국가의 와인을 분류하고, 영업장 경영등을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1301020201_23v3",
+              "name": "와인 선정·구매"
+            },
+            {
+              "code": "02",
+              "classification_number": "1301020202_23v2",
+              "name": "와인·와인셀러 관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "1301020203_23v2",
+              "name": "와인 추천"
+            },
+            {
+              "code": "04",
+              "classification_number": "1301020204_23v3",
+              "name": "와인 서비스"
+            },
+            {
+              "code": "05",
+              "classification_number": "1301020205_23v2",
+              "name": "와인 테이스팅"
+            },
+            {
+              "code": "06",
+              "classification_number": "1301020206_23v2",
+              "name": "와인장비·비품 관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1301020212_23v3",
+              "name": "와인 분류"
+            }
+          ]
+        },
+        "13010203": {
+          "name_20260427": "커피관리",
+          "occupation_definition": "바리스타 직무는 커피에 대한 지식과 이해를 바탕으로, 다양한 기법으로 커피를 제조하여, 고객에게 서비스하고, 커피매장을 관리·운용하는 업무에 종사.",
+          "units": [
+            {
+              "code": "14",
+              "classification_number": "1301020314_23v4",
+              "name": "에스프레소추출"
+            },
+            {
+              "code": "15",
+              "classification_number": "1301020315_23v4",
+              "name": "커피추출운용"
+            },
+            {
+              "code": "16",
+              "classification_number": "1301020316_23v4",
+              "name": "에스프레소응용메뉴제조"
+            },
+            {
+              "code": "18",
+              "classification_number": "1301020318_23v4",
+              "name": "라떼아트"
+            },
+            {
+              "code": "20",
+              "classification_number": "1301020320_23v2",
+              "name": "커피로스팅"
+            },
+            {
+              "code": "21",
+              "classification_number": "1301020321_23v2",
+              "name": "커피블렌딩"
+            },
+            {
+              "code": "22",
+              "classification_number": "1301020322_23v2",
+              "name": "커피테이스팅"
+            },
+            {
+              "code": "24",
+              "classification_number": "1301020324_23v4",
+              "name": "커피기계운용"
+            },
+            {
+              "code": "25",
+              "classification_number": "1301020325_23v2",
+              "name": "커피분류평가"
+            }
+          ]
+        },
+        "13010204": {
+          "name_20260427": "바텐더",
+          "occupation_definition": "바텐더 직무는 고객이 만족할 수 있는 음료와 서비스를 제공하기 위해 다양한 음료의 종류와 특성을 이해하고 조주에 관계된 지식, 기술, 태도의 습득을 통해 고객에게 음료를 제공하며 음료 영업장의 관리, 운영, 마케팅을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "1301020402_23v4",
+              "name": "음료 특성 분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "1301020404_23v3",
+              "name": "고객 서비스"
+            },
+            {
+              "code": "06",
+              "classification_number": "1301020406_23v4",
+              "name": "메뉴 개발"
+            },
+            {
+              "code": "07",
+              "classification_number": "1301020407_23v4",
+              "name": "음료 영업장 마케팅"
+            },
+            {
+              "code": "09",
+              "classification_number": "1301020409_23v4",
+              "name": "바텐더 외국어 사용"
+            },
+            {
+              "code": "10",
+              "classification_number": "1301020410_23v4",
+              "name": "칵테일 기법 실무"
+            },
+            {
+              "code": "11",
+              "classification_number": "1301020411_23v4",
+              "name": "칵테일 조주 실무"
+            },
+            {
+              "code": "12",
+              "classification_number": "1301020412_23v4",
+              "name": "음료 영업장 관리"
+            }
+          ]
+        },
+        "13010205": {
+          "name_20260427": "식공간연출",
+          "occupation_definition": "식공간연출은 대중매체에서 요구되는 푸드스타일링과 음식 관련 전시, 파티 및 이벤트 연출을 위하여 지식과 기술을 갖춘 전문가가 테이블 코디네이트, 식공간 장식물 연출, 식공간 메뉴기획, 음식사진 촬영 등을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1301020501_16v1",
+              "name": "세계 식문화 조사"
+            },
+            {
+              "code": "02",
+              "classification_number": "1301020502_16v1",
+              "name": "푸드스타일링"
+            },
+            {
+              "code": "04",
+              "classification_number": "1301020504_16v1",
+              "name": "서양 테이블 코디네이트"
+            },
+            {
+              "code": "05",
+              "classification_number": "1301020505_24v2",
+              "name": "식공간 장식물 연출"
+            },
+            {
+              "code": "06",
+              "classification_number": "1301020506_24v2",
+              "name": "파티 식공간 연출"
+            },
+            {
+              "code": "07",
+              "classification_number": "1301020507_16v1",
+              "name": "식공간 메뉴기획"
+            },
+            {
+              "code": "08",
+              "classification_number": "1301020508_16v1",
+              "name": "식문화콘텐츠 기획"
+            },
+            {
+              "code": "09",
+              "classification_number": "1301020509_16v1",
+              "name": "음식사진 촬영"
+            },
+            {
+              "code": "10",
+              "classification_number": "1301020510_24v2",
+              "name": "동양 테이블 코디네이트"
+            },
+            {
+              "code": "11",
+              "classification_number": "1301020511_24v2",
+              "name": "한국 테이블 코디네이트"
+            }
+          ]
+        }
+      },
+      "130103": {
+        "13010301": {
+          "name_20260427": "외식운영관리",
+          "occupation_definition": "외식운영관리는 안전하고 위생적인 음식을 최상의 환경에서 고객에게 가치 있게 제공하기 위하여 최적의 운영 시스템과 전문역량을 갖춘 인력을 활용하여 매장 내에서 이루어지는 식자재관리, 메뉴품질관리, 접객서비스관리 등 일련의 운영업무를 효율적으로 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1301030101_21v2",
+              "name": "외식고객 서비스관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "1301030102_21v2",
+              "name": "식자재관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "1301030103_24v3",
+              "name": "메뉴 품질관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1301030104_21v2",
+              "name": "매장 시간대별 업무관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "1301030105_21v2",
+              "name": "매장 인력관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1301030106_21v2",
+              "name": "매장 교육관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1301030107_21v2",
+              "name": "매장 위생관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1301030108_21v2",
+              "name": "매장 안전관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1301030109_21v2",
+              "name": "매장 마케팅관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1301030110_21v2",
+              "name": "매장 손익관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1301030111_21v1",
+              "name": "비대면 서비스 운영관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1301030112_24v1",
+              "name": "주방관리"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4048 @@
+{
+  "17": {
+    "1701": {
+      "170101": {
+        "17010101": {
+          "name_20260427": "화학물질분석",
+          "occupation_definition": "화학물질분석은 화학물질의 성분, 조성, 구조, 함량, 특성 등을 확인하기 위해 화학반응이나 분석기기 등을 활용하여 분석계획수립, 시료채취, 전처리, 분석, 데이터 해석, 결과보고서 작성 등의 분석업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1701010101_23v3",
+              "name": "분석계획수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "1701010103_23v4",
+              "name": "시료전처리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1701010106_23v3",
+              "name": "문서관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1701010107_23v3",
+              "name": "분석장비 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1701010110_23v3",
+              "name": "직무교육"
+            },
+            {
+              "code": "11",
+              "classification_number": "1701010111_23v4",
+              "name": "시험법 밸리데이션 계획수립"
+            },
+            {
+              "code": "12",
+              "classification_number": "1701010112_23v3",
+              "name": "시험법 밸리데이션"
+            },
+            {
+              "code": "13",
+              "classification_number": "1701010113_23v3",
+              "name": "이화학 분석"
+            },
+            {
+              "code": "14",
+              "classification_number": "1701010114_23v3",
+              "name": "분광 분석"
+            },
+            {
+              "code": "15",
+              "classification_number": "1701010115_23v3",
+              "name": "크로마토그래피 분석"
+            },
+            {
+              "code": "16",
+              "classification_number": "1701010116_23v3",
+              "name": "분석결과 해석"
+            },
+            {
+              "code": "17",
+              "classification_number": "1701010117_23v4",
+              "name": "분석결과보고서 작성"
+            },
+            {
+              "code": "18",
+              "classification_number": "1701010118_23v4",
+              "name": "환경점검"
+            },
+            {
+              "code": "19",
+              "classification_number": "1701010119_23v4",
+              "name": "환경관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "1701010120_23v4",
+              "name": "안전점검"
+            },
+            {
+              "code": "21",
+              "classification_number": "1701010121_23v4",
+              "name": "안전관리"
+            },
+            {
+              "code": "22",
+              "classification_number": "1701010122_23v2",
+              "name": "분석업무지시서 확인"
+            },
+            {
+              "code": "23",
+              "classification_number": "1701010123_23v2",
+              "name": "시험결과보고서 작성"
+            },
+            {
+              "code": "24",
+              "classification_number": "1701010124_23v3",
+              "name": "화학구조 분석"
+            },
+            {
+              "code": "25",
+              "classification_number": "1701010125_23v3",
+              "name": "화학특성 분석"
+            },
+            {
+              "code": "26",
+              "classification_number": "1701010126_23v3",
+              "name": "유해 화학물질 분석"
+            },
+            {
+              "code": "27",
+              "classification_number": "1701010127_23v2",
+              "name": "분석실험 준비"
+            },
+            {
+              "code": "28",
+              "classification_number": "1701010128_23v2",
+              "name": "분석시료 준비"
+            },
+            {
+              "code": "29",
+              "classification_number": "1701010129_23v2",
+              "name": "기초 화학분석"
+            },
+            {
+              "code": "30",
+              "classification_number": "1701010130_23v2",
+              "name": "실험실 환경·안전점검"
+            },
+            {
+              "code": "31",
+              "classification_number": "1701010131_23v2",
+              "name": "실험실 문서관리"
+            }
+          ]
+        },
+        "17010102": {
+          "name_20260427": "화학물질검사·평가",
+          "occupation_definition": "화학물질검사·평가는 화학물질에 대한 품질검사와 화학물질이 인체와 환경에 미치는 영향을 평가하기 위해 분석자료, 문헌자료 및 데이터베이스 검색 등을 통해 물리적·화학적 특성 확인, 인체 및 환경에 대한 유해성과 노출 평가, 인체 및 환경 위해도 결정 등 노출 및 독성 정보를 체계적으로 검토하고 평가하는 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1701010201_17v2",
+              "name": "화학물질 품질검사"
+            },
+            {
+              "code": "02",
+              "classification_number": "1701010202_17v2",
+              "name": "대상물질 일반정보 수집"
+            },
+            {
+              "code": "03",
+              "classification_number": "1701010203_17v2",
+              "name": "위해성평가 계획수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "1701010204_17v2",
+              "name": "평가 대상물질 자료수집·확인"
+            },
+            {
+              "code": "05",
+              "classification_number": "1701010205_17v2",
+              "name": "물리적·화학적 특성·유해성 자료 생산"
+            },
+            {
+              "code": "06",
+              "classification_number": "1701010206_23v3",
+              "name": "노출량-반응·노출평가"
+            },
+            {
+              "code": "07",
+              "classification_number": "1701010207_17v2",
+              "name": "위해도 결정"
+            },
+            {
+              "code": "08",
+              "classification_number": "1701010208_23v3",
+              "name": "화학물질의 등록 및 평가 등에 관한 법률에 의한 유해성 심사·분류"
+            },
+            {
+              "code": "09",
+              "classification_number": "1701010209_17v2",
+              "name": "화학물질관리법에 의한 신고·허가사항"
+            },
+            {
+              "code": "10",
+              "classification_number": "1701010210_23v3",
+              "name": "화학물질안전정보 생산·관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1701010211_17v1",
+              "name": "MSDS 작성·관리"
+            }
+          ]
+        },
+        "17010103": {
+          "name_20260427": "화학물질취급관리",
+          "occupation_definition": "화학물질취급관리는 화학물질·화약류로 인하여 발생할 수 있는 국민의 생명과 재산을 보호하기 위해 유해화학물질·화약류 사고예방 관리체계 구축, 산업안전 점검, 화학물질·화약류 사고의 대비와 초기대응능력 제고를 통해 환경위해 또는 안전사고를 예방하고, 사고피해를 최소화할 수 있도록 화학물질·화약류를 체계적으로 관리하여 공공의 안전을 유지하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1701010301_16v2",
+              "name": "화학물질취급 문서관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "1701010302_16v2",
+              "name": "화학물질취급 안전교육"
+            },
+            {
+              "code": "08",
+              "classification_number": "1701010308_16v2",
+              "name": "화학물질 사고피해 방지"
+            },
+            {
+              "code": "09",
+              "classification_number": "1701010309_16v2",
+              "name": "특수작업점검"
+            },
+            {
+              "code": "10",
+              "classification_number": "1701010310_16v2",
+              "name": "GHS-MSDS 파악"
+            },
+            {
+              "code": "11",
+              "classification_number": "1701010311_16v2",
+              "name": "화학물질 취급기준관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1701010312_16v2",
+              "name": "화학물질취급 모니터링"
+            },
+            {
+              "code": "13",
+              "classification_number": "1701010313_16v2",
+              "name": "화학물질취급 설비점검"
+            },
+            {
+              "code": "14",
+              "classification_number": "1701010314_16v2",
+              "name": "화학물질취급 설비 유지보수"
+            },
+            {
+              "code": "15",
+              "classification_number": "1701010315_16v2",
+              "name": "화학물질 노출 허용기준 관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "1701010316_16v2",
+              "name": "화학물질취급 작업 안전점검"
+            },
+            {
+              "code": "17",
+              "classification_number": "1701010317_16v2",
+              "name": "화학물질취급 작업 안전관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "1701010318_16v2",
+              "name": "화학물질 보관장소 점검"
+            },
+            {
+              "code": "19",
+              "classification_number": "1701010319_16v2",
+              "name": "화학물질 입·출하 관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "1701010320_16v2",
+              "name": "화학물질취급 사고대비 훈련"
+            },
+            {
+              "code": "21",
+              "classification_number": "1701010321_16v2",
+              "name": "화학물질취급 사고 초기대응"
+            },
+            {
+              "code": "22",
+              "classification_number": "1701010322_16v1",
+              "name": "화학물질취급 법규 파악"
+            },
+            {
+              "code": "23",
+              "classification_number": "1701010323_16v1",
+              "name": "화학물질취급 위험성 평가"
+            },
+            {
+              "code": "24",
+              "classification_number": "1701010324_16v1",
+              "name": "화학물질취급 변경관리"
+            },
+            {
+              "code": "25",
+              "classification_number": "1701010325_16v1",
+              "name": "화학물질취급 폭발방지설비 관리"
+            },
+            {
+              "code": "26",
+              "classification_number": "1701010326_16v1",
+              "name": "정전기 방지 대책 수립"
+            },
+            {
+              "code": "27",
+              "classification_number": "1701010327_17v1",
+              "name": "화학물질 유형 파악"
+            },
+            {
+              "code": "28",
+              "classification_number": "1701010328_17v1",
+              "name": "보관 · 저장 장소별 화학물질 확인"
+            },
+            {
+              "code": "29",
+              "classification_number": "1701010329_17v1",
+              "name": "화학물질 취급 시 안전작업 준수"
+            },
+            {
+              "code": "30",
+              "classification_number": "1701010330_17v1",
+              "name": "화학물질 사고 대비"
+            }
+          ]
+        },
+        "17010104": {
+          "name_20260427": "화학제품품질관리",
+          "occupation_definition": "화학제품 품질관리는 제품·서비스와 관련된 고객 요구사항을 만족시키기 위하여 원부자재에서 완제품까지의 품질관리와, 고객이 제품을 사용할 때까지의 품질보증을 통하여 화학 제품의 품질을 안정적으로 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1701010401_21v1",
+              "name": "화학제품 품질검사 시약·기기·장비 관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "1701010402_21v1",
+              "name": "화학제품 이화학분석 품질검사"
+            },
+            {
+              "code": "03",
+              "classification_number": "1701010403_21v1",
+              "name": "화학제품 기기분석 품질검사"
+            },
+            {
+              "code": "04",
+              "classification_number": "1701010404_21v1",
+              "name": "화학제품 미생물 품질검사"
+            },
+            {
+              "code": "05",
+              "classification_number": "1701010405_21v1",
+              "name": "화학제품 원부재료 품질검사"
+            },
+            {
+              "code": "06",
+              "classification_number": "1701010406_21v1",
+              "name": "화학제품 공정 품질검사"
+            },
+            {
+              "code": "07",
+              "classification_number": "1701010407_21v1",
+              "name": "화학제품 제품 품질검사"
+            },
+            {
+              "code": "08",
+              "classification_number": "1701010408_21v1",
+              "name": "화학제품 품질개선"
+            },
+            {
+              "code": "09",
+              "classification_number": "1701010409_21v1",
+              "name": "화학제품 품질 규격 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1701010410_21v1",
+              "name": "화학제품 부적합품 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1701010411_21v1",
+              "name": "화학제품 통계적 품질관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1701010412_21v1",
+              "name": "화학제품 품질경영 시스템 관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "1701010413_21v1",
+              "name": "화학제품 품질보증 수행"
+            },
+            {
+              "code": "14",
+              "classification_number": "1701010414_21v1",
+              "name": "화학제품 고객불만대응"
+            }
+          ]
+        }
+      },
+      "170102": {
+        "17010201": {
+          "name_20260427": "화학공정설계",
+          "occupation_definition": "화학공정설계는 경제적이고 안정적으로 화학제품을 생산하기 위하여 운전, 환경, 안전, 에너지를 고려한 공정모사, 최적화, 제어, 인식, 진단 작업을 통해 화학공정을 설계하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1701020101_13v1",
+              "name": "공정 흐름 검토"
+            },
+            {
+              "code": "02",
+              "classification_number": "1701020102_13v1",
+              "name": "설계 기준 정립"
+            },
+            {
+              "code": "03",
+              "classification_number": "1701020103_13v1",
+              "name": "설계 계획 수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "1701020104_13v1",
+              "name": "공정흐름도 작성"
+            },
+            {
+              "code": "05",
+              "classification_number": "1701020105_19v2",
+              "name": "열·물질수지 검토"
+            },
+            {
+              "code": "06",
+              "classification_number": "1701020106_19v2",
+              "name": "공정배관·계장도와 유틸리티 흐름도 작성"
+            },
+            {
+              "code": "07",
+              "classification_number": "1701020107_19v2",
+              "name": "기계·기기장치 설계용 공정 데이터 결정"
+            },
+            {
+              "code": "08",
+              "classification_number": "1701020108_19v2",
+              "name": "계측·제어 설계용 공정 데이터 결정"
+            },
+            {
+              "code": "09",
+              "classification_number": "1701020109_19v2",
+              "name": "배관 설계용 공정 데이터 결정"
+            },
+            {
+              "code": "10",
+              "classification_number": "1701020110_13v1",
+              "name": "위험성 평가"
+            }
+          ]
+        },
+        "17010202": {
+          "name_20260427": "화학반응공정개발운전",
+          "occupation_definition": "반응공정 개발·운전은 화학제품 생산을 위하여 반응시스템 파악을 통해 반응기를 설계·제작·운전하고 공정변수와 운전조건을 최적화하기 위하여 원료의 분석과 관리, 반응기 유지보수, 반응기 개발과 구조 개선, 촉매성능 평가·관리를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1701020201_19v2",
+              "name": "반응시스템 파악"
+            },
+            {
+              "code": "02",
+              "classification_number": "1701020202_19v2",
+              "name": "반응기 개발"
+            },
+            {
+              "code": "03",
+              "classification_number": "1701020203_19v2",
+              "name": "반응 파일럿플랜트 실험검증"
+            },
+            {
+              "code": "04",
+              "classification_number": "1701020204_19v2",
+              "name": "반응기 설계·제작"
+            },
+            {
+              "code": "05",
+              "classification_number": "1701020205_19v2",
+              "name": "반응원료 분석과 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1701020206_19v2",
+              "name": "반응기 운전"
+            },
+            {
+              "code": "07",
+              "classification_number": "1701020207_19v2",
+              "name": "비정상 운전 조치"
+            },
+            {
+              "code": "08",
+              "classification_number": "1701020208_19v2",
+              "name": "반응기 구조 개선"
+            },
+            {
+              "code": "09",
+              "classification_number": "1701020209_19v2",
+              "name": "촉매성능 평가와 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1701020210_19v2",
+              "name": "반응기 가동정지와 정비"
+            },
+            {
+              "code": "11",
+              "classification_number": "1701020211_19v1",
+              "name": "반응 운전 최적화"
+            },
+            {
+              "code": "12",
+              "classification_number": "1701020212_19v1",
+              "name": "화학 스마트공장 구축목표 수립"
+            },
+            {
+              "code": "13",
+              "classification_number": "1701020213_19v1",
+              "name": "스마트 화학공정 유지운영 및 최적화"
+            }
+          ]
+        },
+        "17010203": {
+          "name_20260427": "화학공정유지운영",
+          "occupation_definition": "화학공정유지운영이란 공정을 안전하고 안정적으로 운전·관리하기 위하여 공장에 설치되어 있는 모든 설비에 대해 공정 관리, 공정 안전, 보건·환경 기술, 유지 보수 기술, 설비 정보를 이용하여 예방 정비, 일반 정비, 기기의 수명 예측을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "1701020302_16v2",
+              "name": "정비계획 수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "1701020304_16v2",
+              "name": "예방정비"
+            },
+            {
+              "code": "06",
+              "classification_number": "1701020306_22v3",
+              "name": "고정기기 점검"
+            },
+            {
+              "code": "07",
+              "classification_number": "1701020307_16v2",
+              "name": "배관·고정기기 유지관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1701020310_22v3",
+              "name": "공정 흐름도 파악"
+            },
+            {
+              "code": "11",
+              "classification_number": "1701020311_22v3",
+              "name": "공정물질 특성 파악"
+            },
+            {
+              "code": "12",
+              "classification_number": "1701020312_22v3",
+              "name": "환경·안전점검"
+            },
+            {
+              "code": "13",
+              "classification_number": "1701020313_22v3",
+              "name": "환경·안전관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "1701020314_22v3",
+              "name": "회전기계 점검"
+            },
+            {
+              "code": "15",
+              "classification_number": "1701020315_16v2",
+              "name": "회전기계 유지관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "1701020316_16v2",
+              "name": "전기설비 점검"
+            },
+            {
+              "code": "17",
+              "classification_number": "1701020317_16v2",
+              "name": "전기설비 유지관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "1701020318_22v3",
+              "name": "계장설비 점검"
+            },
+            {
+              "code": "19",
+              "classification_number": "1701020319_16v2",
+              "name": "계장설비 유지관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "1701020320_16v1",
+              "name": "화학공정설비운전"
+            },
+            {
+              "code": "21",
+              "classification_number": "1701020321_16v1",
+              "name": "화학공정 위험성 평가"
+            },
+            {
+              "code": "22",
+              "classification_number": "1701020322_16v1",
+              "name": "화학공정 개선"
+            },
+            {
+              "code": "23",
+              "classification_number": "1701020323_16v1",
+              "name": "유틸리티 공정관리"
+            },
+            {
+              "code": "24",
+              "classification_number": "1701020324_16v1",
+              "name": "설비보수 외주관리"
+            },
+            {
+              "code": "25",
+              "classification_number": "1701020325_22v1",
+              "name": "배관·관부속품 파악"
+            },
+            {
+              "code": "26",
+              "classification_number": "1701020326_22v1",
+              "name": "회전기계 파악"
+            },
+            {
+              "code": "27",
+              "classification_number": "1701020327_22v1",
+              "name": "계장설비 파악"
+            }
+          ]
+        }
+      },
+      "170103": {
+        "17010301": {
+          "name_20260427": "화학제품연구개발",
+          "occupation_definition": "화학제품연구개발이란 화학, 화학공학, 고분자공학, 생화학, 약학 등의 지식을 바탕으로 합성, 포뮬레이션, 가공, 폐플라스틱 열분해 등의 공정을 통한 석유화학제품, 정밀화학제품, 고분자제품 등의 화학제품을 개발하기 위하여 연구개발계획수립, 연구개발 과제관리, 랩 실험계획, 랩공정·처방 개발, 랩 분석 개발, 스케일업 공정개발, 시제품평가, 연구개발 성과확보, 생산이관, 안전·환경관리, 플라스틱 물리적 특성분석, 공학적 기술해석 등을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1701030101_17v2",
+              "name": "연구개발 계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "1701030102_15v1",
+              "name": "연구개발 과제관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "1701030103_17v2",
+              "name": "합성 랩 실험계획"
+            },
+            {
+              "code": "06",
+              "classification_number": "1701030106_15v1",
+              "name": "합성 스케일업 테스트"
+            },
+            {
+              "code": "07",
+              "classification_number": "1701030107_17v2",
+              "name": "포뮬레이션 랩 실험계획"
+            },
+            {
+              "code": "10",
+              "classification_number": "1701030110_15v1",
+              "name": "포뮬레이션 스케일업 테스트"
+            },
+            {
+              "code": "11",
+              "classification_number": "1701030111_17v2",
+              "name": "가공 랩 실험계획"
+            },
+            {
+              "code": "15",
+              "classification_number": "1701030115_15v1",
+              "name": "시제품평가"
+            },
+            {
+              "code": "16",
+              "classification_number": "1701030116_15v1",
+              "name": "연구개발 성과확보"
+            },
+            {
+              "code": "17",
+              "classification_number": "1701030117_15v1",
+              "name": "생산이관"
+            },
+            {
+              "code": "18",
+              "classification_number": "1701030118_17v2",
+              "name": "환경·안전관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "1701030119_17v2",
+              "name": "합성 랩 공정개발"
+            },
+            {
+              "code": "20",
+              "classification_number": "1701030120_17v2",
+              "name": "합성 랩 공정실험"
+            },
+            {
+              "code": "21",
+              "classification_number": "1701030121_17v2",
+              "name": "합성 랩 분석법 개발"
+            },
+            {
+              "code": "22",
+              "classification_number": "1701030122_17v2",
+              "name": "합성 랩 분석 실험"
+            },
+            {
+              "code": "23",
+              "classification_number": "1701030123_17v2",
+              "name": "포뮬레이션 랩 처방개발"
+            },
+            {
+              "code": "24",
+              "classification_number": "1701030124_17v2",
+              "name": "포뮬레이션 랩 처방실험"
+            },
+            {
+              "code": "25",
+              "classification_number": "1701030125_17v2",
+              "name": "포뮬레이션 랩 분석법 개발"
+            },
+            {
+              "code": "26",
+              "classification_number": "1701030126_17v2",
+              "name": "포뮬레이션 랩 분석실험"
+            },
+            {
+              "code": "27",
+              "classification_number": "1701030127_17v2",
+              "name": "가공 랩 공정개발"
+            },
+            {
+              "code": "28",
+              "classification_number": "1701030128_17v2",
+              "name": "가공 랩 공정실험"
+            },
+            {
+              "code": "29",
+              "classification_number": "1701030129_17v2",
+              "name": "가공 랩 분석법 개발"
+            },
+            {
+              "code": "30",
+              "classification_number": "1701030130_17v2",
+              "name": "가공 랩 분석 실험"
+            },
+            {
+              "code": "31",
+              "classification_number": "1701030131_17v2",
+              "name": "가공 스케일업 공정개발"
+            },
+            {
+              "code": "32",
+              "classification_number": "1701030132_17v2",
+              "name": "가공 스케일업 공정실험"
+            },
+            {
+              "code": "33",
+              "classification_number": "1701030133_22v1",
+              "name": "폐플라스틱 열분해 공정설계"
+            },
+            {
+              "code": "34",
+              "classification_number": "1701030134_22v1",
+              "name": "폐플라스틱 열분해유 분리·정제"
+            },
+            {
+              "code": "35",
+              "classification_number": "1701030135_22v1",
+              "name": "폐플라스틱 원료·열분해유 분석"
+            },
+            {
+              "code": "36",
+              "classification_number": "1701030136_22v1",
+              "name": "플라스틱 물리적특성 분석"
+            },
+            {
+              "code": "37",
+              "classification_number": "1701030137_22v1",
+              "name": "플라스틱 성형품 공학적 기술해석"
+            }
+          ]
+        },
+        "17010302": {
+          "name_20260427": "화학신소재개발",
+          "occupation_definition": "화학신소재 개발이란 지속 성장을 위해 체계화된 개발 프로세스를 통하여 기업의 내·외부 환경과 역량을 파악하여 유망 신소재를 도출하고, 사업 타당성을 분석하여 개발계획을 수립하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1701030201_23v2",
+              "name": "문제 상황 진단"
+            },
+            {
+              "code": "02",
+              "classification_number": "1701030202_23v2",
+              "name": "거시환경 분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "1701030203_23v2",
+              "name": "화학분야 시장동향 분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "1701030204_23v2",
+              "name": "화학분야 고객동향 분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "1701030205_23v2",
+              "name": "화학분야 기술동향 분석"
+            },
+            {
+              "code": "06",
+              "classification_number": "1701030206_23v2",
+              "name": "화학분야 규제·정책 분석"
+            },
+            {
+              "code": "07",
+              "classification_number": "1701030207_23v2",
+              "name": "내부역량 분석"
+            },
+            {
+              "code": "08",
+              "classification_number": "1701030208_23v2",
+              "name": "화학신소재 후보군 선정"
+            },
+            {
+              "code": "09",
+              "classification_number": "1701030209_23v2",
+              "name": "화학신소재 기술 분석"
+            },
+            {
+              "code": "10",
+              "classification_number": "1701030210_23v2",
+              "name": "화학신소재 리스크 분석"
+            },
+            {
+              "code": "11",
+              "classification_number": "1701030211_23v2",
+              "name": "화학신소재 안전성 분석"
+            },
+            {
+              "code": "12",
+              "classification_number": "1701030212_23v2",
+              "name": "화학신소재 프로토타입 제조"
+            },
+            {
+              "code": "13",
+              "classification_number": "1701030213_23v2",
+              "name": "화학신소재 사업 타당성 분석"
+            },
+            {
+              "code": "14",
+              "classification_number": "1701030214_23v2",
+              "name": "화학신소재 사업화 방향 설계"
+            },
+            {
+              "code": "15",
+              "classification_number": "1701030215_23v2",
+              "name": "화학신소재 개발계획 수립"
+            }
+          ]
+        },
+        "17010303": {
+          "name_20260427": "화학제품기술사업화관리",
+          "occupation_definition": "화학제품기술사업화관리란 화학, 화학공학, 고분자공학, 공업화학, 생화학, 약학 등의 지식을 바탕으로 개발된 연구 결과물을 사업화하기 위하여 사업화 계획 수립, 사업성 평가, 공정최적화, 시제품 생산, 생산결과 평가를 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1701030301_17v1",
+              "name": "화학제품 기술사업화 계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "1701030302_17v1",
+              "name": "화학제품 기술사업화 기준서 검토"
+            },
+            {
+              "code": "03",
+              "classification_number": "1701030303_17v1",
+              "name": "화학제품 기술사업화 소규모설비 생산"
+            },
+            {
+              "code": "04",
+              "classification_number": "1701030304_17v1",
+              "name": "화학제품 기술사업성 평가"
+            },
+            {
+              "code": "05",
+              "classification_number": "1701030305_17v1",
+              "name": "화학제품 기술사업화 양산설비 구축"
+            },
+            {
+              "code": "06",
+              "classification_number": "1701030306_17v1",
+              "name": "화학제품 기술사업화 양산공정 최적화"
+            },
+            {
+              "code": "07",
+              "classification_number": "1701030307_17v1",
+              "name": "화학제품 기술사업화 환경·안전성 관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1701030308_17v1",
+              "name": "화학제품 기술사업화 원부재료 준비"
+            },
+            {
+              "code": "09",
+              "classification_number": "1701030309_17v1",
+              "name": "화학제품 기술사업화 양산 교육훈련"
+            },
+            {
+              "code": "10",
+              "classification_number": "1701030310_17v1",
+              "name": "화학제품 기술사업화 양산설비 시 생산"
+            },
+            {
+              "code": "11",
+              "classification_number": "1701030311_17v1",
+              "name": "화학제품 기술사업화 양산설비 시생산 결과 평가"
+            },
+            {
+              "code": "12",
+              "classification_number": "1701030312_17v1",
+              "name": "화학제품 기술사업화 양산설비 시생산 품질 평가"
+            },
+            {
+              "code": "13",
+              "classification_number": "1701030313_17v1",
+              "name": "화학제품 기술사업화 문서관리"
+            }
+          ]
+        }
+      }
+    },
+    "1702": {
+      "170200": {
+        "17020001": {
+          "name_20260427": "석유화학공정운전",
+          "occupation_definition": "석유화학 공정 운전이란 석유화학 제품을 제조하기 위해 공정의 흐름과 정상 운전 조건을 파악하여 공정 설비의 운전과 정지를 수행하고, 운전 중 발생하는 이상 상황을 조치하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1702000101_22v1",
+              "name": "가동전 준비"
+            },
+            {
+              "code": "02",
+              "classification_number": "1702000102_22v1",
+              "name": "환경설비 운전"
+            },
+            {
+              "code": "03",
+              "classification_number": "1702000103_22v1",
+              "name": "유틸리티 운전"
+            },
+            {
+              "code": "04",
+              "classification_number": "1702000104_22v1",
+              "name": "단위설비 운전"
+            },
+            {
+              "code": "05",
+              "classification_number": "1702000105_22v1",
+              "name": "필드(field) 운전"
+            },
+            {
+              "code": "06",
+              "classification_number": "1702000106_22v1",
+              "name": "조정실 운전"
+            },
+            {
+              "code": "07",
+              "classification_number": "1702000107_22v1",
+              "name": "공정 이상 상황 후속 조치"
+            },
+            {
+              "code": "08",
+              "classification_number": "1702000108_22v1",
+              "name": "공정운전 비상사태 대응"
+            },
+            {
+              "code": "09",
+              "classification_number": "1702000109_22v1",
+              "name": "공정운전 정보시스템 활용"
+            }
+          ]
+        }
+      },
+      "170201": {
+        "17020101": {
+          "name_20260427": "석유제품제조",
+          "occupation_definition": "석유제품제조는 원유를 정제하여 LPG, 나프타, 휘발유, 항공유, 등유, 경유, 중유, 윤활유와 같은 석유제품을 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1702010101_13v1",
+              "name": "생산계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "1702010102_13v1",
+              "name": "원·부재료 공급"
+            },
+            {
+              "code": "03",
+              "classification_number": "1702010103_13v1",
+              "name": "공정운전"
+            },
+            {
+              "code": "04",
+              "classification_number": "1702010104_13v1",
+              "name": "공정관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "1702010105_13v1",
+              "name": "설비관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1702010106_13v1",
+              "name": "품질관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1702010107_13v1",
+              "name": "제품생산·출하관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1702010110_16v2",
+              "name": "유틸리티관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1702010111_16v2",
+              "name": "안전조치"
+            },
+            {
+              "code": "12",
+              "classification_number": "1702010112_16v2",
+              "name": "안전관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "1702010113_16v2",
+              "name": "환경설비관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "1702010114_16v2",
+              "name": "환경관리"
+            }
+          ]
+        }
+      },
+      "170202": {
+        "17020201": {
+          "name_20260427": "석유화학제품제조",
+          "occupation_definition": "석유화학제품제조는 석유제품, 천연가스, 대체원료를 열분해하거나 화학반응 공정을 통하여 합성수지, 합성섬유, 합성고무와 같은 다양한 석유화학제품을 생산하기 위한 에틸렌, 프로필렌, 부타디엔 등의 기초유분과 중간원료를 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1702020101_13v1",
+              "name": "원·부재료구매"
+            },
+            {
+              "code": "02",
+              "classification_number": "1702020102_13v1",
+              "name": "입출하관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1702020104_16v2",
+              "name": "공정개발"
+            },
+            {
+              "code": "05",
+              "classification_number": "1702020105_16v2",
+              "name": "공정관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1702020108_13v1",
+              "name": "안전관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1702020109_13v1",
+              "name": "환경관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1702020111_22v3",
+              "name": "운전준비"
+            },
+            {
+              "code": "12",
+              "classification_number": "1702020112_16v2",
+              "name": "정상상태 공정운전"
+            },
+            {
+              "code": "13",
+              "classification_number": "1702020113_16v2",
+              "name": "비정상상태 공정운전"
+            },
+            {
+              "code": "14",
+              "classification_number": "1702020114_16v2",
+              "name": "설비관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "1702020115_16v2",
+              "name": "설비점검"
+            },
+            {
+              "code": "16",
+              "classification_number": "1702020116_16v2",
+              "name": "품질분석"
+            },
+            {
+              "code": "17",
+              "classification_number": "1702020117_16v2",
+              "name": "품질관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "1702020118_16v2",
+              "name": "유틸리티 관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "1702020119_16v2",
+              "name": "유틸리티 운전"
+            }
+          ]
+        },
+        "17020202": {
+          "name_20260427": "합성수지제조",
+          "occupation_definition": "합성수지제조는 석유, 천연가스로부터 얻어진 저분자의 유기화학 물질을 주원료로 사용하여 원부원료 관리, 설비운전을 통하여 제품을 생산·출하하고 품질관리, 제조원가 관리, 공정개선, 품질개선을 통해 생산효율·품질을 제고하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1702020201_16v2",
+              "name": "생산계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "1702020202_16v2",
+              "name": "원부원료 관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1702020204_13v1",
+              "name": "재고·출하관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1702020206_13v1",
+              "name": "환경안전보건관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1702020208_13v1",
+              "name": "제조원가관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1702020209_16v2",
+              "name": "공정개선"
+            },
+            {
+              "code": "10",
+              "classification_number": "1702020210_16v2",
+              "name": "품질개선"
+            },
+            {
+              "code": "11",
+              "classification_number": "1702020211_16v2",
+              "name": "가동 전 현장 준비"
+            },
+            {
+              "code": "12",
+              "classification_number": "1702020212_22v3",
+              "name": "단위설비 운전"
+            },
+            {
+              "code": "13",
+              "classification_number": "1702020213_22v3",
+              "name": "주조정실 운전"
+            },
+            {
+              "code": "14",
+              "classification_number": "1702020214_16v2",
+              "name": "품질분석"
+            },
+            {
+              "code": "15",
+              "classification_number": "1702020215_16v2",
+              "name": "품질관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "1702020216_16v2",
+              "name": "설비점검"
+            },
+            {
+              "code": "17",
+              "classification_number": "1702020217_16v2",
+              "name": "설비관리"
+            }
+          ]
+        },
+        "17020203": {
+          "name_20260427": "합섬원료제조",
+          "occupation_definition": "합섬원료제조는 석유, 천연가스 및 석탄으로부터 얻어진 유기·무기화학물질을 주원료로 사용하여 수급관리, 품질관리, 설비유지보수, 공정운전, 공정관리, 안전·관리, 환경관리 등을 통하여 카프로락탐, EG, TPA, AN 등의 합성섬유제품의 원료를 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1702020301_14v1",
+              "name": "합섬원료 수급관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "1702020302_14v1",
+              "name": "합섬원료 원부재료관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "1702020303_22v2",
+              "name": "합섬원료 공정운전"
+            },
+            {
+              "code": "04",
+              "classification_number": "1702020304_14v1",
+              "name": "합섬원료 공정관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "1702020305_14v1",
+              "name": "합섬원료 설비유지보수"
+            },
+            {
+              "code": "06",
+              "classification_number": "1702020306_16v2",
+              "name": "합섬원료 유틸리티관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1702020307_14v1",
+              "name": "합섬원료 품질관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1702020308_16v2",
+              "name": "합섬원료 안전점검"
+            },
+            {
+              "code": "09",
+              "classification_number": "1702020309_16v2",
+              "name": "합섬원료 환경점검"
+            }
+          ]
+        },
+        "17020204": {
+          "name_20260427": "합성고무제조",
+          "occupation_definition": "합성고무제조는 화학적 안정성, 내마모성과 인장강도 향상을 위하여 주로 부타디엔과 기타 유도체를 원료로 원부재료 관리, 원부재료구매계획, 생산·품질관리, 환경안전보건 관리, 설비 유지보수, 공정개선을 통해 고무를 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "1702020402_22v2",
+              "name": "설비운전"
+            },
+            {
+              "code": "03",
+              "classification_number": "1702020403_16v2",
+              "name": "생산·출하관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1702020404_13v1",
+              "name": "품질관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "1702020405_13v1",
+              "name": "환경안전보건관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1702020406_13v1",
+              "name": "설비 유지보수"
+            },
+            {
+              "code": "07",
+              "classification_number": "1702020407_16v2",
+              "name": "공정 이상관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1702020408_16v2",
+              "name": "원가관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1702020409_13v1",
+              "name": "공정개선"
+            },
+            {
+              "code": "10",
+              "classification_number": "1702020410_16v2",
+              "name": "원부재료관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1702020411_16v2",
+              "name": "원부재료구매계획"
+            }
+          ]
+        },
+        "17020205": {
+          "name_20260427": "고분자복합재료제조",
+          "occupation_definition": "고분자복합재료제조는 고객 요구사항과 시장분석에 따라 배합·공정설계, 혼련작업, 공정검사, 제품검사, 품질관리, 품질보증 외주관리, 시설유지보수, 시험제품 생산을 통하여 성능이 향상된 복합재료를 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1702020501_13v1",
+              "name": "고객 요구사항과 시장분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "1702020502_16v2",
+              "name": "배합설계"
+            },
+            {
+              "code": "03",
+              "classification_number": "1702020503_16v2",
+              "name": "공정설계"
+            },
+            {
+              "code": "04",
+              "classification_number": "1702020504_22v3",
+              "name": "혼련작업"
+            },
+            {
+              "code": "05",
+              "classification_number": "1702020505_16v2",
+              "name": "공정검사"
+            },
+            {
+              "code": "06",
+              "classification_number": "1702020506_16v2",
+              "name": "제품검사"
+            },
+            {
+              "code": "08",
+              "classification_number": "1702020508_16v2",
+              "name": "외주관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1702020509_16v2",
+              "name": "시설유지보수"
+            },
+            {
+              "code": "10",
+              "classification_number": "1702020510_13v1",
+              "name": "안전과 환경관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1702020511_16v1",
+              "name": "시험제품 생산"
+            },
+            {
+              "code": "12",
+              "classification_number": "1702020512_16v1",
+              "name": "혼련작업 안정화 조건조정"
+            },
+            {
+              "code": "13",
+              "classification_number": "1702020513_16v2",
+              "name": "품질관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "1702020514_16v2",
+              "name": "품질보증"
+            }
+          ]
+        },
+        "17020206": {
+          "name_20260427": "기능성고분자제조",
+          "occupation_definition": "기능성고분자제조는 기술동향과 경제성 분석, 분자설계, 중합, 개질, 물성측정, 해석, 분석, 생산성 향상, 품질보증과 인증, 안전·환경 점검을 통하여 제품을 생산하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1702020601_13v1",
+              "name": "기술동향과 경제성 분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "1702020602_16v2",
+              "name": "기능성고분자 설계"
+            },
+            {
+              "code": "03",
+              "classification_number": "1702020603_16v2",
+              "name": "기능성고분자 중합"
+            },
+            {
+              "code": "04",
+              "classification_number": "1702020604_22v2",
+              "name": "기능성고분자 개질"
+            },
+            {
+              "code": "06",
+              "classification_number": "1702020606_16v2",
+              "name": "기능성고분자 분석"
+            },
+            {
+              "code": "07",
+              "classification_number": "1702020607_13v1",
+              "name": "기능성고분자 후가공성 평가"
+            },
+            {
+              "code": "08",
+              "classification_number": "1702020608_13v1",
+              "name": "공정개선"
+            },
+            {
+              "code": "09",
+              "classification_number": "1702020609_13v1",
+              "name": "품질보증과 인증"
+            },
+            {
+              "code": "10",
+              "classification_number": "1702020610_16v2",
+              "name": "안전·환경 점검"
+            },
+            {
+              "code": "11",
+              "classification_number": "1702020611_16v2",
+              "name": "기능성고분자 물성측정"
+            },
+            {
+              "code": "12",
+              "classification_number": "1702020612_16v2",
+              "name": "기능성고분자 물성해석"
+            }
+          ]
+        }
+      },
+      "170203": {
+        "17020302": {
+          "name_20260427": "산·알카리제조",
+          "occupation_definition": "산업 전반에 기초 원료로 사용되는 산류, 알카리류의 제품을 생산·출하하기 위하여 유틸리티와 원료, 공정개선에 따른 생산, 설비, 품질을 관리하고 환경과 안전을 고려하여 제품을 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1702030201_17v2",
+              "name": "원·부재료 관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "1702030203_17v2",
+              "name": "공정개선"
+            },
+            {
+              "code": "04",
+              "classification_number": "1702030204_17v2",
+              "name": "생산관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "1702030205_17v2",
+              "name": "설비관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1702030206_17v2",
+              "name": "품질관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1702030207_17v2",
+              "name": "안전과 보건관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1702030208_17v2",
+              "name": "환경관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1702030209_17v2",
+              "name": "유틸리티 운영과 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1702030210_17v2",
+              "name": "제품 보관과 출하"
+            },
+            {
+              "code": "11",
+              "classification_number": "1702030211_17v2",
+              "name": "산 제품생산"
+            },
+            {
+              "code": "12",
+              "classification_number": "1702030212_17v2",
+              "name": "알카리 제품생산"
+            }
+          ]
+        }
+      }
+    },
+    "1703": {
+      "170300": {
+        "17030001": {
+          "name_20260427": "정밀화학생산",
+          "occupation_definition": "정밀화학 생산은 유·무기화학의 기초 원료를 사용하여 배합, 합성, 혼합, 여과, 정제, 건조 등의 공정을 거쳐 고부가가치의 중간체, 중합체, 완제품 등을 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1703000101_21v1",
+              "name": "정밀화학제품 제조 계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "1703000102_21v1",
+              "name": "정밀화학제품 제조 표준 작성"
+            },
+            {
+              "code": "03",
+              "classification_number": "1703000103_21v1",
+              "name": "정밀화학제품 제조 설비 점검"
+            },
+            {
+              "code": "04",
+              "classification_number": "1703000104_21v1",
+              "name": "정밀화학제품 제조 준비"
+            },
+            {
+              "code": "05",
+              "classification_number": "1703000105_21v1",
+              "name": "정밀화학제품 단량체 합성"
+            },
+            {
+              "code": "06",
+              "classification_number": "1703000106_21v1",
+              "name": "정밀화학제품 중합"
+            },
+            {
+              "code": "07",
+              "classification_number": "1703000107_21v1",
+              "name": "정밀화학제품 혼합"
+            },
+            {
+              "code": "08",
+              "classification_number": "1703000108_21v1",
+              "name": "정밀화학제품 분리ㆍ정제"
+            },
+            {
+              "code": "09",
+              "classification_number": "1703000109_21v1",
+              "name": "정밀화학제품 제제·제형화"
+            },
+            {
+              "code": "10",
+              "classification_number": "1703000110_21v1",
+              "name": "정밀화학제품 포장"
+            },
+            {
+              "code": "11",
+              "classification_number": "1703000111_21v1",
+              "name": "정밀화학제품 공정검사"
+            },
+            {
+              "code": "12",
+              "classification_number": "1703000112_21v1",
+              "name": "정밀화학제품 제조 작업관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "1703000113_21v1",
+              "name": "정밀화학제품 제조 안전·환경·보건·위생 관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "1703000114_21v1",
+              "name": "정밀화학제품 생산성 개선"
+            },
+            {
+              "code": "15",
+              "classification_number": "1703000115_21v1",
+              "name": "정밀화학제품 공정관리 계획 수립"
+            },
+            {
+              "code": "16",
+              "classification_number": "1703000116_21v1",
+              "name": "정밀화학제품 생산실적 관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "1703000117_21v1",
+              "name": "정밀화학제품 생산 설비 운영 관리"
+            }
+          ]
+        }
+      },
+      "170301": {
+        "17030102": {
+          "name_20260427": "농약제조",
+          "occupation_definition": "농약제조는 고품질 농산물 생산과 수량증대를 위한 제품을 연구개발하고 원·부자재를 이용하여 분쇄, 혼합, 코팅, 흡착, 충진, 포장 검사 등의 공정작업을 통하여 살균제, 살충제, 제초제, 생장조정제 등을 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1703010201_17v2",
+              "name": "생산계획"
+            },
+            {
+              "code": "02",
+              "classification_number": "1703010202_17v2",
+              "name": "시제품제조"
+            },
+            {
+              "code": "03",
+              "classification_number": "1703010203_17v2",
+              "name": "제품생산"
+            },
+            {
+              "code": "04",
+              "classification_number": "1703010204_17v2",
+              "name": "부적합선별·재가공"
+            },
+            {
+              "code": "05",
+              "classification_number": "1703010205_17v2",
+              "name": "품질관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1703010206_13v1",
+              "name": "설비유지·보수"
+            },
+            {
+              "code": "07",
+              "classification_number": "1703010207_17v2",
+              "name": "협력업체 관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1703010208_17v2",
+              "name": "안전관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1703010209_17v2",
+              "name": "행정보고"
+            },
+            {
+              "code": "10",
+              "classification_number": "1703010210_17v1",
+              "name": "제품개발 계획수립"
+            },
+            {
+              "code": "11",
+              "classification_number": "1703010211_17v1",
+              "name": "시험용제품평가"
+            },
+            {
+              "code": "12",
+              "classification_number": "1703010212_17v1",
+              "name": "제품 등록"
+            },
+            {
+              "code": "13",
+              "classification_number": "1703010213_17v1",
+              "name": "제품 생산기준서이관"
+            },
+            {
+              "code": "14",
+              "classification_number": "1703010214_21v2",
+              "name": "환경관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "1703010215_21v1",
+              "name": "보관관리"
+            }
+          ]
+        },
+        "17030104": {
+          "name_20260427": "무기질비료제조",
+          "occupation_definition": "무기질 비료 제조는 식물 생장에 필요한 물질을 공급하기 위하여 천연 광물, 기초 화학 물질을 주원료로 물리적, 화학적 처리 공정을 거쳐 질소, 인산, 칼리, 기타 식물 영양소를 함유하는 단일 비료와 복합 비료를 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1703010401_19v2",
+              "name": "비료 원료 구매 관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "1703010402_13v1",
+              "name": "질소질 비료 생산"
+            },
+            {
+              "code": "03",
+              "classification_number": "1703010403_19v2",
+              "name": "인산질 비료 생산"
+            },
+            {
+              "code": "04",
+              "classification_number": "1703010404_19v2",
+              "name": "칼리질 비료 생산"
+            },
+            {
+              "code": "05",
+              "classification_number": "1703010405_19v2",
+              "name": "복합 비료 생산"
+            },
+            {
+              "code": "06",
+              "classification_number": "1703010406_19v2",
+              "name": "토양 개량제와 미량 요소 비료 생산"
+            },
+            {
+              "code": "07",
+              "classification_number": "1703010407_13v1",
+              "name": "생산 계획과 공정 관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1703010408_13v1",
+              "name": "생산 설비 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1703010409_19v2",
+              "name": "비료 품질 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1703010411_19v2",
+              "name": "비료 제조 안전 관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1703010412_19v2",
+              "name": "비료 제조 환경 관리"
+            }
+          ]
+        }
+      },
+      "170302": {
+        "17030201": {
+          "name_20260427": "계면활성제제조",
+          "occupation_definition": "계면활성제제조는 화장품, 생활용품을 비롯한 산업전반에서 계면 특성을 효과적으로 바꾸기 위하여 친수기와 소수기를 천연과 석유계로부터 도입하고, 화학적, 생화학적 방법에 의하여 합성, 혼합, 분리, 정제 등의 과정을 거쳐 계면활성제 생산을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1703020101_24v3",
+              "name": "계면활성제 생산계획"
+            },
+            {
+              "code": "04",
+              "classification_number": "1703020104_24v3",
+              "name": "계면활성제 포장·출하 작업"
+            },
+            {
+              "code": "07",
+              "classification_number": "1703020107_24v2",
+              "name": "계면활성제 교육·훈련"
+            },
+            {
+              "code": "08",
+              "classification_number": "1703020108_24v2",
+              "name": "계면활성제 생산관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1703020109_24v3",
+              "name": "계면활성제 생산준비"
+            },
+            {
+              "code": "10",
+              "classification_number": "1703020110_24v3",
+              "name": "계면활성제 생산작업"
+            },
+            {
+              "code": "11",
+              "classification_number": "1703020111_24v3",
+              "name": "계면활성제 작업공정 관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1703020112_24v2",
+              "name": "계면활성제 선별공정 관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "1703020113_24v3",
+              "name": "계면활성제 품질검사"
+            },
+            {
+              "code": "14",
+              "classification_number": "1703020114_24v3",
+              "name": "계면활성제 품질관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "1703020115_24v3",
+              "name": "계면활성제 설비 유지보수작업"
+            },
+            {
+              "code": "16",
+              "classification_number": "1703020116_24v3",
+              "name": "계면활성제 설비 유지관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "1703020117_24v2",
+              "name": "계면활성제 환경점검"
+            },
+            {
+              "code": "18",
+              "classification_number": "1703020118_24v2",
+              "name": "계면활성제 환경관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "1703020119_24v2",
+              "name": "계면활성제 안전점검"
+            },
+            {
+              "code": "20",
+              "classification_number": "1703020120_24v2",
+              "name": "계면활성제 안전관리"
+            }
+          ]
+        },
+        "17030202": {
+          "name_20260427": "첨가제제조",
+          "occupation_definition": "첨가제제조는 화학제품의 성능을 향상, 또는 부가가치를 높이거나, 제조공정을 용이하게 하기 위해 사용되는 특수한 목적의 기능을 갖는 첨가제를 생산하고 제공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1703020201_24v3",
+              "name": "첨가제제조 기준서 검토"
+            },
+            {
+              "code": "02",
+              "classification_number": "1703020202_24v3",
+              "name": "첨가제 시험생산"
+            },
+            {
+              "code": "03",
+              "classification_number": "1703020203_24v3",
+              "name": "첨가제 원부재료 관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1703020204_24v3",
+              "name": "첨가제 생산"
+            },
+            {
+              "code": "05",
+              "classification_number": "1703020205_24v2",
+              "name": "첨가제 품질관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1703020206_24v2",
+              "name": "첨가제 포장·출하관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1703020208_24v3",
+              "name": "첨가제제조 환경점검"
+            },
+            {
+              "code": "09",
+              "classification_number": "1703020209_24v3",
+              "name": "첨가제제조 환경관리"
+            }
+          ]
+        },
+        "17030203": {
+          "name_20260427": "색소(염·안료)제조",
+          "occupation_definition": "색소(염료·안료)제조란 산업용 또는 소비형 제품에 착색, 표시, 정보기록, 감지 등의 기능을 부여하기 위해 각종 화학 원료와 제조시설을 이용하여 합성, 건조, 분쇄 등의 공정을 거쳐 반응성염료, 산성염료, 분산염료, 유기안료, 무기안료, 형광안료 등의 색소화합물을 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1703020301_20v2",
+              "name": "색소제조 생산계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "1703020302_14v1",
+              "name": "색소제조 시험생산"
+            },
+            {
+              "code": "03",
+              "classification_number": "1703020303_14v1",
+              "name": "색소제조 원료검수·관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1703020304_20v2",
+              "name": "색소제조 제품생산"
+            },
+            {
+              "code": "05",
+              "classification_number": "1703020305_14v1",
+              "name": "색소제조 품질관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1703020306_14v1",
+              "name": "색소제조 창고·출하관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1703020307_20v2",
+              "name": "색소제조 설비유지관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1703020308_20v2",
+              "name": "색소제조 안전관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1703020309_20v2",
+              "name": "색소제조 환경관리"
+            }
+          ]
+        },
+        "17030204": {
+          "name_20260427": "도료제조",
+          "occupation_definition": "도료제조는 피도물의 보호, 미관, 특수기능성을 부여하기 위하여 안료와 수지, 용제, 첨가제를 주원료로 배합, 분산, 포장공정을 통하여 건축용, 선박용, 자동차용, 산업용 등의 도료를 생산하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1703020401_24v3",
+              "name": "도료제조 생산계획"
+            },
+            {
+              "code": "02",
+              "classification_number": "1703020402_24v3",
+              "name": "도료제조 표준서검토"
+            },
+            {
+              "code": "03",
+              "classification_number": "1703020403_24v3",
+              "name": "도료제조 원재료관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "1703020405_24v3",
+              "name": "도료제조 외주관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1703020410_24v2",
+              "name": "도료 배합설계"
+            },
+            {
+              "code": "11",
+              "classification_number": "1703020411_24v2",
+              "name": "합성수지 배합설계"
+            },
+            {
+              "code": "12",
+              "classification_number": "1703020412_24v3",
+              "name": "도료 생산"
+            },
+            {
+              "code": "13",
+              "classification_number": "1703020413_24v3",
+              "name": "도료제조 공정검사"
+            },
+            {
+              "code": "14",
+              "classification_number": "1703020414_24v2",
+              "name": "도료제조 공정개선"
+            },
+            {
+              "code": "15",
+              "classification_number": "1703020415_24v3",
+              "name": "도료제조 설비점검"
+            },
+            {
+              "code": "16",
+              "classification_number": "1703020416_24v3",
+              "name": "도료제조 설비관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "1703020417_24v3",
+              "name": "도료제조 품질검사"
+            },
+            {
+              "code": "18",
+              "classification_number": "1703020418_24v3",
+              "name": "도료제조 품질관리"
+            },
+            {
+              "code": "23",
+              "classification_number": "1703020423_24v2",
+              "name": "도료 조색"
+            },
+            {
+              "code": "24",
+              "classification_number": "1703020424_24v2",
+              "name": "도료 신뢰성 시험"
+            },
+            {
+              "code": "25",
+              "classification_number": "1703020425_24v3",
+              "name": "도료제조 안전관리"
+            },
+            {
+              "code": "26",
+              "classification_number": "1703020426_24v3",
+              "name": "도료제조 환경관리"
+            }
+          ]
+        },
+        "17030205": {
+          "name_20260427": "접착제제조",
+          "occupation_definition": "접착제 제조는 제반 산업분야에서 이종 혹은 동종의 물체를 결합·부착·봉합하기 위하여 유·무기 원료를 합성이나 혼합공정을 거쳐 아크릴, 우레탄, 에폭시, 실리콘 등의 각종 점·접착제를 생산하는 직무이다.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1703020501_24v2",
+              "name": "접착제제조 생산계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "1703020502_24v3",
+              "name": "접착제제조 원부재료 취급"
+            },
+            {
+              "code": "03",
+              "classification_number": "1703020503_24v2",
+              "name": "접착제 생산"
+            },
+            {
+              "code": "04",
+              "classification_number": "1703020504_24v2",
+              "name": "접착제제조 품질관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "1703020505_24v2",
+              "name": "접착제제조 설비 유지·관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1703020506_24v2",
+              "name": "접착제제조 보관·출하관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1703020508_24v2",
+              "name": "접착제제조 환경관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1703020509_24v3",
+              "name": "접착제제조 안전점검"
+            },
+            {
+              "code": "10",
+              "classification_number": "1703020510_24v3",
+              "name": "접착제제조 안전관리"
+            }
+          ]
+        },
+        "17030206": {
+          "name_20260427": "화약류제조",
+          "occupation_definition": "화약류 제조는 화약, 폭약, 기폭약, 화공품 및 꽃불류 등의 화약을 제조하고 화약제품이 안전하게 관리 및 이송할 수 있도록 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1703020601_22v1",
+              "name": "화약류 반응 파악"
+            },
+            {
+              "code": "02",
+              "classification_number": "1703020602_22v2",
+              "name": "합성화약류 제조"
+            },
+            {
+              "code": "03",
+              "classification_number": "1703020603_22v2",
+              "name": "혼합화약류 제조"
+            },
+            {
+              "code": "04",
+              "classification_number": "1703020604_22v2",
+              "name": "뇌관·도폭선·도화선 제조"
+            },
+            {
+              "code": "05",
+              "classification_number": "1703020605_22v2",
+              "name": "꽃불류·신호기류 제조"
+            },
+            {
+              "code": "06",
+              "classification_number": "1703020606_22v2",
+              "name": "화약류 품질관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1703020607_22v2",
+              "name": "화약류 물류관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1703020608_22v2",
+              "name": "화약류 위해예방규정 적용"
+            }
+          ]
+        }
+      },
+      "170306": {
+        "17030601": {
+          "name_20260427": "의약품생산",
+          "occupation_definition": "의약품 생산은 질병을 진단, 치료, 경감, 처치, 또는 예방할 목적으로 사용하는 의약품을 제조하기 위해 원료, 제조시설, 포장재 등을 이용하여 GMP규정에 따라 고형제, 반고형제, 액제, 주사제 등의 의약품을 제조하고 의약품제조시설을 관리하며 의약품 생산계획 등의 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1703060101_21v1",
+              "name": "환경·안전·위생관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "1703060102_21v1",
+              "name": "생산계획"
+            },
+            {
+              "code": "03",
+              "classification_number": "1703060103_21v1",
+              "name": "보관관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1703060104_21v1",
+              "name": "제조설비 관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "1703060105_21v1",
+              "name": "제조조건 설정"
+            },
+            {
+              "code": "06",
+              "classification_number": "1703060106_21v1",
+              "name": "공정 밸리데이션"
+            },
+            {
+              "code": "07",
+              "classification_number": "1703060107_21v1",
+              "name": "타정·충진·코팅"
+            },
+            {
+              "code": "08",
+              "classification_number": "1703060108_21v1",
+              "name": "선별·포장"
+            },
+            {
+              "code": "09",
+              "classification_number": "1703060109_21v1",
+              "name": "공기조화장치 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1703060110_21v1",
+              "name": "제조용수 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1703060111_21v1",
+              "name": "원료칭량"
+            },
+            {
+              "code": "12",
+              "classification_number": "1703060112_21v1",
+              "name": "혼합 · 과립화"
+            },
+            {
+              "code": "13",
+              "classification_number": "1703060113_21v1",
+              "name": "주사제 조제"
+            },
+            {
+              "code": "14",
+              "classification_number": "1703060114_21v1",
+              "name": "주사제 세척 · 충전"
+            },
+            {
+              "code": "15",
+              "classification_number": "1703060115_21v1",
+              "name": "주사제 동결건조 · 멸균"
+            },
+            {
+              "code": "16",
+              "classification_number": "1703060116_21v1",
+              "name": "액제 조제"
+            },
+            {
+              "code": "17",
+              "classification_number": "1703060117_21v1",
+              "name": "액제 세척 · 충전"
+            },
+            {
+              "code": "18",
+              "classification_number": "1703060118_21v1",
+              "name": "반고형제 조제 · 충전"
+            },
+            {
+              "code": "19",
+              "classification_number": "1703060119_21v1",
+              "name": "경피흡수제 제조"
+            }
+          ]
+        },
+        "17030602": {
+          "name_20260427": "의약품품질관리",
+          "occupation_definition": "의약품 품질관리는 질병을 진단, 치료, 경감, 처치, 또는 예방할 목적으로 사용하는 의약품 제조과정과 의약품의 품질을 관리하기 위해 GMP규정에 따라 QC, QA, 밸리데이션, 등의 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1703060201_21v1",
+              "name": "품질검사관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "1703060202_21v1",
+              "name": "시험방법 밸리데이션"
+            },
+            {
+              "code": "03",
+              "classification_number": "1703060203_21v1",
+              "name": "원부자재 품질검사"
+            },
+            {
+              "code": "04",
+              "classification_number": "1703060204_21v1",
+              "name": "공정ㆍ완제품 품질검사"
+            },
+            {
+              "code": "05",
+              "classification_number": "1703060205_21v1",
+              "name": "GMP문서ㆍ교육관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1703060206_21v1",
+              "name": "품질보증"
+            },
+            {
+              "code": "07",
+              "classification_number": "1703060207_21v1",
+              "name": "제품표준서 관리"
+            }
+          ]
+        },
+        "17030603": {
+          "name_20260427": "의약품연구개발",
+          "occupation_definition": "의약품 연구개발은 약학, 화학, 생화학, 화학공학 등의 지식을 바탕으로 의약품을 개발하기 위하여 의약품 연구개발 계획수립, 시험법 개발, 제형 개발, 의약품 시제품평가, 제조공정 기술이전, 스케일업, 임상시험약 준비, 의약품 인허가 등의 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1703060301_21v1",
+              "name": "의약품 연구개발 계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "1703060302_21v1",
+              "name": "후보화합물 설계·도출"
+            },
+            {
+              "code": "03",
+              "classification_number": "1703060303_21v1",
+              "name": "분석법 개발"
+            },
+            {
+              "code": "04",
+              "classification_number": "1703060304_21v1",
+              "name": "제형설계"
+            },
+            {
+              "code": "05",
+              "classification_number": "1703060305_21v1",
+              "name": "제조공정 기술이전"
+            },
+            {
+              "code": "06",
+              "classification_number": "1703060306_21v1",
+              "name": "허가용 품질평가"
+            },
+            {
+              "code": "07",
+              "classification_number": "1703060307_21v1",
+              "name": "임상시험약 준비"
+            },
+            {
+              "code": "08",
+              "classification_number": "1703060308_21v1",
+              "name": "의약품 인허가"
+            }
+          ]
+        },
+        "17030604": {
+          "name_20260427": "의약품비임상시험",
+          "occupation_definition": "의약품비임상시험(nonclinical study)이란은 의약품의 안전성과 유효성을 증명할 목적으로 동물 및 세포 등을 대상으로 해당 약물의 약동, 약력, 약리 효과를 확인하고 독성 및 이상반응을 조사하기 위해 비임상시험 계획수립, 동물관리, 시험물질관리, 생체시료분석, 약효평가, 약동력학평가, 독성평가, 병리검사, 시험결과 해석, 신뢰성보증 등을 실시하고 인허가 자료를 작성하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1703060401_18v1",
+              "name": "비임상시험 계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "1703060402_18v1",
+              "name": "비임상시험 동물관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "1703060403_18v1",
+              "name": "시험물질관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1703060404_18v1",
+              "name": "생체시료분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "1703060405_18v1",
+              "name": "비임상 약효평가"
+            },
+            {
+              "code": "06",
+              "classification_number": "1703060406_18v1",
+              "name": "비임상 약동력학평가"
+            },
+            {
+              "code": "07",
+              "classification_number": "1703060407_18v1",
+              "name": "비임상 독성평가"
+            },
+            {
+              "code": "08",
+              "classification_number": "1703060408_18v1",
+              "name": "비임상시험 병리검사"
+            },
+            {
+              "code": "09",
+              "classification_number": "1703060409_18v1",
+              "name": "비임상 시험결과 해석"
+            },
+            {
+              "code": "10",
+              "classification_number": "1703060410_18v1",
+              "name": "신뢰성 보증"
+            },
+            {
+              "code": "11",
+              "classification_number": "1703060411_18v1",
+              "name": "인허가 자료작성"
+            }
+          ]
+        },
+        "17030605": {
+          "name_20260427": "의약품임상시험",
+          "occupation_definition": "",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1703060501_24v1",
+              "name": "임상시험 계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "1703060502_24v1",
+              "name": "임상시험 프로젝트 관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "1703060503_24v1",
+              "name": "임상시험 모니터링"
+            },
+            {
+              "code": "04",
+              "classification_number": "1703060504_24v1",
+              "name": "임상시험 문서관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "1703060505_24v1",
+              "name": "임상시험 품질보증"
+            },
+            {
+              "code": "06",
+              "classification_number": "1703060506_24v1",
+              "name": "임상시험용 의약품 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1703060507_24v1",
+              "name": "임상시험 수행"
+            },
+            {
+              "code": "08",
+              "classification_number": "1703060508_24v1",
+              "name": "임상시험 데이터 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1703060509_24v1",
+              "name": "임상시험 통계"
+            },
+            {
+              "code": "10",
+              "classification_number": "1703060510_24v1",
+              "name": "임상시험 계획 승인"
+            },
+            {
+              "code": "11",
+              "classification_number": "1703060511_24v1",
+              "name": "임상시험 안전성 관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1703060512_24v1",
+              "name": "임상시험 결과 보고"
+            }
+          ]
+        }
+      },
+      "170307": {
+        "17030701": {
+          "name_20260427": "화장품생산",
+          "occupation_definition": "화장품 생산은 생산성, 품질, 납기 등의 설정된 목표를 달성하기 위하여 원료 물질의 칭량부터 혼합(가용화·유화·분산), 충전(1차 포장), 2차 포장 및 표시 등의 일련의 작업을 기준서에 따라 생산 설비와 인력을 이용하여 화장품을 제조하는 것으로서 생산 계획, 생산 관리, 생산 지원, 시설 유지, 공정 개선 등의 간접적인 직무까지 포함하여 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1703070101_21v1",
+              "name": "화장품 생산 관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "1703070102_21v1",
+              "name": "화장품 생산 계획"
+            },
+            {
+              "code": "03",
+              "classification_number": "1703070103_21v1",
+              "name": "화장품 외주 관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1703070104_21v1",
+              "name": "화장품 제조 기준서 관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "1703070105_21v1",
+              "name": "화장품 제조 공정 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1703070106_21v1",
+              "name": "화장품 제조 준비"
+            },
+            {
+              "code": "07",
+              "classification_number": "1703070107_21v1",
+              "name": "기초 화장품 제조"
+            },
+            {
+              "code": "08",
+              "classification_number": "1703070108_21v1",
+              "name": "색조 화장품 제조"
+            },
+            {
+              "code": "09",
+              "classification_number": "1703070109_21v1",
+              "name": "모발 화장품 제조"
+            },
+            {
+              "code": "10",
+              "classification_number": "1703070110_21v1",
+              "name": "바디 화장품 제조"
+            },
+            {
+              "code": "11",
+              "classification_number": "1703070111_21v1",
+              "name": "특수 제형 화장품 제조"
+            },
+            {
+              "code": "12",
+              "classification_number": "1703070112_21v1",
+              "name": "화장품 포장 작업"
+            },
+            {
+              "code": "13",
+              "classification_number": "1703070113_21v1",
+              "name": "화장품 위생·안전 관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "1703070114_21v1",
+              "name": "화장품 제조소 환경 관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "1703070115_21v1",
+              "name": "화장품 원자재 조달 관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "1703070116_21v1",
+              "name": "화장품 원자재 보관 관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "1703070117_21v1",
+              "name": "화장품 완제품 물류 관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "1703070118_21v1",
+              "name": "화장품 생산 설비 관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "1703070119_21v1",
+              "name": "화장품 생산 설비 유지·보수"
+            }
+          ]
+        },
+        "17030702": {
+          "name_20260427": "화장품품질관리",
+          "occupation_definition": "화장품 품질관리는 화장품의 품질 목표 달성과 신뢰성 확보를 위하여 CGMP 규정에 따른 품질 관리, 품질 보증, 시험 장비 관리, 원료·자재·제품의 품질 검사, 관능 검사, 미생물 시험, 안전 기준 시험, 기능성 화장품 시험 등의 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1703070201_21v1",
+              "name": "화장품 품질 보증"
+            },
+            {
+              "code": "02",
+              "classification_number": "1703070202_21v1",
+              "name": "화장품 GMP 관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "1703070203_21v1",
+              "name": "화장품 시험 장비 관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1703070204_21v1",
+              "name": "화장품 원료 품질검사"
+            },
+            {
+              "code": "05",
+              "classification_number": "1703070205_21v1",
+              "name": "화장품 자재 품질검사"
+            },
+            {
+              "code": "06",
+              "classification_number": "1703070206_21v1",
+              "name": "화장품 제품 품질검사"
+            },
+            {
+              "code": "07",
+              "classification_number": "1703070207_21v1",
+              "name": "화장품 관능검사"
+            },
+            {
+              "code": "08",
+              "classification_number": "1703070208_21v1",
+              "name": "화장품 미생물 시험"
+            },
+            {
+              "code": "09",
+              "classification_number": "1703070209_21v1",
+              "name": "화장품 안전기준 시험"
+            },
+            {
+              "code": "10",
+              "classification_number": "1703070210_21v1",
+              "name": "기능성 화장품 시험"
+            }
+          ]
+        },
+        "17030703": {
+          "name_20260427": "화장품연구개발",
+          "occupation_definition": "화장품 연구개발은 고객의 요구 품질에 충족하는 화장품을 개발하기 위하여 화학, 물리학, 생물학, 인체 생리학, 소비자 심리학 등 과학적 지식을 바탕으로 화장품 상품 기획, 화장품 처방·제형 개발, 화장품 소재 개발, 화장품 유효성·안전성 연구, 화장품 포장재 개발, 양산 시제품 제조 등의 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1703070301_21v1",
+              "name": "화장품 상품 기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "1703070302_21v1",
+              "name": "화장품 처방 연구개발"
+            },
+            {
+              "code": "03",
+              "classification_number": "1703070303_21v1",
+              "name": "기초화장품 처방 연구개발"
+            },
+            {
+              "code": "04",
+              "classification_number": "1703070304_21v1",
+              "name": "색조화장품 처방 연구개발"
+            },
+            {
+              "code": "05",
+              "classification_number": "1703070305_21v1",
+              "name": "모발화장품 처방 연구개발"
+            },
+            {
+              "code": "06",
+              "classification_number": "1703070306_21v1",
+              "name": "화장품 소재 연구개발"
+            },
+            {
+              "code": "07",
+              "classification_number": "1703070307_21v1",
+              "name": "화장품 유효성 연구"
+            },
+            {
+              "code": "08",
+              "classification_number": "1703070308_21v1",
+              "name": "화장품 안전성 연구"
+            },
+            {
+              "code": "09",
+              "classification_number": "1703070309_21v1",
+              "name": "화장품 포장재 개발"
+            },
+            {
+              "code": "10",
+              "classification_number": "1703070310_21v1",
+              "name": "화장품 양산 시제품 제조"
+            }
+          ]
+        }
+      }
+    },
+    "1704": {
+      "170401": {
+        "17040101": {
+          "name_20260427": "압출성형",
+          "occupation_definition": "압출성형은 고객이 요구하는 압출성형품 제조를 위해 원재료를 압출성형기로 용융하고 가압하여 다이(Die)를 통해 연속적으로 플라스틱 필름, 파이프류의 제품을 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1704010101_24v4",
+              "name": "압출제품 사양서 검토"
+            },
+            {
+              "code": "03",
+              "classification_number": "1704010103_24v4",
+              "name": "압출제품 원부재료 선택"
+            },
+            {
+              "code": "06",
+              "classification_number": "1704010106_24v4",
+              "name": "압출제품 후가공"
+            },
+            {
+              "code": "07",
+              "classification_number": "1704010107_17v3",
+              "name": "압출설비 점검"
+            },
+            {
+              "code": "09",
+              "classification_number": "1704010109_17v3",
+              "name": "압출성형 원가관리"
+            },
+            {
+              "code": "23",
+              "classification_number": "1704010123_17v3",
+              "name": "압출 작업"
+            },
+            {
+              "code": "24",
+              "classification_number": "1704010124_22v4",
+              "name": "압출제품 공정검사"
+            },
+            {
+              "code": "27",
+              "classification_number": "1704010127_17v3",
+              "name": "압출제품 부적합관리"
+            },
+            {
+              "code": "30",
+              "classification_number": "1704010130_17v3",
+              "name": "압출성형 환경관리"
+            },
+            {
+              "code": "43",
+              "classification_number": "1704010143_17v3",
+              "name": "압출작업 준비"
+            },
+            {
+              "code": "44",
+              "classification_number": "1704010144_17v3",
+              "name": "압출제품 품질관리"
+            },
+            {
+              "code": "45",
+              "classification_number": "1704010145_24v4",
+              "name": "압출성형 안전관리"
+            }
+          ]
+        },
+        "17040102": {
+          "name_20260427": "코팅",
+          "occupation_definition": "",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1704010201_24v3",
+              "name": "코팅제품 사양 분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "1704010202_18v2",
+              "name": "코팅제품 설계"
+            },
+            {
+              "code": "04",
+              "classification_number": "1704010204_18v2",
+              "name": "코팅 재료 배합 공정"
+            },
+            {
+              "code": "05",
+              "classification_number": "1704010205_24v3",
+              "name": "코팅 공정 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1704010206_18v2",
+              "name": "코팅 생산 작업"
+            },
+            {
+              "code": "07",
+              "classification_number": "1704010207_24v3",
+              "name": "코팅 공정 개선"
+            },
+            {
+              "code": "08",
+              "classification_number": "1704010208_24v3",
+              "name": "코팅 품질 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1704010209_18v2",
+              "name": "코팅 설비 유지보수"
+            },
+            {
+              "code": "10",
+              "classification_number": "1704010210_18v2",
+              "name": "코팅 안전 환경 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1704010211_18v2",
+              "name": "코팅 소재 선정"
+            },
+            {
+              "code": "12",
+              "classification_number": "1704010212_18v2",
+              "name": "코팅 작업 준비"
+            },
+            {
+              "code": "13",
+              "classification_number": "1704010213_18v1",
+              "name": "코팅제품 검사"
+            }
+          ]
+        },
+        "17040103": {
+          "name_20260427": "중공·진공성형",
+          "occupation_definition": "중공 진공 성형은 성형품 제조를 위하여 공기의 흐름을 이용한 성형기와 중공진공금형을 활용하고 성형품 설계, 공정설계, 성형, 품질관리, 후 가공, 시설유지·보수 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1704010301_22v3",
+              "name": "중공·진공성형 고객 요구 검토"
+            },
+            {
+              "code": "02",
+              "classification_number": "1704010302_22v2",
+              "name": "성형품 설계"
+            },
+            {
+              "code": "03",
+              "classification_number": "1704010303_14v1",
+              "name": "중공·진공성형 공정설계"
+            },
+            {
+              "code": "04",
+              "classification_number": "1704010304_20v2",
+              "name": "중공·진공성형 시험 생산"
+            },
+            {
+              "code": "05",
+              "classification_number": "1704010305_14v1",
+              "name": "중공·진공성형 생산"
+            },
+            {
+              "code": "06",
+              "classification_number": "1704010306_14v1",
+              "name": "중공·진공성형 부적합대책 수립"
+            },
+            {
+              "code": "07",
+              "classification_number": "1704010307_14v1",
+              "name": "중공·진공성형 후가공"
+            },
+            {
+              "code": "08",
+              "classification_number": "1704010308_22v2",
+              "name": "중공·진공성형 품질보증"
+            },
+            {
+              "code": "09",
+              "classification_number": "1704010309_14v1",
+              "name": "중공·진공성형 설비 유지보수"
+            },
+            {
+              "code": "10",
+              "classification_number": "1704010310_14v1",
+              "name": "중공·진공성형 안전환경관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1704010311_22v1",
+              "name": "중공·진공성형 공정검사"
+            }
+          ]
+        },
+        "17040104": {
+          "name_20260427": "컴파운딩",
+          "occupation_definition": "컴파운딩은 플라스틱 성형품에 기능과 특성을 부여하기 위하여 2종 이상의 소재를 혼합하는 공정으로 최적의 배합과 공정설계를 통해 컴파운딩 작업, 품질관리와 사전, 사후작업을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1704010401_14v1",
+              "name": "컴파운딩 사양서 검토"
+            },
+            {
+              "code": "02",
+              "classification_number": "1704010402_14v1",
+              "name": "배합설계"
+            },
+            {
+              "code": "03",
+              "classification_number": "1704010403_14v1",
+              "name": "컴파운딩 공정설계"
+            },
+            {
+              "code": "04",
+              "classification_number": "1704010404_20v2",
+              "name": "컴파운딩 작업"
+            },
+            {
+              "code": "05",
+              "classification_number": "1704010405_14v1",
+              "name": "컴파운딩 후단공정작업"
+            },
+            {
+              "code": "06",
+              "classification_number": "1704010406_14v1",
+              "name": "컴파운딩 품질관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1704010407_14v1",
+              "name": "컴파운딩 설비 점검"
+            },
+            {
+              "code": "08",
+              "classification_number": "1704010408_14v1",
+              "name": "컴파운딩 사후관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1704010409_14v1",
+              "name": "컴파운딩 원가관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1704010410_20v2",
+              "name": "컴파운딩 안전환경관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1704010411_22v1",
+              "name": "재생플라스틱 제품생산"
+            }
+          ]
+        },
+        "17040105": {
+          "name_20260427": "사출성형",
+          "occupation_definition": "사출성형은 고객이 요구하는 생활용품, 자동차·가전 부품 등을 제조하기 위하여 사출성형기에 장착된 금형 내에 플라스틱용융물을 주입하고 냉각, 취출의 성형 싸이클을 통해 동일한 제품을 대량으로 생산하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1704010501_17v3",
+              "name": "사출성형품 사양서 검토"
+            },
+            {
+              "code": "02",
+              "classification_number": "1704010502_17v3",
+              "name": "사출성형품 검토"
+            },
+            {
+              "code": "03",
+              "classification_number": "1704010503_17v3",
+              "name": "시험사출 준비"
+            },
+            {
+              "code": "04",
+              "classification_number": "1704010504_22v4",
+              "name": "사출성형 조건 설정"
+            },
+            {
+              "code": "05",
+              "classification_number": "1704010505_17v3",
+              "name": "사출성형품 생산"
+            },
+            {
+              "code": "06",
+              "classification_number": "1704010506_17v3",
+              "name": "사출성형 부적합대책 수립"
+            },
+            {
+              "code": "07",
+              "classification_number": "1704010507_17v3",
+              "name": "사출성형 후가공 작업"
+            },
+            {
+              "code": "08",
+              "classification_number": "1704010508_17v3",
+              "name": "사출성형품 품질관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1704010509_22v4",
+              "name": "사출성형 공정검사"
+            },
+            {
+              "code": "10",
+              "classification_number": "1704010510_17v3",
+              "name": "사출성형 후가공 공정관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1704010511_17v3",
+              "name": "사출성형 설비 유지관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1704010512_17v3",
+              "name": "사출성형 설비점검"
+            },
+            {
+              "code": "13",
+              "classification_number": "1704010513_17v3",
+              "name": "사출성형 외주관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "1704010514_17v3",
+              "name": "사출성형 안전관리"
+            }
+          ]
+        },
+        "17040106": {
+          "name_20260427": "플라스틱재활용",
+          "occupation_definition": "",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1704010601_25v1",
+              "name": "재활용 플라스틱 제품 설계"
+            },
+            {
+              "code": "02",
+              "classification_number": "1704010602_25v1",
+              "name": "폐플라스틱 수거"
+            },
+            {
+              "code": "03",
+              "classification_number": "1704010603_25v1",
+              "name": "폐플라스틱 선별"
+            },
+            {
+              "code": "04",
+              "classification_number": "1704010604_25v1",
+              "name": "폐플라스틱 전처리"
+            },
+            {
+              "code": "05",
+              "classification_number": "1704010605_25v1",
+              "name": "재생 플라스틱 펠릿 생산"
+            },
+            {
+              "code": "06",
+              "classification_number": "1704010606_25v1",
+              "name": "재생 플라스틱 컴파운드 생산"
+            },
+            {
+              "code": "07",
+              "classification_number": "1704010607_25v1",
+              "name": "재생 플라스틱 인증"
+            },
+            {
+              "code": "08",
+              "classification_number": "1704010608_25v1",
+              "name": "재생 플라스틱 품질관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1704010609_25v1",
+              "name": "재활용 플라스틱 인허가 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1704010610_25v1",
+              "name": "재활용 플라스틱 환경ㆍ안전관리"
+            }
+          ]
+        }
+      },
+      "170402": {
+        "17040201": {
+          "name_20260427": "고무배합",
+          "occupation_definition": "고무배합이란 고무제품 제조를 위하여 원료 고무에 충전제, 노화방지제, 가공조제, 가교제, 가교보조제, 가교촉진제 등 여러 가지 배합약품을 고무 배합기에 배합함으로써 고무 배합물을 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1704020101_22v2",
+              "name": "고무배합 요구사항 검토"
+            },
+            {
+              "code": "02",
+              "classification_number": "1704020102_22v2",
+              "name": "고무배합표 작성"
+            },
+            {
+              "code": "03",
+              "classification_number": "1704020103_22v2",
+              "name": "고무배합 조건 설정"
+            },
+            {
+              "code": "04",
+              "classification_number": "1704020104_22v2",
+              "name": "고무배합 공정 설정"
+            },
+            {
+              "code": "05",
+              "classification_number": "1704020105_22v2",
+              "name": "고무배합물 품질평가"
+            },
+            {
+              "code": "07",
+              "classification_number": "1704020107_22v2",
+              "name": "고무배합 설비점검"
+            },
+            {
+              "code": "08",
+              "classification_number": "1704020108_22v2",
+              "name": "고무배합물 품질보증"
+            },
+            {
+              "code": "09",
+              "classification_number": "1704020109_17v1",
+              "name": "고무배합 원가관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1704020110_17v1",
+              "name": "고무배합 안전·환경 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1704020111_22v2",
+              "name": "고무배합물 품질관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1704020112_22v2",
+              "name": "고무배합물 품질검사"
+            },
+            {
+              "code": "13",
+              "classification_number": "1704020113_22v1",
+              "name": "고무배합 원·부재료 믹싱"
+            },
+            {
+              "code": "14",
+              "classification_number": "1704020114_22v1",
+              "name": "고무배합물 성분분석"
+            },
+            {
+              "code": "15",
+              "classification_number": "1704020115_22v1",
+              "name": "고무시험 배합"
+            }
+          ]
+        },
+        "17040202": {
+          "name_20260427": "고무제품제조",
+          "occupation_definition": "고무제품제조란 고객이 요구하는 고무제품을 제조하기 위하여 배합고무를 성형 및 가교 공정을 통해 고무제품을 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1704020201_22v2",
+              "name": "고무제품 사양 검토"
+            },
+            {
+              "code": "02",
+              "classification_number": "1704020202_17v1",
+              "name": "고무제품 설계"
+            },
+            {
+              "code": "03",
+              "classification_number": "1704020203_22v2",
+              "name": "고무배합물 관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1704020204_22v2",
+              "name": "고무제품 설비점검"
+            },
+            {
+              "code": "05",
+              "classification_number": "1704020205_22v2",
+              "name": "고무 시제품 제작"
+            },
+            {
+              "code": "06",
+              "classification_number": "1704020206_17v1",
+              "name": "고무제품 성형"
+            },
+            {
+              "code": "07",
+              "classification_number": "1704020207_17v1",
+              "name": "고무 완제품 품질관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1704020208_17v1",
+              "name": "고무제품 사후관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1704020209_22v2",
+              "name": "고무제품 원가관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1704020210_17v1",
+              "name": "고무제품제조 안전·환경관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1704020211_22v1",
+              "name": "고무제품 생산공정관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1704020212_22v1",
+              "name": "고무제품 성능평가"
+            }
+          ]
+        }
+      }
+    },
+    "1705": {
+      "170501": {
+        "17050101": {
+          "name_20260427": "바이오의약품생산",
+          "occupation_definition": "바이오의약품 생산이란 인간이 건강한 삶을 유지하기 위해 생물체를 이용하여 배양, 분리·정제, 농도조절, 제제화, 제형화 등의 공정을 거쳐 필요한 의약품을 생산하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "1705010102_16v2",
+              "name": "바이오의약품 보관관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1705010109_16v2",
+              "name": "바이오의약품 유틸리티관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1705010110_16v2",
+              "name": "바이오의약품 생산관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1705010111_23v4",
+              "name": "세포은행 관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1705010112_23v3",
+              "name": "세척·멸균"
+            },
+            {
+              "code": "13",
+              "classification_number": "1705010113_16v2",
+              "name": "배양"
+            },
+            {
+              "code": "14",
+              "classification_number": "1705010114_23v3",
+              "name": "분리·정제"
+            },
+            {
+              "code": "15",
+              "classification_number": "1705010115_16v2",
+              "name": "최종원액 제조"
+            },
+            {
+              "code": "16",
+              "classification_number": "1705010116_16v2",
+              "name": "제형화"
+            },
+            {
+              "code": "17",
+              "classification_number": "1705010117_21v3",
+              "name": "포장"
+            },
+            {
+              "code": "35",
+              "classification_number": "1705010135_21v2",
+              "name": "제조위생관리"
+            },
+            {
+              "code": "37",
+              "classification_number": "1705010137_21v1",
+              "name": "바이오의약품 원료관리"
+            },
+            {
+              "code": "38",
+              "classification_number": "1705010138_23v1",
+              "name": "생산 세포 준비"
+            },
+            {
+              "code": "39",
+              "classification_number": "1705010139_23v1",
+              "name": "배양 기초"
+            },
+            {
+              "code": "40",
+              "classification_number": "1705010140_23v1",
+              "name": "분리·정제 준비"
+            }
+          ]
+        },
+        "17050102": {
+          "name_20260427": "바이오의약품개발",
+          "occupation_definition": "바이오의약품개발이란 사람 또는 생물체에서 유래된 원료 또는 재료를 활용하여 생물학적 제제, 유전자재조합의약품, 세포배양의약품, 세포치료제, 유전자치료제 등과 같은 의약품 후보물질 도출, 공정개발, 비임상 및 임상평가 등을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1705010201_16v1",
+              "name": "바이오의약품 개발전략 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "1705010202_21v2",
+              "name": "바이오의약품 후보물질 도출"
+            },
+            {
+              "code": "03",
+              "classification_number": "1705010203_16v1",
+              "name": "생산 세포주 개발"
+            },
+            {
+              "code": "04",
+              "classification_number": "1705010204_21v2",
+              "name": "배양 공정개발"
+            },
+            {
+              "code": "05",
+              "classification_number": "1705010205_21v2",
+              "name": "정제 공정개발"
+            },
+            {
+              "code": "06",
+              "classification_number": "1705010206_16v1",
+              "name": "시험법 개발"
+            },
+            {
+              "code": "07",
+              "classification_number": "1705010207_16v1",
+              "name": "비임상 평가"
+            },
+            {
+              "code": "08",
+              "classification_number": "1705010208_21v2",
+              "name": "구조물성 분석"
+            },
+            {
+              "code": "09",
+              "classification_number": "1705010209_16v1",
+              "name": "제형 개발"
+            },
+            {
+              "code": "10",
+              "classification_number": "1705010210_16v1",
+              "name": "공정 스케일업"
+            },
+            {
+              "code": "11",
+              "classification_number": "1705010211_16v1",
+              "name": "공정 밸리데이션"
+            },
+            {
+              "code": "12",
+              "classification_number": "1705010212_16v1",
+              "name": "안정성 시험"
+            },
+            {
+              "code": "13",
+              "classification_number": "1705010213_16v1",
+              "name": "기술 이전"
+            },
+            {
+              "code": "14",
+              "classification_number": "1705010214_16v1",
+              "name": "임상 평가"
+            },
+            {
+              "code": "15",
+              "classification_number": "1705010215_16v1",
+              "name": "인허가 자료작성"
+            },
+            {
+              "code": "16",
+              "classification_number": "1705010216_21v1",
+              "name": "인허가 정보 수집"
+            }
+          ]
+        },
+        "17050103": {
+          "name_20260427": "바이오진단제품개발·서비스",
+          "occupation_definition": "바이오진단제품개발·서비스는 질병유무, 질병원인, 질환치료 효과 등 의학적 진단에 활용하기 위해 생체유래물질로부터 특정 바이오마커를 분석하는 진단키트를 개발하거나 유전자 염기서열 분석서비스를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1705010301_16v1",
+              "name": "진단기술 개발기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "1705010302_16v1",
+              "name": "진단기술 개발계획 수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "1705010303_16v1",
+              "name": "면역 진단제품 설계"
+            },
+            {
+              "code": "04",
+              "classification_number": "1705010304_16v1",
+              "name": "분자유전 진단제품 설계"
+            },
+            {
+              "code": "05",
+              "classification_number": "1705010305_16v1",
+              "name": "세포 진단제품 설계"
+            },
+            {
+              "code": "06",
+              "classification_number": "1705010306_16v1",
+              "name": "생화학 진단제품 설계"
+            },
+            {
+              "code": "07",
+              "classification_number": "1705010307_16v1",
+              "name": "염기서열 분석서비스 설계"
+            },
+            {
+              "code": "08",
+              "classification_number": "1705010308_16v1",
+              "name": "면역 진단제품 제작"
+            },
+            {
+              "code": "10",
+              "classification_number": "1705010310_16v1",
+              "name": "세포 진단제품 제작"
+            },
+            {
+              "code": "11",
+              "classification_number": "1705010311_16v1",
+              "name": "생화학 진단제품 제작"
+            },
+            {
+              "code": "12",
+              "classification_number": "1705010312_16v1",
+              "name": "염기서열 분석서비스 수행"
+            },
+            {
+              "code": "13",
+              "classification_number": "1705010313_16v1",
+              "name": "진단제품 분석적 성능 평가"
+            },
+            {
+              "code": "14",
+              "classification_number": "1705010314_16v1",
+              "name": "진단제품ㆍ분석서비스 품질관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "1705010315_16v1",
+              "name": "임상 유효성 평가"
+            },
+            {
+              "code": "16",
+              "classification_number": "1705010316_16v1",
+              "name": "진단제품 생산 이관"
+            },
+            {
+              "code": "17",
+              "classification_number": "1705010317_16v1",
+              "name": "염기서열 분석서비스 수행 이관"
+            },
+            {
+              "code": "18",
+              "classification_number": "1705010318_16v1",
+              "name": "진단제품 인허가업무 수행"
+            },
+            {
+              "code": "19",
+              "classification_number": "1705010319_16v1",
+              "name": "진단기술개발 성과관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "1705010320_16v1",
+              "name": "진단제품ㆍ분석서비스 안전ㆍ환경관리"
+            },
+            {
+              "code": "21",
+              "classification_number": "1705010321_16v1",
+              "name": "진단제품ㆍ분석서비스 사후관리"
+            },
+            {
+              "code": "22",
+              "classification_number": "1705010322_21v2",
+              "name": "분자유전 진단제품 제작 준비"
+            },
+            {
+              "code": "23",
+              "classification_number": "1705010323_21v2",
+              "name": "분자유전 진단제품 제작"
+            },
+            {
+              "code": "24",
+              "classification_number": "1705010324_21v1",
+              "name": "미생물 병원체 핵산 분석"
+            },
+            {
+              "code": "25",
+              "classification_number": "1705010325_21v1",
+              "name": "신속면역진단제품 제작"
+            }
+          ]
+        },
+        "17050105": {
+          "name_20260427": "생물학적제제개발",
+          "occupation_definition": "생물학적제제 개발은 안전성, 유효성, 안정성이 확보된 백신·항독소, 혈액제제 및 이외의 생물학적제제(치료용 항원류, 보툴리늄 제제 등) 개발을 위해 목표 제품 프로필을 설정하여 각종 공정개발을 진행하고 임상시험용 의약품 생산을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1705010501_21v1",
+              "name": "목표 제품 프로필(TPP) 설정"
+            },
+            {
+              "code": "02",
+              "classification_number": "1705010502_21v1",
+              "name": "생물학적제제 관리 전략(CS)"
+            },
+            {
+              "code": "03",
+              "classification_number": "1705010503_21v1",
+              "name": "백신 역가 시험법 개발"
+            },
+            {
+              "code": "04",
+              "classification_number": "1705010504_21v1",
+              "name": "혈장 분획 공정 개발"
+            },
+            {
+              "code": "05",
+              "classification_number": "1705010505_21v1",
+              "name": "원액 공정 개발"
+            },
+            {
+              "code": "06",
+              "classification_number": "1705010506_21v1",
+              "name": "완제 공정 개발"
+            },
+            {
+              "code": "07",
+              "classification_number": "1705010507_21v1",
+              "name": "미생물학적 안전성 평가"
+            },
+            {
+              "code": "08",
+              "classification_number": "1705010508_21v1",
+              "name": "바이러스 클리어런스 검증"
+            },
+            {
+              "code": "09",
+              "classification_number": "1705010509_21v1",
+              "name": "임상시험용 의약품 생산"
+            }
+          ]
+        },
+        "17050106": {
+          "name_20260427": "첨단바이오의약품개발",
+          "occupation_definition": "첨단바이오의약품 개발은 세포 치료제, 유전자 치료제, 조직 공학 제제, 그리고 첨단바이오 융복합 제제와 같은 바이오의약품으로 활용하기 위하여 첨단 의약품으로서의 유효성과 안전성, 생산 적합성 등을 목표로 의약품 후보 물질 도출, 비임상 시험, 그리고 임상 시험을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1705010601_21v1",
+              "name": "DNA 치료제 후보 개발"
+            },
+            {
+              "code": "02",
+              "classification_number": "1705010602_21v1",
+              "name": "RNA 치료제 후보 개발"
+            },
+            {
+              "code": "03",
+              "classification_number": "1705010603_21v1",
+              "name": "운반체 개발"
+            },
+            {
+              "code": "04",
+              "classification_number": "1705010604_21v1",
+              "name": "기준 및 시험법 개발"
+            },
+            {
+              "code": "05",
+              "classification_number": "1705010605_21v1",
+              "name": "세포 특성 분석"
+            },
+            {
+              "code": "06",
+              "classification_number": "1705010606_21v1",
+              "name": "원료 세포 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1705010607_21v1",
+              "name": "제조 공정 개발"
+            },
+            {
+              "code": "08",
+              "classification_number": "1705010608_21v1",
+              "name": "완제품 제형 개발"
+            }
+          ]
+        },
+        "17050107": {
+          "name_20260427": "바이오의약품품질관리",
+          "occupation_definition": "바이오의약품 품질관리는 우수하고 안전한 품질의 의약품을 생산하기 위해 법규를 준수하고 품질과 연관된 시험, 검증, 보증, 평가 등을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1705010701_21v3",
+              "name": "시험물질관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "1705010702_21v3",
+              "name": "QC시험운영"
+            },
+            {
+              "code": "03",
+              "classification_number": "1705010703_23v4",
+              "name": "제조용수·가스 시험"
+            },
+            {
+              "code": "04",
+              "classification_number": "1705010704_21v3",
+              "name": "안정성 시험"
+            },
+            {
+              "code": "05",
+              "classification_number": "1705010705_23v3",
+              "name": "환경 모니터링"
+            },
+            {
+              "code": "06",
+              "classification_number": "1705010706_21v2",
+              "name": "QC시험관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1705010707_21v2",
+              "name": "QC시스템관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1705010708_21v3",
+              "name": "적격성평가"
+            },
+            {
+              "code": "09",
+              "classification_number": "1705010709_21v3",
+              "name": "불만제품회수"
+            },
+            {
+              "code": "10",
+              "classification_number": "1705010710_21v3",
+              "name": "공정 밸리데이션"
+            },
+            {
+              "code": "11",
+              "classification_number": "1705010711_21v3",
+              "name": "시험방법 밸리데이션"
+            },
+            {
+              "code": "12",
+              "classification_number": "1705010712_21v3",
+              "name": "세척 밸리데이션"
+            },
+            {
+              "code": "13",
+              "classification_number": "1705010713_21v3",
+              "name": "제조지원설비 밸리데이션"
+            },
+            {
+              "code": "14",
+              "classification_number": "1705010714_21v3",
+              "name": "컴퓨터시스템 밸리데이션"
+            },
+            {
+              "code": "15",
+              "classification_number": "1705010715_21v3",
+              "name": "문서관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "1705010716_21v3",
+              "name": "변경·일탈관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "1705010717_21v3",
+              "name": "실사"
+            },
+            {
+              "code": "18",
+              "classification_number": "1705010718_21v2",
+              "name": "바이오의약품 법규"
+            },
+            {
+              "code": "19",
+              "classification_number": "1705010719_23v1",
+              "name": "품질시험"
+            }
+          ]
+        }
+      },
+      "170502": {
+        "17050201": {
+          "name_20260427": "바이오화학제품제조",
+          "occupation_definition": "범용생물화학소재제조는 인간의 삶에 필요한 화학물질을 생산하기 위해 생물체 또는 생물체의 기능을 이용하여 균주보관·관리, 배지조제, 멸균, 배양, 정제 등의 공정을 거쳐 저가·대량으로 사용되는 화학물질을 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "1705020102_16v2",
+              "name": "배양원료준비"
+            },
+            {
+              "code": "03",
+              "classification_number": "1705020103_16v2",
+              "name": "배양시스템 멸균"
+            },
+            {
+              "code": "04",
+              "classification_number": "1705020104_16v2",
+              "name": "배양"
+            },
+            {
+              "code": "06",
+              "classification_number": "1705020106_13v1",
+              "name": "전환"
+            },
+            {
+              "code": "07",
+              "classification_number": "1705020107_13v1",
+              "name": "포장"
+            },
+            {
+              "code": "08",
+              "classification_number": "1705020108_13v1",
+              "name": "품질관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1705020109_13v1",
+              "name": "원·부재료관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1705020110_13v1",
+              "name": "환경·안전점검"
+            },
+            {
+              "code": "11",
+              "classification_number": "1705020111_16v2",
+              "name": "균주보관"
+            },
+            {
+              "code": "12",
+              "classification_number": "1705020112_16v2",
+              "name": "균주관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "1705020113_16v2",
+              "name": "회수"
+            },
+            {
+              "code": "14",
+              "classification_number": "1705020114_16v2",
+              "name": "분리·정제"
+            },
+            {
+              "code": "15",
+              "classification_number": "1705020115_21v1",
+              "name": "바이오화학 실험계획"
+            }
+          ]
+        },
+        "17050202": {
+          "name_20260427": "바이오플라스틱제품제조",
+          "occupation_definition": "바이오플라스틱제조는 지구온난화에 따른 환경재해를 줄이고, 석유자원의 고갈에 대비한 지속가능한 산업구조를 만들기 위해 바이오매스를 활용하거나 바이오기술 혹은 중합기술을 통해 최종제품으로 가공가능한 수준의 바이오플라스틱을 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1705020201_16v2",
+              "name": "바이오화학제품 생산관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "1705020202_16v2",
+              "name": "원·부재료준비"
+            },
+            {
+              "code": "03",
+              "classification_number": "1705020203_16v2",
+              "name": "바이오 단량체생산"
+            },
+            {
+              "code": "04",
+              "classification_number": "1705020204_16v2",
+              "name": "바이오 단량체회수"
+            },
+            {
+              "code": "05",
+              "classification_number": "1705020205_16v2",
+              "name": "바이오 고분자중합"
+            },
+            {
+              "code": "06",
+              "classification_number": "1705020206_13v1",
+              "name": "품질분석"
+            },
+            {
+              "code": "07",
+              "classification_number": "1705020207_16v2",
+              "name": "불량대책수립"
+            },
+            {
+              "code": "08",
+              "classification_number": "1705020208_16v2",
+              "name": "설비유지보수"
+            },
+            {
+              "code": "09",
+              "classification_number": "1705020209_13v1",
+              "name": "협력사관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1705020210_16v2",
+              "name": "바이오공정 안전관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1705020211_16v1",
+              "name": "바이오플라스틱 생물학적 생산"
+            },
+            {
+              "code": "12",
+              "classification_number": "1705020212_16v1",
+              "name": "바이오화학제품 생산배양"
+            },
+            {
+              "code": "13",
+              "classification_number": "1705020213_16v1",
+              "name": "바이오화학제품 환경관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "1705020214_21v1",
+              "name": "전과정평가(LCA)"
+            }
+          ]
+        },
+        "17050203": {
+          "name_20260427": "특수바이오화학제품제조",
+          "occupation_definition": "특수생물화학제품제조는 인간의 삶의 질을 향상시키는 물질을 생산하기 위해 생물체나 생물체의 기능을 이용하여 배양, 생·화학촉매, 분리·정제, 제제화 등의 공정을 거쳐 소량이지만 고부가가치의 기능성 제품(화장품, 식품, 생리활성 등)을 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1705020301_13v1",
+              "name": "원·부재료관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "1705020302_13v1",
+              "name": "배양"
+            },
+            {
+              "code": "04",
+              "classification_number": "1705020304_13v1",
+              "name": "분리·정제"
+            },
+            {
+              "code": "05",
+              "classification_number": "1705020305_13v1",
+              "name": "제제화"
+            },
+            {
+              "code": "06",
+              "classification_number": "1705020306_16v2",
+              "name": "품질분석"
+            },
+            {
+              "code": "07",
+              "classification_number": "1705020307_16v2",
+              "name": "물류관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1705020308_13v1",
+              "name": "환경·안전관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1705020309_16v2",
+              "name": "시설관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1705020310_16v2",
+              "name": "생물학적 전환"
+            },
+            {
+              "code": "11",
+              "classification_number": "1705020311_16v2",
+              "name": "화학적 전환"
+            },
+            {
+              "code": "12",
+              "classification_number": "1705020312_21v1",
+              "name": "바이오화학 LMO 안전관리"
+            }
+          ]
+        }
+      },
+      "170503": {
+        "17050301": {
+          "name_20260427": "유전체정보분석",
+          "occupation_definition": "유전체 정보 분석이란 유전체를 가진 모든 생물의 유전자 염기서열 전체 배열, 유전자 변이, 유전자의 다양한 후성 상태, 전사체 발현 등의 다양한 유전학적 변화와 상태를 차세대 염기서열 분석기 및 마이크로어레이(microarray)로부터 생산된 데이터를 이용하여 분석하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1705030101_21v1",
+              "name": "분석 준비·데이터 품질 관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "1705030102_21v1",
+              "name": "전장 유전체 분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "1705030103_21v1",
+              "name": "전사체 분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "1705030104_21v1",
+              "name": "후성 유전체 분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "1705030105_21v1",
+              "name": "임상 유전체 분석"
+            },
+            {
+              "code": "06",
+              "classification_number": "1705030106_21v1",
+              "name": "마이크로바이옴 분석"
+            },
+            {
+              "code": "07",
+              "classification_number": "1705030107_21v1",
+              "name": "마이크로어레이 정보 분석"
+            },
+            {
+              "code": "08",
+              "classification_number": "1705030108_21v1",
+              "name": "단일 세포 분석"
+            },
+            {
+              "code": "09",
+              "classification_number": "1705030109_21v1",
+              "name": "데이터 관리·보관"
+            }
+          ]
+        },
+        "17050302": {
+          "name_20260427": "유전자변형",
+          "occupation_definition": "유전자변형이란 유전정보를 갖는 생물에 특정한 유전형질을 갖는 유전자를 삽입(치환,증폭, 결합), 제거하여 재조합 DNA 및 형질전환체를 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1705030201_21v2",
+              "name": "타깃(target) 유전자 선정"
+            },
+            {
+              "code": "02",
+              "classification_number": "1705030202_19v1",
+              "name": "유전자 준비"
+            },
+            {
+              "code": "03",
+              "classification_number": "1705030203_19v1",
+              "name": "유전자 클로닝(cloning)"
+            },
+            {
+              "code": "04",
+              "classification_number": "1705030204_19v1",
+              "name": "유전자 제거ㆍ삽입"
+            },
+            {
+              "code": "05",
+              "classification_number": "1705030205_19v1",
+              "name": "유전자 형질전환"
+            },
+            {
+              "code": "06",
+              "classification_number": "1705030206_19v1",
+              "name": "유전물질 생산"
+            },
+            {
+              "code": "07",
+              "classification_number": "1705030207_19v1",
+              "name": "형질전환 동물생산"
+            },
+            {
+              "code": "08",
+              "classification_number": "1705030208_19v1",
+              "name": "형질전환 식물생산"
+            },
+            {
+              "code": "09",
+              "classification_number": "1705030209_21v2",
+              "name": "유전물질ㆍ형질전환체 유지관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1705030210_21v1",
+              "name": "유전자변형생물체(LMO) 안전관리 등급 신고"
+            },
+            {
+              "code": "11",
+              "classification_number": "1705030211_21v1",
+              "name": "유전자변형생물체(LMO) 폐기처분"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

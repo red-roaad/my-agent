@@ -1,0 +1,686 @@
+{
+  "06": {
+    "0601": {
+      "060101": {
+        "06010101": {
+          "name_20260427": "의료기기관리",
+          "occupation_definition": "의료기기관리는 의료기기에 대한 유지·보수 관리 업무, 고장 수리, 예방 정비, 안전 점검 및 신규 도입기기에 대한 사양 검토, 설치, 시운전 및 설치 가동 후부터 폐기 시까지의 성능 관리와 의료기기 사용자 교육 등의 업무를 수행하고, 사용자와 의료기기에 관련된 기술적 내용을 협의 검토·개발하여 기기 기술에 대한 임상 지원 등의 업무를 수행함으로써 사용자가 환자의 진료를 원활하게 할 수 있도록 기기의 도입에서 폐기에 이르는 전 과정의 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0601010101_16v2",
+              "name": "의료기기 관리업무 기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "0601010102_13v1",
+              "name": "의료기기 구매관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0601010105_13v1",
+              "name": "의료기기 성능평가"
+            },
+            {
+              "code": "06",
+              "classification_number": "0601010106_16v2",
+              "name": "임상기술지원"
+            },
+            {
+              "code": "07",
+              "classification_number": "0601010107_13v1",
+              "name": "의료기기 기술관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0601010109_16v2",
+              "name": "의료기기 안전관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0601010110_16v2",
+              "name": "의료기기 설치"
+            },
+            {
+              "code": "11",
+              "classification_number": "0601010111_16v2",
+              "name": "의료기기 기술검수"
+            },
+            {
+              "code": "12",
+              "classification_number": "0601010112_16v2",
+              "name": "의료기기 예방점검"
+            },
+            {
+              "code": "13",
+              "classification_number": "0601010113_16v2",
+              "name": "의료기기 수리교정"
+            }
+          ]
+        },
+        "06010108": {
+          "name_20260427": "요양지원",
+          "occupation_definition": "요양지원은 효율적인 진료 및 간호의 지원업무를 위하여 진료지원보조, 물품전달, 환자이송지원, 일상생활수행지원, 신체청결지원, 물품세척, 오염물처리, 사고예방지원, 요양보호제도 준수, 인지활동지원보조 등을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0601010801_23v3",
+              "name": "진료지원보조"
+            },
+            {
+              "code": "02",
+              "classification_number": "0601010802_23v3",
+              "name": "물품전달"
+            },
+            {
+              "code": "03",
+              "classification_number": "0601010803_23v3",
+              "name": "환자이송지원"
+            },
+            {
+              "code": "04",
+              "classification_number": "0601010804_23v3",
+              "name": "일상생활수행지원"
+            },
+            {
+              "code": "05",
+              "classification_number": "0601010805_23v3",
+              "name": "신체청결지원"
+            },
+            {
+              "code": "06",
+              "classification_number": "0601010806_23v3",
+              "name": "물품세척"
+            },
+            {
+              "code": "07",
+              "classification_number": "0601010807_23v3",
+              "name": "오염물처리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0601010808_23v3",
+              "name": "사고예방지원"
+            },
+            {
+              "code": "09",
+              "classification_number": "0601010809_23v2",
+              "name": "요양보호 관련 제도 이해"
+            },
+            {
+              "code": "10",
+              "classification_number": "0601010810_23v2",
+              "name": "인지활동지원보조"
+            }
+          ]
+        },
+        "06010109": {
+          "name_20260427": "의지보조기제작·관리",
+          "occupation_definition": "의지보조기는 장애인보조기기와 치료용 보조기기를 필요로 하는 사람에게 신체기능의 회복·증진을 위하여 제작, 장착, 훈련, 관리 서비스를 제공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0601010901_25v3",
+              "name": "의지보조기 고객 상담"
+            },
+            {
+              "code": "02",
+              "classification_number": "0601010902_25v3",
+              "name": "의지보조기 고객 평가"
+            },
+            {
+              "code": "12",
+              "classification_number": "0601010912_25v3",
+              "name": "팔 의지 제작"
+            },
+            {
+              "code": "13",
+              "classification_number": "0601010913_25v3",
+              "name": "다리 의지 제작"
+            },
+            {
+              "code": "14",
+              "classification_number": "0601010914_25v3",
+              "name": "팔 보조기 제작"
+            },
+            {
+              "code": "16",
+              "classification_number": "0601010916_25v3",
+              "name": "척추 보조기 제작"
+            },
+            {
+              "code": "17",
+              "classification_number": "0601010917_25v3",
+              "name": "의지보조기 연관 기타 보조기기 제작"
+            },
+            {
+              "code": "18",
+              "classification_number": "0601010918_25v3",
+              "name": "다리 보조기 제작"
+            }
+          ]
+        },
+        "06010110": {
+          "name_20260427": "청각관리",
+          "occupation_definition": "청각관리는 청각손실로 인한 의사소통의 어려움과 대인관계, 심리사회적, 교육적 및 직업적 기능에 미치는 부정적인 영향을 최소화하거나 예방하기 위하여 행동청능평가, 전기생리청각평가, 보청기적합관리, 이식형청각기기적합관리, 청능훈련, 중추청각기능·전정기능·이명의 재활, 청력보존, 청각관리교육연구개발, 청각관리지원, 청각기기생산 및 청각산업경영을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0601011001_17v2",
+              "name": "행동청능평가"
+            },
+            {
+              "code": "04",
+              "classification_number": "0601011004_17v2",
+              "name": "보청기적합관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0601011005_17v2",
+              "name": "이식형청각기기적합관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0601011006_17v2",
+              "name": "청능훈련"
+            },
+            {
+              "code": "07",
+              "classification_number": "0601011007_17v2",
+              "name": "중추청각기능재활"
+            },
+            {
+              "code": "08",
+              "classification_number": "0601011008_17v2",
+              "name": "전정기능재활"
+            },
+            {
+              "code": "09",
+              "classification_number": "0601011009_17v2",
+              "name": "이명재활"
+            },
+            {
+              "code": "10",
+              "classification_number": "0601011010_17v2",
+              "name": "청력보존"
+            },
+            {
+              "code": "11",
+              "classification_number": "0601011011_17v2",
+              "name": "청각관리교육연구개발"
+            },
+            {
+              "code": "14",
+              "classification_number": "0601011014_17v2",
+              "name": "청각기기생산"
+            },
+            {
+              "code": "15",
+              "classification_number": "0601011015_17v2",
+              "name": "청각산업경영"
+            },
+            {
+              "code": "16",
+              "classification_number": "0601011016_17v2",
+              "name": "전기생리청각평가"
+            },
+            {
+              "code": "17",
+              "classification_number": "0601011017_17v2",
+              "name": "청각관리지원"
+            }
+          ]
+        },
+        "06010113": {
+          "name_20260427": "임상심리",
+          "occupation_definition": "임상심리는 정신건강 증진을 도모하기 위해 심리학적 지식을 활용하여 심리평가, 심리치료, 자문, 교육, 연구, 재활, 지도감독 등을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0601011301_23v3",
+              "name": "심리평가"
+            },
+            {
+              "code": "02",
+              "classification_number": "0601011302_23v3",
+              "name": "심리치료"
+            },
+            {
+              "code": "03",
+              "classification_number": "0601011303_23v3",
+              "name": "심리자문"
+            },
+            {
+              "code": "04",
+              "classification_number": "0601011304_23v2",
+              "name": "심리교육"
+            },
+            {
+              "code": "05",
+              "classification_number": "0601011305_23v3",
+              "name": "임상심리연구"
+            },
+            {
+              "code": "06",
+              "classification_number": "0601011306_23v3",
+              "name": "심리재활"
+            },
+            {
+              "code": "07",
+              "classification_number": "0601011307_23v3",
+              "name": "지도감독"
+            },
+            {
+              "code": "08",
+              "classification_number": "0601011308_23v3",
+              "name": "임상심리업무지원"
+            },
+            {
+              "code": "09",
+              "classification_number": "0601011309_23v3",
+              "name": "심리건강증진"
+            }
+          ]
+        },
+        "06010114": {
+          "name_20260427": "의료정보관리",
+          "occupation_definition": "의료정보관리는 개인건강기록과 진료정보가 정확하고 무결성이 유지될 수 있게 데이터를 수집 · 분석 · 관리하여 환자진료, 건강증진, 진료비상환, 교육, 연구 및 정책분석에 필요한 정보와 통계를 생성하여 이를 활용할 수 있도록 지원하고, 데이터 질 향상을 지속적으로 유지하며, 의료정보 이용에 대한 법적 준거성과 적용기술의 신뢰성을 확인하여 개인정보를 보호하는 업무 등을 수행함으로써 국민건강증진에 기여하는 업무에 종사.",
+          "units": [
+            {
+              "code": "04",
+              "classification_number": "0601011404_23v3",
+              "name": "의료정보 완전성 관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0601011405_23v3",
+              "name": "의료정보 전사"
+            },
+            {
+              "code": "06",
+              "classification_number": "0601011406_23v3",
+              "name": "질환등록"
+            },
+            {
+              "code": "08",
+              "classification_number": "0601011408_23v2",
+              "name": "의료정보보호"
+            },
+            {
+              "code": "09",
+              "classification_number": "0601011409_23v2",
+              "name": "진료정보 지원"
+            },
+            {
+              "code": "10",
+              "classification_number": "0601011410_23v2",
+              "name": "요양급여 정보관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0601011411_23v3",
+              "name": "의료정보관리 질 향상"
+            },
+            {
+              "code": "12",
+              "classification_number": "0601011412_23v2",
+              "name": "의료기관 관련 평가 수검·지원"
+            },
+            {
+              "code": "13",
+              "classification_number": "0601011413_23v3",
+              "name": "의료정보 DB 관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "0601011414_23v3",
+              "name": "의료정보 서식 개발관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "0601011415_23v3",
+              "name": "의료정보 관련 규정 관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "0601011416_23v3",
+              "name": "질병 및 의료행위 분류"
+            },
+            {
+              "code": "17",
+              "classification_number": "0601011417_23v3",
+              "name": "포괄수가제 관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "0601011418_23v3",
+              "name": "암등록"
+            },
+            {
+              "code": "19",
+              "classification_number": "0601011419_23v3",
+              "name": "보건의료정보 생성·활용지원"
+            },
+            {
+              "code": "20",
+              "classification_number": "0601011420_23v3",
+              "name": "의료정보/의무기록 열람·제공·교류"
+            },
+            {
+              "code": "21",
+              "classification_number": "0601011421_23v2",
+              "name": "병원통계 생성·활용"
+            }
+          ]
+        }
+      },
+      "060102": {
+        "06010201": {
+          "name_20260427": "병원행정",
+          "occupation_definition": "병원행정은 의료기관에서 원무, 인사, 기획, 구매, 일반관리, 회계 및 경영평가 등 병원전체 관리를 위한 행정업무를 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "03",
+              "classification_number": "0601020103_13v1",
+              "name": "병원경영기획"
+            },
+            {
+              "code": "04",
+              "classification_number": "0601020104_13v1",
+              "name": "병원구매관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0601020107_13v1",
+              "name": "병원경영평가"
+            },
+            {
+              "code": "08",
+              "classification_number": "0601020108_22v3",
+              "name": "외래원무관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0601020109_16v2",
+              "name": "입퇴원원무관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0601020110_16v2",
+              "name": "진료비관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0601020111_16v2",
+              "name": "진료비심사청구"
+            },
+            {
+              "code": "12",
+              "classification_number": "0601020112_16v2",
+              "name": "고객관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "0601020113_16v2",
+              "name": "병원노무관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "0601020114_16v2",
+              "name": "병원급여관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "0601020115_16v2",
+              "name": "병원인적자원관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "0601020116_16v2",
+              "name": "병원총무관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "0601020117_16v2",
+              "name": "병원연구지원관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "0601020118_22v3",
+              "name": "병원시설관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "0601020119_16v2",
+              "name": "병원출납결산"
+            },
+            {
+              "code": "20",
+              "classification_number": "0601020120_16v2",
+              "name": "병원세무관리"
+            },
+            {
+              "code": "21",
+              "classification_number": "0601020121_16v2",
+              "name": "병원재무관리"
+            }
+          ]
+        },
+        "06010202": {
+          "name_20260427": "병원안내",
+          "occupation_definition": "병원안내는 의료현장에서 고객에게 양질의 서비스를 제공하기 위해 안내, 예약, 상담, 수납 등의 진료서비스를 지원하고 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0601020201_17v2",
+              "name": "고객응대관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "0601020202_17v2",
+              "name": "고객서비스관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0601020203_17v2",
+              "name": "예약관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0601020204_17v2",
+              "name": "진료서비스지원관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0601020205_17v2",
+              "name": "고객상담관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0601020206_17v2",
+              "name": "수납관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0601020207_17v2",
+              "name": "내부고객관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0601020208_17v2",
+              "name": "병원마케팅관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0601020209_17v2",
+              "name": "병원환경관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0601020210_17v1",
+              "name": "협력병원관리"
+            }
+          ]
+        },
+        "06010203": {
+          "name_20260427": "보건교육",
+          "occupation_definition": "보건교육은 개인과 집단의 질병예방과 건강증진을 위하여 대상자의 요구도 진단결과를 근거로 보건교육 내용을 도출하고 전략을 개발하여 보건교육을 수행 및 평가하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0601020301_25v2",
+              "name": "보건교육 요구도 진단"
+            },
+            {
+              "code": "02",
+              "classification_number": "0601020302_25v3",
+              "name": "보건교육 계획"
+            },
+            {
+              "code": "03",
+              "classification_number": "0601020303_25v3",
+              "name": "보건교육 전략 개발"
+            },
+            {
+              "code": "04",
+              "classification_number": "0601020304_25v3",
+              "name": "보건교육자료 개발"
+            },
+            {
+              "code": "05",
+              "classification_number": "0601020305_25v3",
+              "name": "건강 캠페인"
+            },
+            {
+              "code": "06",
+              "classification_number": "0601020306_25v3",
+              "name": "보건 의사소통"
+            },
+            {
+              "code": "07",
+              "classification_number": "0601020307_25v2",
+              "name": "보건교육 자원관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0601020308_25v2",
+              "name": "보건교육 수행"
+            },
+            {
+              "code": "09",
+              "classification_number": "0601020309_25v2",
+              "name": "보건교육 평가"
+            }
+          ]
+        },
+        "06010204": {
+          "name_20260427": "의료시설위생관리",
+          "occupation_definition": "의료시설 위생관리는 보건의료업에서 발생할 수 있는 위해환경 요소들을 평가하고 이를 최소화하기 위한 계획을 수립하고 실행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0601020401_24v2",
+              "name": "감염인자관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "0601020402_24v2",
+              "name": "의료폐기물관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0601020403_24v2",
+              "name": "의료시설 환경위생교육"
+            },
+            {
+              "code": "04",
+              "classification_number": "0601020404_13v1",
+              "name": "의료기구관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0601020405_24v2",
+              "name": "의료시설 공기질관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0601020406_24v2",
+              "name": "의료시설 수질환경위생관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0601020407_24v2",
+              "name": "의료시설 기타유해인자관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0601020408_24v2",
+              "name": "의료시설 식품위생관리"
+            }
+          ]
+        },
+        "06010205": {
+          "name_20260427": "지역사회위생관리",
+          "occupation_definition": "지역사회위생관리는 지역사회 발전과 지역주민의 삶의 질을 유지, 향상시키기 위하여 식품, 환경, 건강, 안전 분야에서 유해한 생활환경을 예방·관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0601020501_20v2",
+              "name": "식품 위생관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "0601020502_20v2",
+              "name": "생활환경 위생관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0601020503_20v2",
+              "name": "물 위생관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0601020504_20v2",
+              "name": "폐기물 위생관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0601020505_20v2",
+              "name": "주거환경 위생관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0601020506_20v2",
+              "name": "보건 대상자별 위생관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0601020507_20v2",
+              "name": "주요 질환별 위생관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0601020508_20v2",
+              "name": "방역·소독관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0601020509_20v2",
+              "name": "감염병 예방관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0601020510_20v2",
+              "name": "위생시설·장비 안전관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0601020511_20v2",
+              "name": "지역사회 위생윤리"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

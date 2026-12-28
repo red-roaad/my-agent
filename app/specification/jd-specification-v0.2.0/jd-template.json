@@ -1,0 +1,58 @@
+{
+  "schema_version": "0.1.0",
+  "source": {
+    "metadata": {
+      "jd_id": null,
+      "source_url": null,
+      "input_type": null,
+      "platform": null,
+      "collected_at": null,
+      "original_text": null,
+      "source_sha256": null
+    },
+    "company": {
+      "name": null,
+      "description": null,
+      "industry": null,
+      "business_domain": null,
+      "products_services": []
+    },
+    "position": {
+      "title": null,
+      "department": null,
+      "seniority": null,
+      "description": null
+    },
+    "responsibilities": [],
+    "requirements": [],
+    "conditions": {
+      "employment_type": null,
+      "experience_text": null,
+      "education_text": null,
+      "location": null,
+      "work_conditions": null,
+      "deadline_text": null,
+      "posted_at_text": null
+    }
+  },
+  "analysis": {
+    "ncs_classification": [],
+    "task_mapping": [],
+    "ksa": []
+  },
+  "quality": {
+    "evidence": [],
+    "validation": {
+      "status": null,
+      "missing_paths": [],
+      "unclassified_task_ids": [],
+      "issues": [],
+      "checks": [],
+      "provider": null,
+      "model": null,
+      "analyzed_at": null,
+      "prompt_version": null,
+      "ncs_reference_version": null
+    }
+  }
+}

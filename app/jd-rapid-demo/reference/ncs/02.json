@@ -1,0 +1,1619 @@
+{
+  "02": {
+    "0201": {
+      "020101": {
+        "02010101": {
+          "name_20260427": "경영기획",
+          "occupation_definition": "경영기획은 경영목표를 효과적으로 달성하기 위한 전략을 수립하고 최적의 자원을 효율적으로 배분하도록 경영진의 의사결정을 체계적으로 지원하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0201010101_22v3",
+              "name": "사업환경 분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "0201010102_22v2",
+              "name": "경영방침 수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "0201010103_22v2",
+              "name": "경영계획 수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "0201010104_22v2",
+              "name": "신규사업 기획"
+            },
+            {
+              "code": "05",
+              "classification_number": "0201010105_22v2",
+              "name": "사업별 투자 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0201010106_13v1",
+              "name": "예산 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0201010107_22v2",
+              "name": "경영실적 분석"
+            },
+            {
+              "code": "08",
+              "classification_number": "0201010108_22v2",
+              "name": "경영 리스크 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0201010109_22v2",
+              "name": "이해관계자 관리"
+            }
+          ]
+        },
+        "02010102": {
+          "name_20260427": "경영평가",
+          "occupation_definition": "경영평가는 조직의 지속적 성장을 위하여 경영목표에 따른 평가기준을 마련하고, 일정기간 동안 조직이 수행한 성과를 이 기준에 따라 분석/정리하여 보고하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "0201010202_22v2",
+              "name": "경영평가관련 정보수집"
+            },
+            {
+              "code": "04",
+              "classification_number": "0201010204_13v1",
+              "name": "경영평가방법 설정"
+            },
+            {
+              "code": "05",
+              "classification_number": "0201010205_13v1",
+              "name": "경영평가도구 개발"
+            },
+            {
+              "code": "06",
+              "classification_number": "0201010206_22v2",
+              "name": "경영평가활동 수행"
+            },
+            {
+              "code": "07",
+              "classification_number": "0201010207_22v2",
+              "name": "경영평가 결과보고"
+            },
+            {
+              "code": "08",
+              "classification_number": "0201010208_13v1",
+              "name": "경영평가 모니터링"
+            },
+            {
+              "code": "09",
+              "classification_number": "0201010209_22v2",
+              "name": "경영평가 사후관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0201010210_22v3",
+              "name": "경영평가계획 수립"
+            }
+          ]
+        }
+      },
+      "020102": {
+        "02010201": {
+          "name_20260427": "PR",
+          "occupation_definition": "PR은 조직의 긍정적 이미지를 제고하기 위하여 전략과 계획의 수립, 온·오프라인 매체를 이용한 커뮤니케이션 활동, 효과 측정과 피드백 등을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "03",
+              "classification_number": "0201020103_24v3",
+              "name": "온라인 PR"
+            },
+            {
+              "code": "04",
+              "classification_number": "0201020104_24v3",
+              "name": "오프라인 PR"
+            },
+            {
+              "code": "05",
+              "classification_number": "0201020105_24v3",
+              "name": "언론 홍보"
+            },
+            {
+              "code": "06",
+              "classification_number": "0201020106_24v3",
+              "name": "조직문화 전파"
+            },
+            {
+              "code": "07",
+              "classification_number": "0201020107_24v3",
+              "name": "사회공헌활동"
+            },
+            {
+              "code": "08",
+              "classification_number": "0201020108_24v3",
+              "name": "위기관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0201020111_24v4",
+              "name": "PR 환경분석"
+            },
+            {
+              "code": "14",
+              "classification_number": "0201020114_24v4",
+              "name": "PR 환경조사"
+            },
+            {
+              "code": "15",
+              "classification_number": "0201020115_24v5",
+              "name": "PR 전략 수립"
+            },
+            {
+              "code": "16",
+              "classification_number": "0201020116_24v4",
+              "name": "PR 활동 평가"
+            }
+          ]
+        },
+        "02010202": {
+          "name_20260427": "광고",
+          "occupation_definition": "PR/광고는 기업과 제품의 브랜드 인지도 제고와 이미지 구축을 위해 구체적인 전략을 수립하고 메시지를 개발하여 다양한 매체를 통해 커뮤니케이션 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "05",
+              "classification_number": "0201020205_24v4",
+              "name": "광고 전략 수립"
+            },
+            {
+              "code": "06",
+              "classification_number": "0201020206_24v4",
+              "name": "광고 제작"
+            },
+            {
+              "code": "07",
+              "classification_number": "0201020207_24v4",
+              "name": "광고 집행 관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0201020208_24v3",
+              "name": "광고 효과 평가"
+            },
+            {
+              "code": "09",
+              "classification_number": "0201020209_24v3",
+              "name": "브랜드 기획"
+            },
+            {
+              "code": "10",
+              "classification_number": "0201020210_24v4",
+              "name": "브랜드 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0201020211_24v4",
+              "name": "브랜드 평가"
+            }
+          ]
+        }
+      },
+      "020103": {
+        "02010301": {
+          "name_20260427": "마케팅전략기획",
+          "occupation_definition": "마케팅 전략기획이란 기업과 제품의 경쟁우위 확보와 경영성과를 향상시키기 위하여 마케팅 목표 수립과 목표시장에 대한 체계적인 방안 설계 및 실행을 통하여 반응과 결과에 지속적으로 대응하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "0201030102_21v5",
+              "name": "신상품 기획"
+            },
+            {
+              "code": "06",
+              "classification_number": "0201030106_21v4",
+              "name": "전략적 제휴"
+            },
+            {
+              "code": "08",
+              "classification_number": "0201030108_21v4",
+              "name": "마케팅 전략 계획 수립"
+            },
+            {
+              "code": "09",
+              "classification_number": "0201030109_21v4",
+              "name": "마케팅 시장 환경 분석"
+            },
+            {
+              "code": "16",
+              "classification_number": "0201030116_21v4",
+              "name": "STP 전략 수립"
+            },
+            {
+              "code": "17",
+              "classification_number": "0201030117_21v4",
+              "name": "마케팅 믹스 전략 수립"
+            },
+            {
+              "code": "18",
+              "classification_number": "0201030118_21v4",
+              "name": "마케팅 성과 관리"
+            }
+          ]
+        },
+        "02010302": {
+          "name_20260427": "고객관리",
+          "occupation_definition": "고객관리란 현재의 고객과 잠재고객의 이해를 바탕으로 고객이 원하는 제품과 서비스를 지속적으로 제공함으로써 기업과 브랜드에 호감도가 높은 고객의 유지와 확산을 위해 고객과의 관계를 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0201030201_21v3",
+              "name": "고객관리 계획 수립"
+            },
+            {
+              "code": "06",
+              "classification_number": "0201030206_21v3",
+              "name": "고객 필요정보 제공"
+            },
+            {
+              "code": "07",
+              "classification_number": "0201030207_21v3",
+              "name": "고객관리 성과 평가"
+            },
+            {
+              "code": "10",
+              "classification_number": "0201030210_21v4",
+              "name": "고객 관계 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0201030211_21v4",
+              "name": "고객데이터 분석"
+            }
+          ]
+        },
+        "02010303": {
+          "name_20260427": "통계조사",
+          "occupation_definition": "통계조사는 조사목적에 따라 과학적이고 체계적인 조사계획, 자료수집, 자료분석을 통해 개인, 팀 및 조직이 의사결정을 할 수 있도록 정보를 제공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0201030301_18v2",
+              "name": "통계조사계획"
+            },
+            {
+              "code": "02",
+              "classification_number": "0201030302_18v2",
+              "name": "표본설계"
+            },
+            {
+              "code": "03",
+              "classification_number": "0201030303_18v3",
+              "name": "설문설계"
+            },
+            {
+              "code": "04",
+              "classification_number": "0201030304_18v2",
+              "name": "실사관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0201030305_18v2",
+              "name": "자료처리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0201030308_18v4",
+              "name": "보고서 작성"
+            },
+            {
+              "code": "09",
+              "classification_number": "0201030309_18v3",
+              "name": "기술통계분석"
+            },
+            {
+              "code": "10",
+              "classification_number": "0201030310_18v3",
+              "name": "회귀분석"
+            },
+            {
+              "code": "11",
+              "classification_number": "0201030311_18v3",
+              "name": "응용 통계분석"
+            },
+            {
+              "code": "15",
+              "classification_number": "0201030315_18v2",
+              "name": "2차 자료 분석"
+            },
+            {
+              "code": "16",
+              "classification_number": "0201030316_18v1",
+              "name": "비즈니스 인텔리전스 지원"
+            },
+            {
+              "code": "17",
+              "classification_number": "0201030317_21v4",
+              "name": "인터뷰 정성조사"
+            }
+          ]
+        },
+        "02010304": {
+          "name_20260427": "유통관리",
+          "occupation_definition": "유통관리는 도소매업의 효율적 운영을 위해 구매, 판매, 마케팅, 물류, 채널 융·복합, 유통정보와 관련된 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0201030401_21v2",
+              "name": "상품구성기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "0201030402_21v2",
+              "name": "상품매입"
+            },
+            {
+              "code": "03",
+              "classification_number": "0201030403_21v2",
+              "name": "매장관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0201030404_21v2",
+              "name": "판매촉진관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0201030405_21v2",
+              "name": "판매 인력관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0201030406_21v2",
+              "name": "고객관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0201030407_21v2",
+              "name": "상권관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0201030408_21v2",
+              "name": "유통물류관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0201030409_21v2",
+              "name": "유통채널관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "0201030412_21v2",
+              "name": "성과관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "0201030413_21v2",
+              "name": "유통정보관리"
+            }
+          ]
+        }
+      }
+    },
+    "0202": {
+      "020201": {
+        "02020101": {
+          "name_20260427": "총무",
+          "occupation_definition": "총무는 조직의 경영목표를 달성하기 위하여 자산의 효율적인 관리, 임직원에 대한 원활한 업무지원 및 복지지원, 대·내외적인 회사의 품격 유지를 위한 제반 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0202010101_25v3",
+              "name": "사업계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0202010102_25v3",
+              "name": "행사지원관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0202010103_25v3",
+              "name": "부동산관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0202010104_25v3",
+              "name": "비품관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0202010105_25v3",
+              "name": "차량운영관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0202010106_25v3",
+              "name": "용역관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0202010107_25v3",
+              "name": "업무지원"
+            },
+            {
+              "code": "08",
+              "classification_number": "0202010108_25v3",
+              "name": "총무문서관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0202010109_25v3",
+              "name": "복리후생지원"
+            },
+            {
+              "code": "10",
+              "classification_number": "0202010110_25v3",
+              "name": "총무보안관리"
+            }
+          ]
+        },
+        "02020102": {
+          "name_20260427": "자산관리",
+          "occupation_definition": "자산관리는 기업의 자산가치를 증진시키기 위하여 자산관리 목표와 계획을 수립하고 자산의 취득, 운영, 매각 및 평가 등을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0202010201_25v2",
+              "name": "자산관리 목표수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0202010202_25v2",
+              "name": "자산관리 계획수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "0202010203_25v3",
+              "name": "자산취득"
+            },
+            {
+              "code": "05",
+              "classification_number": "0202010205_25v3",
+              "name": "업무용 동산관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0202010207_25v3",
+              "name": "자산처분"
+            },
+            {
+              "code": "08",
+              "classification_number": "0202010208_25v3",
+              "name": "자산위탁관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0202010210_25v2",
+              "name": "자산평가보고"
+            },
+            {
+              "code": "11",
+              "classification_number": "0202010211_25v3",
+              "name": "부동산관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "0202010212_25v3",
+              "name": "시설물안전관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "0202010213_25v3",
+              "name": "자산위험관리"
+            }
+          ]
+        },
+        "02020103": {
+          "name_20260427": "비상기획",
+          "occupation_definition": "비상기획이란 전·평시 예상되는 각종 위협으로부터 국가 및 소속 기관·업체를 안전하게 보호하기 위하여 전시·사변 또는 이에 준하는 비상시를 대비한 계획, 준비, 훈련을 실시하고 평시 재난·위기·보안·민방위·안전관리 관련 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0202010301_25v3",
+              "name": "비상대비업무 사업계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0202010302_25v3",
+              "name": "충무계획수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "0202010303_25v3",
+              "name": "을지연습"
+            },
+            {
+              "code": "04",
+              "classification_number": "0202010304_25v3",
+              "name": "충무훈련"
+            },
+            {
+              "code": "05",
+              "classification_number": "0202010305_25v3",
+              "name": "동원자원관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0202010306_25v3",
+              "name": "민방위관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0202010307_25v3",
+              "name": "비상기획 보안관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0202010308_25v3",
+              "name": "안보위기관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0202010309_25v2",
+              "name": "재난관리"
+            }
+          ]
+        },
+        "02020104": {
+          "name_20260427": "공공조달관리",
+          "occupation_definition": "",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0202010401_25v1",
+              "name": "공공조달 입찰 참가 준비"
+            },
+            {
+              "code": "02",
+              "classification_number": "0202010402_25v1",
+              "name": "공공조달 입찰계획 수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "0202010403_25v1",
+              "name": "입찰실행 관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0202010404_25v1",
+              "name": "계약일반관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0202010405_25v1",
+              "name": "공급대상물 유형별 계약관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0202010406_25v1",
+              "name": "공공조달 리스크 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0202010407_25v1",
+              "name": "공공조달 법제도 활용"
+            },
+            {
+              "code": "08",
+              "classification_number": "0202010408_25v1",
+              "name": "전자조달시스템 활용"
+            }
+          ]
+        }
+      },
+      "020202": {
+        "02020201": {
+          "name_20260427": "인사",
+          "occupation_definition": "인사는 조직의 목표 달성을 위해 인적자원을 효율적으로 활용하고 육성하기 위하여 직무조사 및 직무 분석을 통해 채용, 배치, 육성, 평가, 보상, 승진, 퇴직 등의 제반 사항을 담당하며, 조직의 인사제도를 개선 및 운영하는 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0202020101_23v3",
+              "name": "인사기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "0202020102_23v3",
+              "name": "직무관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0202020103_23v4",
+              "name": "인력채용"
+            },
+            {
+              "code": "04",
+              "classification_number": "0202020104_23v4",
+              "name": "인력이동관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0202020105_23v3",
+              "name": "인사평가"
+            },
+            {
+              "code": "06",
+              "classification_number": "0202020106_23v3",
+              "name": "핵심인재관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0202020107_23v4",
+              "name": "교육훈련운영"
+            },
+            {
+              "code": "08",
+              "classification_number": "0202020108_23v4",
+              "name": "임금관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0202020109_23v5",
+              "name": "급여지급"
+            },
+            {
+              "code": "10",
+              "classification_number": "0202020110_23v4",
+              "name": "복리후생관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0202020111_23v3",
+              "name": "조직문화관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "0202020113_23v3",
+              "name": "인사 아웃소싱"
+            },
+            {
+              "code": "14",
+              "classification_number": "0202020114_23v5",
+              "name": "퇴직업무지원"
+            },
+            {
+              "code": "15",
+              "classification_number": "0202020115_19v4",
+              "name": "전직지원"
+            }
+          ]
+        },
+        "02020202": {
+          "name_20260427": "노무관리",
+          "occupation_definition": "노무관리란 노사관계 관리를 의미하며, 사용자와 근로자(노동조합) 간의 협력적 노사관계 구축을 위하여 노사갈등을 예방하고, 관계를 유지·개선하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0202020201_19v2",
+              "name": "노사관계 계획"
+            },
+            {
+              "code": "02",
+              "classification_number": "0202020202_19v2",
+              "name": "노사관계 교육훈련"
+            },
+            {
+              "code": "03",
+              "classification_number": "0202020203_23v3",
+              "name": "단체교섭준비"
+            },
+            {
+              "code": "04",
+              "classification_number": "0202020204_19v2",
+              "name": "단체교섭"
+            },
+            {
+              "code": "05",
+              "classification_number": "0202020205_19v2",
+              "name": "단체협약이행"
+            },
+            {
+              "code": "06",
+              "classification_number": "0202020206_19v2",
+              "name": "노동쟁의 대응"
+            },
+            {
+              "code": "07",
+              "classification_number": "0202020207_23v3",
+              "name": "노사협의회 운영"
+            },
+            {
+              "code": "08",
+              "classification_number": "0202020208_23v3",
+              "name": "위원회 운영"
+            },
+            {
+              "code": "09",
+              "classification_number": "0202020209_23v3",
+              "name": "노사갈등 해결"
+            },
+            {
+              "code": "10",
+              "classification_number": "0202020210_19v2",
+              "name": "노사관계 평가"
+            }
+          ]
+        }
+      },
+      "020203": {
+        "02020301": {
+          "name_20260427": "비서",
+          "occupation_definition": "비서는 상사와 조직을 위하여 상호 신뢰를 바탕으로 기밀유지 및 비서윤리를 준수하고, 조직과 경영 전반에 관한 지식, 사무정보기술, 의사소통능력을 갖추어 경영진을 전문적으로 보좌하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0202030101_22v2",
+              "name": "경영진 지원업무"
+            },
+            {
+              "code": "02",
+              "classification_number": "0202030102_22v3",
+              "name": "경영 환경 동향 분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "0202030103_22v2",
+              "name": "경영진 일정관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0202030104_22v2",
+              "name": "출장관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0202030105_22v2",
+              "name": "응대업무"
+            },
+            {
+              "code": "06",
+              "classification_number": "0202030106_22v3",
+              "name": "보고업무"
+            },
+            {
+              "code": "07",
+              "classification_number": "0202030107_22v3",
+              "name": "경영진 문서 작성관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0202030108_22v3",
+              "name": "회의의전관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0202030109_22v2",
+              "name": "비서 사무정보관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0202030111_22v2",
+              "name": "경영진 예결산관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "0202030114_22v3",
+              "name": "글로벌 경영사무 지원"
+            }
+          ]
+        },
+        "02020302": {
+          "name_20260427": "사무행정",
+          "occupation_definition": "사무행정은 조직이나 부서 구성원들이 본연의 업무를 원활하게 수행할 수 있도록 조직 내부와 외부에서 요청하거나 필요로 하는 업무를 지원하고 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0202030201_22v3",
+              "name": "문서 작성"
+            },
+            {
+              "code": "02",
+              "classification_number": "0202030202_22v3",
+              "name": "문서 관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0202030203_22v4",
+              "name": "자료 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0202030206_22v4",
+              "name": "회의 운영"
+            },
+            {
+              "code": "07",
+              "classification_number": "0202030207_22v4",
+              "name": "사무행정 업무 관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0202030208_22v4",
+              "name": "사무환경 조성"
+            },
+            {
+              "code": "09",
+              "classification_number": "0202030209_22v2",
+              "name": "사무자동화 프로그램 활용"
+            },
+            {
+              "code": "10",
+              "classification_number": "0202030210_22v2",
+              "name": "그룹웨어 활용"
+            },
+            {
+              "code": "11",
+              "classification_number": "0202030211_22v1",
+              "name": "경영정보시각화"
+            }
+          ]
+        }
+      }
+    },
+    "0203": {
+      "020301": {
+        "02030101": {
+          "name_20260427": "예산",
+          "occupation_definition": "예산은 조직이 목표로 하는 경영성과를 효과적으로 달성하기 위한 미래의 경영활동을 계량화하는 것으로 일정기간 예상되는 수익과 비용을 편성하고 집행하며, 통제하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0203010101_20v3",
+              "name": "예산편성지침 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0203010102_20v3",
+              "name": "부문예산 수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "0203010103_20v3",
+              "name": "연간 종합예산 수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "0203010104_20v3",
+              "name": "추정재무제표 작성"
+            },
+            {
+              "code": "05",
+              "classification_number": "0203010105_20v3",
+              "name": "확정 예산 운영"
+            },
+            {
+              "code": "06",
+              "classification_number": "0203010106_20v3",
+              "name": "예산 실적 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0203010107_20v3",
+              "name": "예산 위험 관리"
+            }
+          ]
+        },
+        "02030102": {
+          "name_20260427": "자금",
+          "occupation_definition": "자금은 예산계획에 따라 기업의 영업, 투자, 재무 활동을 수행할 수 있도록 필요 자금의 계획 수립, 조달, 운용을 하고 발생 가능한 위험 관리 및 성과를 평가하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0203010201_20v3",
+              "name": "자금계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0203010202_20v3",
+              "name": "자금조달"
+            },
+            {
+              "code": "04",
+              "classification_number": "0203010204_20v3",
+              "name": "자금운용"
+            },
+            {
+              "code": "05",
+              "classification_number": "0203010205_20v3",
+              "name": "자금정보제공"
+            },
+            {
+              "code": "06",
+              "classification_number": "0203010206_20v3",
+              "name": "재무위험관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0203010207_20v3",
+              "name": "성과 분석"
+            }
+          ]
+        }
+      },
+      "020302": {
+        "02030201": {
+          "name_20260427": "회계·감사",
+          "occupation_definition": "회계·감사는 기업 및 조직 내·외부에 있는 의사결정자들이 효율적인 의사결정을 할 수 있도록 유용한 정보를 제공하며, 제공된 회계정보의 적정성을 파악하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0203020101_20v4",
+              "name": "전표관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "0203020102_20v4",
+              "name": "자금관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0203020103_20v4",
+              "name": "원가계산"
+            },
+            {
+              "code": "04",
+              "classification_number": "0203020104_23v5",
+              "name": "결산처리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0203020105_20v4",
+              "name": "회계정보시스템 운용"
+            },
+            {
+              "code": "07",
+              "classification_number": "0203020107_20v4",
+              "name": "회계감사"
+            },
+            {
+              "code": "08",
+              "classification_number": "0203020108_20v4",
+              "name": "사업결합회계"
+            },
+            {
+              "code": "09",
+              "classification_number": "0203020109_20v4",
+              "name": "비영리회계"
+            },
+            {
+              "code": "10",
+              "classification_number": "0203020110_20v2",
+              "name": "원가관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "0203020112_23v5",
+              "name": "재무제표작성"
+            }
+          ]
+        },
+        "02030202": {
+          "name_20260427": "세무",
+          "occupation_definition": "세무는 기업의 활동을 위하여 주어진 세법범위 내에서 조세부담을 최소화시키는 조세전략을 포함하고 정확한 과세소득과 과세표준 및 세액을 산출하여 과세당국에 신고·납부하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0203020201_23v6",
+              "name": "적격증빙관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0203020204_23v6",
+              "name": "원천징수"
+            },
+            {
+              "code": "05",
+              "classification_number": "0203020205_23v6",
+              "name": "부가가치세 신고"
+            },
+            {
+              "code": "06",
+              "classification_number": "0203020206_23v6",
+              "name": "종합소득세 신고"
+            },
+            {
+              "code": "08",
+              "classification_number": "0203020208_23v6",
+              "name": "지방세 신고"
+            },
+            {
+              "code": "09",
+              "classification_number": "0203020209_23v5",
+              "name": "기타 세무신고"
+            },
+            {
+              "code": "10",
+              "classification_number": "0203020210_23v5",
+              "name": "세무조사 대응"
+            },
+            {
+              "code": "11",
+              "classification_number": "0203020211_23v5",
+              "name": "조세불복청구"
+            },
+            {
+              "code": "12",
+              "classification_number": "0203020212_23v5",
+              "name": "절세방안 수립"
+            },
+            {
+              "code": "13",
+              "classification_number": "0203020213_23v6",
+              "name": "세무조정 준비"
+            },
+            {
+              "code": "14",
+              "classification_number": "0203020214_23v6",
+              "name": "법인세 신고"
+            }
+          ]
+        }
+      }
+    },
+    "0204": {
+      "020401": {
+        "02040101": {
+          "name_20260427": "구매관리",
+          "occupation_definition": "구매조달은 조직의 경영 활동에 필요한 재화와 용역을 안정적이고 효율적으로 조달하기 위하여 구매 협력사를 발굴 및 관리하고, 구매품의 품질, 원가, 납기 관리를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0204010101_23v3",
+              "name": "구매전략 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0204010102_23v3",
+              "name": "신규 공급자 발굴"
+            },
+            {
+              "code": "03",
+              "classification_number": "0204010103_23v3",
+              "name": "공급자 육성"
+            },
+            {
+              "code": "04",
+              "classification_number": "0204010104_23v3",
+              "name": "구매 발주관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0204010105_23v3",
+              "name": "구매품 품질관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0204010106_23v3",
+              "name": "개발구매"
+            },
+            {
+              "code": "07",
+              "classification_number": "0204010107_23v3",
+              "name": "구매 원가관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0204010108_23v3",
+              "name": "구매 원가 절감 실행"
+            },
+            {
+              "code": "09",
+              "classification_number": "0204010109_23v3",
+              "name": "구매 계약"
+            },
+            {
+              "code": "10",
+              "classification_number": "0204010110_23v3",
+              "name": "구매 성과관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0204010111_23v2",
+              "name": "구매 리스크관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "0204010112_23v1",
+              "name": "공급자 관계관리"
+            }
+          ]
+        },
+        "02040102": {
+          "name_20260427": "자재관리",
+          "occupation_definition": "자재관리는 기업의 생산목표 달성을 위하여 생산에 필요한 물자(원료, 재료, 부품)를 효율적으로 관리하고 적기적소에 공급하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0204010201_20v2",
+              "name": "자재관리 전략수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0204010202_20v2",
+              "name": "자재조달 계획수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "0204010203_20v2",
+              "name": "자재 입고관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0204010204_20v2",
+              "name": "자재창고 운영관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0204010205_20v2",
+              "name": "자재 운영관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0204010206_20v2",
+              "name": "자재 출고관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0204010207_20v2",
+              "name": "사내물류관리"
+            }
+          ]
+        },
+        "02040103": {
+          "name_20260427": "공정관리",
+          "occupation_definition": "공정관리는 생산 및 제조 현장에서 고객만족을 위한 품질, 원가, 납기를 만족시키기 위해 자원 투입부터 제품 산출까지의 과정을 효율적인 방법으로 계획(planning) 하고 절차에 따라 처리(expediting) 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0204010301_23v3",
+              "name": "생산계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0204010302_23v3",
+              "name": "공정설계"
+            },
+            {
+              "code": "03",
+              "classification_number": "0204010303_23v3",
+              "name": "공정편성"
+            },
+            {
+              "code": "04",
+              "classification_number": "0204010304_23v3",
+              "name": "작업계획수립"
+            },
+            {
+              "code": "05",
+              "classification_number": "0204010305_23v3",
+              "name": "표준작업관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0204010306_23v3",
+              "name": "공정품질관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0204010307_23v3",
+              "name": "설비일상관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0204010308_23v3",
+              "name": "설비보전관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0204010309_23v3",
+              "name": "공정지표관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0204010310_23v3",
+              "name": "공정개선"
+            },
+            {
+              "code": "11",
+              "classification_number": "0204010311_23v2",
+              "name": "설비자산관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "0204010312_23v1",
+              "name": "생산정보시스템 운영관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "0204010313_23v1",
+              "name": "외주생산관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "0204010314_23v1",
+              "name": "설비효율관리"
+            }
+          ]
+        },
+        "02040104": {
+          "name_20260427": "SCM",
+          "occupation_definition": "SCM은 불확실성이 높은 환경변화에 기민하게 대응하기 위하여 공급사슬 전체의 동적 최적화를 통해 고객만족을 추구하는 경영관리 혁신 활동을 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0204010401_24v3",
+              "name": "공급망진단분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "0204010402_24v3",
+              "name": "공급망전략수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "0204010403_24v3",
+              "name": "공급망수요계획"
+            },
+            {
+              "code": "04",
+              "classification_number": "0204010404_24v3",
+              "name": "공급망공급계획"
+            },
+            {
+              "code": "05",
+              "classification_number": "0204010405_24v3",
+              "name": "공급망생산운영"
+            },
+            {
+              "code": "06",
+              "classification_number": "0204010406_24v3",
+              "name": "공급망조달운영"
+            },
+            {
+              "code": "07",
+              "classification_number": "0204010407_24v3",
+              "name": "공급망재고운영"
+            },
+            {
+              "code": "08",
+              "classification_number": "0204010408_24v3",
+              "name": "공급망운송관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0204010409_24v3",
+              "name": "공급망성과관리"
+            }
+          ]
+        }
+      },
+      "020402": {
+        "02040201": {
+          "name_20260427": "QM/QC관리",
+          "occupation_definition": "QM/QC관리는 조직의 방침 및 목표를 달성하기 위해 제품, 업무, 서비스에 대한 품질기획(QP), 품질관리(QC), 품질보증(QA), 품질개선(QI) 활동을 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0204020101_14v1",
+              "name": "품질전략수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0204020102_14v1",
+              "name": "품질정보관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0204020103_14v1",
+              "name": "서비스 품질관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0204020104_14v1",
+              "name": "사내표준화"
+            },
+            {
+              "code": "05",
+              "classification_number": "0204020105_14v1",
+              "name": "품질코스트관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0204020106_14v1",
+              "name": "설계품질관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0204020107_16v2",
+              "name": "공정품질관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0204020108_14v1",
+              "name": "품질검사관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0204020109_14v1",
+              "name": "협력사품질관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0204020110_16v2",
+              "name": "품질보증체계확립"
+            },
+            {
+              "code": "11",
+              "classification_number": "0204020111_14v1",
+              "name": "신뢰성관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "0204020112_14v1",
+              "name": "안전품질관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "0204020113_16v2",
+              "name": "품질경영혁신활동"
+            },
+            {
+              "code": "14",
+              "classification_number": "0204020114_16v2",
+              "name": "지속적개선활동"
+            },
+            {
+              "code": "15",
+              "classification_number": "0204020115_14v1",
+              "name": "현장품질관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "0204020116_16v1",
+              "name": "품질경영시스템인증관리"
+            }
+          ]
+        }
+      },
+      "020403": {
+        "02040302": {
+          "name_20260427": "수출입관리",
+          "occupation_definition": "수출입관리는 무역업무 흐름을 최적화하기 위하여 수출입사전준비, 수출입위험관리, 수출입마케팅, 수출입계약, 수출입운송보험, 수출입통관, 수출입대금결제 등을 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0204030201_24v2",
+              "name": "수출입사전준비"
+            },
+            {
+              "code": "02",
+              "classification_number": "0204030202_24v3",
+              "name": "수출입위험관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0204030204_24v2",
+              "name": "수출입계약"
+            },
+            {
+              "code": "05",
+              "classification_number": "0204030205_24v2",
+              "name": "수출입운송보험"
+            },
+            {
+              "code": "08",
+              "classification_number": "0204030208_24v3",
+              "name": "수출마케팅"
+            },
+            {
+              "code": "09",
+              "classification_number": "0204030209_24v3",
+              "name": "수입마케팅"
+            },
+            {
+              "code": "10",
+              "classification_number": "0204030210_24v3",
+              "name": "수출통관"
+            },
+            {
+              "code": "11",
+              "classification_number": "0204030211_24v3",
+              "name": "수입통관"
+            },
+            {
+              "code": "12",
+              "classification_number": "0204030212_24v3",
+              "name": "수출대금결제"
+            },
+            {
+              "code": "13",
+              "classification_number": "0204030213_24v3",
+              "name": "수입대금결제"
+            }
+          ]
+        },
+        "02040303": {
+          "name_20260427": "원산지관리",
+          "occupation_definition": "원산지관리란 FTA 활용 등을 통한 기업의 수출 경쟁력 강화를 위하여 원재료 구매부터 물품의 수출까지 전반적인 현황을 분석하고 FTA 원산지 규정에 따라서 원산지 판정, 원산지 증빙서류 발급, 원산지 검증 대응 등에 관한 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0204030301_15v1",
+              "name": "FTA 원산지 활용분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "0204030302_15v1",
+              "name": "FTA 원산지 판정요소관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0204030303_15v1",
+              "name": "FTA 원산지 판정"
+            },
+            {
+              "code": "04",
+              "classification_number": "0204030304_15v1",
+              "name": "FTA 원산지 증빙서류 발급"
+            },
+            {
+              "code": "05",
+              "classification_number": "0204030305_15v1",
+              "name": "FTA 원산지 인증수출자 인증"
+            },
+            {
+              "code": "06",
+              "classification_number": "0204030306_15v1",
+              "name": "FTA 원산지 수입 활용"
+            },
+            {
+              "code": "07",
+              "classification_number": "0204030307_15v1",
+              "name": "FTA 원산지 검증 대응"
+            },
+            {
+              "code": "08",
+              "classification_number": "0204030308_15v1",
+              "name": "FTA 원산지 활용전략수립"
+            }
+          ]
+        },
+        "02040305": {
+          "name_20260427": "물류기획",
+          "occupation_definition": "물류기획은 효율적인 물자 흐름 관리를 위해 고객관리, 물류거점 네트워크 설계, 재고, 운송 및 보관·하역 등 물류 기능의 전략과 운영계획을 수립하고, 성과관리를 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0204030501_22v4",
+              "name": "물류 전략기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "0204030502_22v4",
+              "name": "물류 고객관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0204030503_22v4",
+              "name": "물류거점 네트워크 설계"
+            },
+            {
+              "code": "04",
+              "classification_number": "0204030504_22v1",
+              "name": "재고관리 기획"
+            },
+            {
+              "code": "05",
+              "classification_number": "0204030505_22v1",
+              "name": "운송관리 기획"
+            },
+            {
+              "code": "06",
+              "classification_number": "0204030506_22v1",
+              "name": "보관하역관리 기획"
+            },
+            {
+              "code": "07",
+              "classification_number": "0204030507_22v1",
+              "name": "물류성과관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0204030508_22v4",
+              "name": "물류정보시스템 활용"
+            }
+          ]
+        },
+        "02040306": {
+          "name_20260427": "운송관리",
+          "occupation_definition": "운송관리는 최적의 서비스로 화물을 전달하기 위해 육상, 해상, 항공과 복합 운송 및 국내외 특송을 활용하여 수배송을 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0204030601_23v4",
+              "name": "육상운송관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "0204030602_23v4",
+              "name": "해상운송관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0204030603_23v4",
+              "name": "항공운송관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0204030604_23v4",
+              "name": "복합운송관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0204030605_23v4",
+              "name": "국제특송관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0204030606_23v1",
+              "name": "국내특송관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0204030607_23v1",
+              "name": "운송플랫폼활용"
+            }
+          ]
+        },
+        "02040307": {
+          "name_20260427": "보관·하역관리",
+          "occupation_definition": "보관·하역관리는 화물의 취급과 저장을 효율적으로 수행하기 위해 입고에서부터 출고에 이르는 보관, 분류, 포장, 유통가공과 관련한 업무를 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0204030701_22v4",
+              "name": "입고관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "0204030702_22v4",
+              "name": "보관관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0204030703_22v1",
+              "name": "분류관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0204030704_22v1",
+              "name": "물류포장관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0204030705_22v2",
+              "name": "물류유통가공"
+            },
+            {
+              "code": "06",
+              "classification_number": "0204030706_22v4",
+              "name": "출고관리"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

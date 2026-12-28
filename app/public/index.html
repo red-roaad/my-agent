@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JD 분석 → 페르소나 적합도 데모</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <p class="eyebrow">Local demo · rule-based · mock data</p>
+      <h1>JD 분석 → 페르소나 적합도</h1>
+      <p class="lede">JD 텍스트 또는 URL을 분석해 요구/우대/학력/근무 조건을 정리하고, 기업/도메인 정보와 모의 페르소나를 대조해 판정과 JSONL 레코드를 확인하는 로컬 데모예요.</p>
+      <div class="badges">
+        <span class="badge">규칙 기반</span>
+        <span class="badge">모의 페르소나</span>
+        <span class="badge">127.0.0.1 전용</span>
+      </div>
+    </header>
+
+    <ol class="steps" aria-label="진행 단계">
+      <li id="stepMarker1" class="active"><span>1</span>JD 분석</li>
+      <li id="stepMarker2"><span>2</span>기업/도메인·페르소나</li>
+      <li id="stepMarker3"><span>3</span>적합도 판정</li>
+    </ol>
+
+    <main>
+      <section class="card" id="card1">
+        <div class="card-head">
+          <div>
+            <p class="label">Step 1</p>
+            <h2>JD 분석</h2>
+          </div>
+          <span class="badge ghost" id="badge1">대기</span>
+        </div>
+        <div class="input-mode" role="tablist" aria-label="JD 입력 방식">
+          <button type="button" class="mode-btn active" id="modeText" role="tab" aria-selected="true" data-mode="text">텍스트</button>
+          <button type="button" class="mode-btn" id="modeUrl" role="tab" aria-selected="false" data-mode="url">URL</button>
+        </div>
+        <div id="textInputWrap">
+          <label class="field-label" for="jdText">JD 텍스트</label>
+          <textarea id="jdText" rows="14" placeholder="채용 공고 본문을 붙여넣으세요. 샘플 버튼으로 데모 공고를 불러올 수 있어요."></textarea>
+        </div>
+        <div id="urlInputWrap" class="hidden">
+          <label class="field-label" for="jdUrl">JD URL</label>
+          <input id="jdUrl" type="url" value="https://groupby.kr/positions/14090" placeholder="https://example.com/jobs/123">
+          <p class="hint">http/https만 지원해요. 로그인/캡차가 필요한 페이지는 실패할 수 있어요.</p>
+          <p class="hint">127.0.0.1/사설 주소는 기본적으로 차단돼요. 로컬 테스트만 `ALLOW_LOCAL_URLS=1`로 실행해 주세요.</p>
+        </div>
+        <div class="row">
+          <button type="button" class="secondary" id="loadSample">샘플 공고 불러오기</button>
+          <button type="button" class="primary" id="analyzeBtn" disabled>JD 분석</button>
+        </div>
+        <p class="status" id="status1" role="status"></p>
+        <div id="analysisResult" class="result hidden" aria-live="polite"></div>
+      </section>
+
+      <section class="card" id="card2" disabled>
+        <div class="card-head">
+          <div>
+            <p class="label">Step 2</p>
+            <h2>기업/도메인 · 페르소나</h2>
+          </div>
+          <span class="badge ghost" id="badge2">대기</span>
+        </div>
+        <p class="hint">STEP1 분석 후 필수 항목이 자동으로 채워져요. 내용을 확인한 뒤 저장하세요. 샘플/수동 입력도 가능해요. 페르소나는 <code>app/data/persona-demo-001.json</code>의 예시/모의 데이터예요.</p>
+
+        <form id="companyForm" autocomplete="off">
+          <div class="grid two">
+            <label>사업/분야
+              <input id="business" type="text" required placeholder="AI·공공사업 / 소프트웨어 개발">
+            </label>
+            <label>제품/서비스
+              <input id="product" type="text" required placeholder="AI PoC, R&D 과제, 디지털 서비스">
+            </label>
+            <label>기술/도메인
+              <input id="technology" type="text" required placeholder="PM/요구사항 관리, 데이터 분석, 자동화">
+            </label>
+            <label>고객/시장
+              <input id="customers" type="text" required placeholder="공공기관, 기업, 고객">
+            </label>
+            <label class="wide">최근 동향
+              <textarea id="trends" rows="2" required placeholder="AX/AI 전환, 공공 R&D, 업무 자동화"></textarea>
+            </label>
+            <label class="wide">미확인/출처
+              <textarea id="unknowns" rows="2" placeholder="미확인 항목과 출처/가정을 적어 주세요."></textarea>
+            </label>
+          </div>
+          <div class="row">
+            <button type="button" class="secondary" id="loadCompanySample">샘플 기업/도메인 불러오기</button>
+            <button type="button" class="primary" id="saveCompanyBtn">기업/도메인 저장</button>
+          </div>
+        </form>
+
+        <p class="status" id="status2" role="status"></p>
+        <div id="personaCard" class="persona-card hidden" aria-live="polite"></div>
+      </section>
+
+      <section class="card" id="card3" disabled>
+        <div class="card-head">
+          <div>
+            <p class="label">Step 3</p>
+            <h2>적합도 판정</h2>
+          </div>
+          <span class="badge ghost" id="badge3">대기</span>
+        </div>
+        <p class="hint">JD가 성공 상태이고 기업/도메인 저장이 끝나면 판정할 수 있어요. 필수 게이트가 미충족/미확인이면 점수를 만들지 않아요.</p>
+        <div class="row">
+          <button type="button" class="primary" id="matchBtn" disabled>적합도 판정</button>
+        </div>
+        <p class="status" id="status3" role="status"></p>
+        <div id="result" class="result hidden" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>이 데모는 실제 LLM/스킬 호출이 아니라 규칙 기반 시뮬레이션이에요. URL 수집은 정적 HTML/텍스트 기준이며 JS 렌더링/OCR은 지원하지 않아요. 모든 샘플/페르소나는 모의 데이터예요.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

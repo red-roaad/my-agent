@@ -1,0 +1,1179 @@
+{
+  "10": {
+    "1001": {
+      "100101": {
+        "10010101": {
+          "name_20260427": "일반영업",
+          "occupation_definition": "일반영업이란 이윤창출을 목적으로 회사의 상품을 고객에게 판매하기 위한 업무로서 내·외부환경 분석 결과를 토대로 영업전략을 수립하고, 고객과의 상담을 통해 계약을 체결하고 이행하며, 고객의 불만사항을 관리하고 고객을 유지하는 업무에 종사",
+          "units": [
+            {
+              "code": "03",
+              "classification_number": "1001010103_20v2",
+              "name": "영업 전략수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "1001010104_20v2",
+              "name": "영업 고객발굴"
+            },
+            {
+              "code": "05",
+              "classification_number": "1001010105_20v2",
+              "name": "영업 제안"
+            },
+            {
+              "code": "06",
+              "classification_number": "1001010106_20v2",
+              "name": "영업 계약체결관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1001010107_20v2",
+              "name": "영업 계약이행관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1001010108_20v2",
+              "name": "영업 성과관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1001010109_20v2",
+              "name": "영업 고객불만관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1001010110_20v2",
+              "name": "영업 고객유지관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1001010111_20v2",
+              "name": "영업 환경분석"
+            }
+          ]
+        },
+        "10010102": {
+          "name_20260427": "해외영업",
+          "occupation_definition": "해외영업은 회사의 제품, 상품, 서비스를 해외 고객에게 판매하기 위하여 해외시장을 조사, 상품 분석, 해외 마케팅 전략을 수립하고, 잠재고객을 발굴하여 거래를 제안, 협상하고, 계약을 체결하는 것을 주요 업무로 하며, 고객과의 계약 이행, 클레임 처리 및 고객 관리를 포함하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1001010201_20v2",
+              "name": "해외시장 조사"
+            },
+            {
+              "code": "02",
+              "classification_number": "1001010202_20v2",
+              "name": "해외영업 상품 분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "1001010203_20v2",
+              "name": "해외마케팅 전략수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "1001010204_20v2",
+              "name": "해외 잠재고객 발굴"
+            },
+            {
+              "code": "05",
+              "classification_number": "1001010205_20v2",
+              "name": "해외거래 제안"
+            },
+            {
+              "code": "06",
+              "classification_number": "1001010206_20v2",
+              "name": "해외고객 협상"
+            },
+            {
+              "code": "07",
+              "classification_number": "1001010207_14v1",
+              "name": "국제계약체결"
+            },
+            {
+              "code": "08",
+              "classification_number": "1001010208_20v2",
+              "name": "해외영업 계약 이행 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1001010209_14v1",
+              "name": "해외 클레임 처리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1001010210_20v2",
+              "name": "해외고객 관리"
+            }
+          ]
+        }
+      }
+    },
+    "1002": {
+      "100201": {
+        "10020101": {
+          "name_20260427": "부동산개발",
+          "occupation_definition": "부동산개발은 토지의 가치제고·공간의 효용성과 경제적 효과가 극대화되고 최적으로 운용될 수 있는 부동산을 생산하기 위해 토지, 자본, 노동, 지식 등을 결합해 토지 및 건축물 등을 조성 공급하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1002010101_20v2",
+              "name": "개발사업현황조사"
+            },
+            {
+              "code": "02",
+              "classification_number": "1002010102_20v2",
+              "name": "개발여건분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "1002010103_20v2",
+              "name": "개발방향수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "1002010104_20v2",
+              "name": "개발도입용도분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "1002010105_20v2",
+              "name": "개발사업기본계획수립"
+            },
+            {
+              "code": "06",
+              "classification_number": "1002010106_20v2",
+              "name": "개발사업타당성분석"
+            },
+            {
+              "code": "07",
+              "classification_number": "1002010107_20v2",
+              "name": "개발사업실행계획수립"
+            },
+            {
+              "code": "08",
+              "classification_number": "1002010108_20v2",
+              "name": "개발사업건설관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1002010109_20v2",
+              "name": "개발마케팅전략수립"
+            },
+            {
+              "code": "10",
+              "classification_number": "1002010110_20v2",
+              "name": "개발사업시행관리"
+            }
+          ]
+        },
+        "10020102": {
+          "name_20260427": "부동산분양",
+          "occupation_definition": "부동산분양은 부동산개발을 통해 만들어진 결과물을 효과적이고 바람직한 홍보와 마케팅을 통해 성공적으로 시장에서 실현 되도록 하는 일련의 과정과 계획을 수립하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1002010201_14v1",
+              "name": "분양사업기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "1002010202_14v1",
+              "name": "분양시장분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "1002010203_20v2",
+              "name": "분양상품기획"
+            },
+            {
+              "code": "04",
+              "classification_number": "1002010204_20v2",
+              "name": "분양마케팅"
+            },
+            {
+              "code": "05",
+              "classification_number": "1002010205_20v2",
+              "name": "분양인력구성"
+            },
+            {
+              "code": "06",
+              "classification_number": "1002010206_20v2",
+              "name": "분양전문인력교육"
+            },
+            {
+              "code": "07",
+              "classification_number": "1002010207_14v1",
+              "name": "분양고객관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1002010208_14v1",
+              "name": "분양리스크관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1002010209_14v1",
+              "name": "분양협력업체관리"
+            }
+          ]
+        },
+        "10020103": {
+          "name_20260427": "부동산경·공매",
+          "occupation_definition": "부동산 경·공매란 민사집행법상의 부동산 경매 및 국세징수법에 따른 부동산 공매와 공공기관 등이 관계 법령의 규정에 따라 부동산을 매각하는 제반활동에 관한 일이다.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1002010301_14v1",
+              "name": "부동산 경·공매 신청"
+            },
+            {
+              "code": "02",
+              "classification_number": "1002010302_16v2",
+              "name": "부동산 경매 매각절차 파악"
+            },
+            {
+              "code": "03",
+              "classification_number": "1002010303_16v2",
+              "name": "부동산 공매 진행절차 파악"
+            },
+            {
+              "code": "05",
+              "classification_number": "1002010305_16v2",
+              "name": "매각 부동산 가치분석"
+            },
+            {
+              "code": "06",
+              "classification_number": "1002010306_16v2",
+              "name": "소유권 이전등기절차 진행"
+            },
+            {
+              "code": "07",
+              "classification_number": "1002010307_16v2",
+              "name": "매각 부동산 인도절차 진행"
+            },
+            {
+              "code": "10",
+              "classification_number": "1002010310_16v2",
+              "name": "부실채권 활용"
+            },
+            {
+              "code": "11",
+              "classification_number": "1002010311_16v2",
+              "name": "매각 부동산 권리분석"
+            },
+            {
+              "code": "12",
+              "classification_number": "1002010312_16v2",
+              "name": "매각 부동산 특수 권리분석"
+            },
+            {
+              "code": "13",
+              "classification_number": "1002010313_16v2",
+              "name": "배당 분석"
+            },
+            {
+              "code": "14",
+              "classification_number": "1002010314_16v2",
+              "name": "배당절차 진행"
+            },
+            {
+              "code": "15",
+              "classification_number": "1002010315_16v2",
+              "name": "권리구제 분석"
+            },
+            {
+              "code": "16",
+              "classification_number": "1002010316_16v2",
+              "name": "권리구제 소 제기"
+            }
+          ]
+        }
+      },
+      "100202": {
+        "10020201": {
+          "name_20260427": "주택관리",
+          "occupation_definition": "주택관리란 입주민의 쾌적한 삶을 증진시키기 위하여 주택의 모든 시설과 설비, 부대시설과 복리시설은 물론 건물의 수선과 안전에 관한 관리와 관리비 징수 및 공과금 납부 등의 회계처리, 입주 및 퇴거에 관한 주민 편의를 도모하는 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "03",
+              "classification_number": "1002020103_16v2",
+              "name": "주택 안전관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1002020107_14v1",
+              "name": "주택 리모델링 검토"
+            },
+            {
+              "code": "09",
+              "classification_number": "1002020109_16v2",
+              "name": "주택 관리비운영"
+            },
+            {
+              "code": "10",
+              "classification_number": "1002020110_16v2",
+              "name": "임대주택관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1002020111_16v2",
+              "name": "주거용 건물 유지·관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1002020112_16v2",
+              "name": "주택하자관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "1002020113_16v2",
+              "name": "장기수선관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "1002020114_16v2",
+              "name": "주택 안전설비관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "1002020115_16v2",
+              "name": "주택 배관·냉난방·급탕설비 관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "1002020116_16v2",
+              "name": "주택 위생관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "1002020117_16v2",
+              "name": "주택 환경관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "1002020118_16v2",
+              "name": "입주자대표회의 운영"
+            },
+            {
+              "code": "19",
+              "classification_number": "1002020119_16v1",
+              "name": "입주자대표회의 구성"
+            },
+            {
+              "code": "20",
+              "classification_number": "1002020120_16v2",
+              "name": "주민 복리시설관리"
+            },
+            {
+              "code": "21",
+              "classification_number": "1002020121_16v2",
+              "name": "주택 부대시설관리"
+            },
+            {
+              "code": "22",
+              "classification_number": "1002020122_16v2",
+              "name": "관리사무소 운영"
+            },
+            {
+              "code": "23",
+              "classification_number": "1002020123_16v1",
+              "name": "입주민 서비스 운영"
+            },
+            {
+              "code": "24",
+              "classification_number": "1002020124_16v1",
+              "name": "임대주택운영"
+            }
+          ]
+        },
+        "10020202": {
+          "name_20260427": "상업용건물관리",
+          "occupation_definition": "상업용건물관리란 사회·경제적으로 전문적인 관리가 요구되는 상업용 건물에 대하여 그 건물의 특성을 구체적으로 파악하고 그에 따른 법률적·기술적·경제적 관리계획을 수립한 후 임대차 관리, 시설 관리 등 행정적 절차를 수행함으로써 이용자의 편익과 소유자의 재산가치를 증진시키려고 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "1002020202_16v2",
+              "name": "상업용건물관리 계획수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "1002020204_14v1",
+              "name": "상업용건물 안전관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1002020206_16v2",
+              "name": "상업용건물 고객관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1002020207_16v2",
+              "name": "상업용건물 재무관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1002020209_16v2",
+              "name": "상업용건물관리 운영성과 보고"
+            },
+            {
+              "code": "10",
+              "classification_number": "1002020210_16v2",
+              "name": "상업용건물관리 시장분석"
+            },
+            {
+              "code": "11",
+              "classification_number": "1002020211_16v2",
+              "name": "상업용건물관리 계약체결"
+            },
+            {
+              "code": "12",
+              "classification_number": "1002020212_16v2",
+              "name": "상업용건물 유지관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "1002020213_16v2",
+              "name": "상업용건물 환경관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "1002020214_16v2",
+              "name": "상업용건물 임대계약"
+            },
+            {
+              "code": "15",
+              "classification_number": "1002020215_16v2",
+              "name": "상업용건물 임대차관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "1002020216_16v2",
+              "name": "상업용건물 자원관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "1002020217_16v2",
+              "name": "상업용건물 지능형 시스템관리"
+            }
+          ]
+        },
+        "10020203": {
+          "name_20260427": "부동산자산관리",
+          "occupation_definition": "부동산자산관리란 부동산 소유자 및 투자자를 위하여 부동산의 취득, 운영, 처분, 포트폴리오 운용 등의 활동을 통해 부동산의 자산 가치를 증진시키는 업무에 종사.",
+          "units": [
+            {
+              "code": "04",
+              "classification_number": "1002020304_14v1",
+              "name": "부동산 자산 지출계획수립"
+            },
+            {
+              "code": "11",
+              "classification_number": "1002020311_16v2",
+              "name": "부동산자산 시장분석"
+            },
+            {
+              "code": "12",
+              "classification_number": "1002020312_16v2",
+              "name": "부동산자산 입지분석"
+            },
+            {
+              "code": "13",
+              "classification_number": "1002020313_16v2",
+              "name": "부동산자산 투자분석"
+            },
+            {
+              "code": "14",
+              "classification_number": "1002020314_16v2",
+              "name": "부동산자산 투자계획"
+            },
+            {
+              "code": "15",
+              "classification_number": "1002020315_16v2",
+              "name": "부동산자산 수입관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "1002020316_16v2",
+              "name": "부동산자산 수입계획"
+            },
+            {
+              "code": "17",
+              "classification_number": "1002020317_16v2",
+              "name": "부동산 임대전략수립"
+            },
+            {
+              "code": "18",
+              "classification_number": "1002020318_16v2",
+              "name": "부동산자산 임대관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "1002020319_16v2",
+              "name": "부동산자산 시설관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "1002020320_16v2",
+              "name": "부동산자산 유지관리"
+            },
+            {
+              "code": "21",
+              "classification_number": "1002020321_16v2",
+              "name": "부동산자산 회계관리"
+            },
+            {
+              "code": "22",
+              "classification_number": "1002020322_16v2",
+              "name": "부동산자산 세무관리"
+            },
+            {
+              "code": "23",
+              "classification_number": "1002020323_16v2",
+              "name": "부동산처분타당성분석"
+            },
+            {
+              "code": "24",
+              "classification_number": "1002020324_16v2",
+              "name": "부동산자산처분결정"
+            },
+            {
+              "code": "25",
+              "classification_number": "1002020325_16v2",
+              "name": "부동산자산 매각"
+            },
+            {
+              "code": "26",
+              "classification_number": "1002020326_16v2",
+              "name": "부동산자산 매각상담"
+            },
+            {
+              "code": "27",
+              "classification_number": "1002020327_16v2",
+              "name": "부동산자산 포트폴리오 결정"
+            },
+            {
+              "code": "28",
+              "classification_number": "1002020328_16v2",
+              "name": "부동산자산 포트폴리오 분석"
+            },
+            {
+              "code": "29",
+              "classification_number": "1002020329_16v1",
+              "name": "부동산금융"
+            }
+          ]
+        }
+      },
+      "100203": {
+        "10020301": {
+          "name_20260427": "부동산중개",
+          "occupation_definition": "부동산중개는 부동산 시장 분석, 부동산 자료 수집 제공, 부동산 중개 의뢰 계약, 부동산 현황 및 권리 분석, 부동산 중개 대상물 광고, 부동산 고객 협상 및 상가·건물 권리금 거래 계약, 거래 계약 체결, 부동산 중개 부수업무 처리, 부동산 고객 및 중개 사무소 관리를 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1002030101_14v1",
+              "name": "부동산 시장 분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "1002030102_14v1",
+              "name": "부동산 자료 수집·제공"
+            },
+            {
+              "code": "03",
+              "classification_number": "1002030103_16v2",
+              "name": "부동산 중개 의뢰 계약"
+            },
+            {
+              "code": "04",
+              "classification_number": "1002030104_14v1",
+              "name": "부동산 현황 분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "1002030105_14v1",
+              "name": "부동산 권리분석"
+            },
+            {
+              "code": "06",
+              "classification_number": "1002030106_16v2",
+              "name": "부동산 중개대상물 광고"
+            },
+            {
+              "code": "07",
+              "classification_number": "1002030107_14v1",
+              "name": "부동산 고객 협상"
+            },
+            {
+              "code": "08",
+              "classification_number": "1002030108_14v1",
+              "name": "부동산 거래계약 체결"
+            },
+            {
+              "code": "09",
+              "classification_number": "1002030109_16v2",
+              "name": "부동산 중개 부수 업무 처리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1002030110_14v1",
+              "name": "부동산 고객 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1002030111_14v1",
+              "name": "부동산 중개사무소 관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1002030112_16v1",
+              "name": "상가·건물 권리금 거래 계약"
+            }
+          ]
+        },
+        "10020302": {
+          "name_20260427": "부동산정보제공",
+          "occupation_definition": "부동산정보제공은 부동산정보를 인터넷과 모바일 등 온라인 및 오프라인 상으로 제공하는 서비스로써 이 사업의 운영에 필요한 부동산정보 콘텐츠제작은 물론, 서비스에 필요한 시스템 개발, 광고상품의 기획, 마케팅과 운영, 부동산정보의 분석과 가공, 부동산 콘텐츠의 제공과 이에 부가되는 지원 서비스를 제공하며, 기타 부동산정보와 관련된 교육과 부동산이용 상담 등의 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1002030201_14v1",
+              "name": "부동산정보제공서비스 사업기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "1002030202_14v1",
+              "name": "부동산정보 사이트 광고상품 기획"
+            },
+            {
+              "code": "03",
+              "classification_number": "1002030203_14v1",
+              "name": "부동산정보제공 시스템 개발"
+            },
+            {
+              "code": "04",
+              "classification_number": "1002030204_20v2",
+              "name": "부동산정보 분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "1002030205_14v1",
+              "name": "부동산정보 사이트 광고상품 마케팅"
+            },
+            {
+              "code": "06",
+              "classification_number": "1002030206_14v1",
+              "name": "부동산정보 사이트 운영"
+            },
+            {
+              "code": "07",
+              "classification_number": "1002030207_20v2",
+              "name": "부동산정보 콘텐츠 제공"
+            },
+            {
+              "code": "08",
+              "classification_number": "1002030208_14v1",
+              "name": "부동산 부가정보 서비스"
+            },
+            {
+              "code": "09",
+              "classification_number": "1002030209_14v1",
+              "name": "부동산정보 활용교육"
+            },
+            {
+              "code": "10",
+              "classification_number": "1002030210_14v1",
+              "name": "부동산 이용 상담서비스"
+            }
+          ]
+        }
+      },
+      "100204": {
+        "10020401": {
+          "name_20260427": "부동산·동산감정평가",
+          "occupation_definition": "부동산·동산의 감정평가란 공공의 이익과 국민경제에 이바지할 수 있도록 높은 식견과 전문적인 지식을 기반으로 대상의 구체적 사항을 조사·확인하는 과정을 거쳐 경제적 가치를 판단하고 결정하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1002040101_14v1",
+              "name": "감정평가 사전분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "1002040102_14v1",
+              "name": "감정평가계획 수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "1002040104_16v2",
+              "name": "감정평가자료 분석"
+            },
+            {
+              "code": "06",
+              "classification_number": "1002040106_14v1",
+              "name": "감정평가방법 적용"
+            },
+            {
+              "code": "07",
+              "classification_number": "1002040107_16v2",
+              "name": "감정평가액 결정"
+            },
+            {
+              "code": "08",
+              "classification_number": "1002040108_14v1",
+              "name": "감정평가서 작성"
+            },
+            {
+              "code": "09",
+              "classification_number": "1002040109_14v1",
+              "name": "감정평가서 검수"
+            },
+            {
+              "code": "10",
+              "classification_number": "1002040110_14v1",
+              "name": "감정평가 사후관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1002040111_16v2",
+              "name": "토지 현장조사"
+            },
+            {
+              "code": "12",
+              "classification_number": "1002040112_16v2",
+              "name": "건축물·동산 현장조사"
+            },
+            {
+              "code": "13",
+              "classification_number": "1002040113_16v2",
+              "name": "일반요인 분석"
+            },
+            {
+              "code": "14",
+              "classification_number": "1002040114_16v2",
+              "name": "지역요인·개별요인 분석"
+            }
+          ]
+        },
+        "10020402": {
+          "name_20260427": "기업가치평가",
+          "occupation_definition": "기업가치평가란 기업이 보유하고 있는 토지, 건물, 기계기구를 포함한 유형자산과 영업권, 산업재산권을 포함한 무형자산의 기초자료 수집, 현장조사, 자료 분석절차를 거친 후 구체적인 감정평가 방법의 적용을 통해 경제적 가치를 산정하고 이를 보고서로 작성하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1002040201_20v2",
+              "name": "기업가치평가 처리계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "1002040202_20v2",
+              "name": "기업가치평가 기초자료 수집"
+            },
+            {
+              "code": "03",
+              "classification_number": "1002040203_14v1",
+              "name": "기업 현장조사"
+            },
+            {
+              "code": "04",
+              "classification_number": "1002040204_20v2",
+              "name": "기업가치평가 자료 분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "1002040205_20v2",
+              "name": "기업가치평가 방법 결정"
+            },
+            {
+              "code": "06",
+              "classification_number": "1002040206_20v2",
+              "name": "기업가치평가 요소 추출"
+            },
+            {
+              "code": "07",
+              "classification_number": "1002040207_14v1",
+              "name": "기업가치평가"
+            },
+            {
+              "code": "08",
+              "classification_number": "1002040208_20v2",
+              "name": "기업가치평가 보고서 작성"
+            },
+            {
+              "code": "09",
+              "classification_number": "1002040209_14v1",
+              "name": "기업가치평가 사후관리"
+            }
+          ]
+        },
+        "10020403": {
+          "name_20260427": "감정평가가격정보제공",
+          "occupation_definition": "감정평가가격정보제공이란 국가, 기업과 개인이 보유하고 있는 부동산 등 유형자산과 사회기반시설 그리고 영업권과 기업가치 등 무형자산의 가치에 영향을 미치는 가치형성요인과 가치발생요인에 관한 자료를 수집, 정리, 가공하여 생성한 감정평가가격정보를 전산정보처리조직을 활용하여 수요자에게 제공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1002040301_20v2",
+              "name": "감정평가가격정보제공 기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "1002040302_20v2",
+              "name": "감정평가가격정보제공 절차와 법령 검토"
+            },
+            {
+              "code": "03",
+              "classification_number": "1002040303_20v2",
+              "name": "감정평가가격정보 유용성 검토"
+            },
+            {
+              "code": "04",
+              "classification_number": "1002040304_20v2",
+              "name": "감정평가 가치형성요인 분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "1002040305_14v1",
+              "name": "감정평가가격정보 조사·분석"
+            },
+            {
+              "code": "06",
+              "classification_number": "1002040306_20v2",
+              "name": "감정평가가격정보 정리·가공"
+            },
+            {
+              "code": "07",
+              "classification_number": "1002040307_20v2",
+              "name": "감정평가가격정보 공간분석"
+            },
+            {
+              "code": "08",
+              "classification_number": "1002040308_20v2",
+              "name": "감정평가가격정보 모형설계"
+            },
+            {
+              "code": "09",
+              "classification_number": "1002040309_20v2",
+              "name": "감정평가가격정보제공 서비스 시스템 구축"
+            },
+            {
+              "code": "10",
+              "classification_number": "1002040310_14v1",
+              "name": "감정평가가격정보제공 서비스 수행"
+            },
+            {
+              "code": "11",
+              "classification_number": "1002040311_20v2",
+              "name": "감정평가가격정보제공 성과관리"
+            }
+          ]
+        }
+      }
+    },
+    "1003": {
+      "100301": {
+        "10030101": {
+          "name_20260427": "통신판매",
+          "occupation_definition": "통신판매는 전자상거래를 제외한 통신매체를 기반으로 상품과 서비스를 판매하기 위한 계획, 실행, 운영의 과정을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1003010101_22v3",
+              "name": "통신판매 환경 분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "1003010102_22v3",
+              "name": "통신판매 상품개발기획"
+            },
+            {
+              "code": "03",
+              "classification_number": "1003010103_22v3",
+              "name": "통신판매 전략수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "1003010104_22v3",
+              "name": "통신판매 조직운영관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "1003010105_22v3",
+              "name": "통신판매 성과관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1003010106_22v3",
+              "name": "통신판매 고객관계관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1003010107_22v3",
+              "name": "통신판매 운영관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1003010108_22v3",
+              "name": "인·아웃바운드 판매 채널 운영관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1003010109_22v3",
+              "name": "통신판매 시스템 운용"
+            },
+            {
+              "code": "10",
+              "classification_number": "1003010110_22v2",
+              "name": "통신판매 고객 상담"
+            }
+          ]
+        },
+        "10030102": {
+          "name_20260427": "전자상거래",
+          "occupation_definition": "전자상거래는 컴퓨터와 네트워크라는 전자적인 매체를 통하여 상품 및 서비스의 거래가 이루어지는 방식을 기획, 구축, 운영, 평가하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "1003010202_16v2",
+              "name": "사업기획"
+            },
+            {
+              "code": "03",
+              "classification_number": "1003010203_16v2",
+              "name": "사이트 기획"
+            },
+            {
+              "code": "04",
+              "classification_number": "1003010204_16v2",
+              "name": "사이트 구축"
+            },
+            {
+              "code": "05",
+              "classification_number": "1003010205_16v2",
+              "name": "사이트 운영"
+            },
+            {
+              "code": "07",
+              "classification_number": "1003010207_16v2",
+              "name": "판매관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1003010208_13v1",
+              "name": "고객관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "1003010209_13v1",
+              "name": "사후관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "1003010210_16v2",
+              "name": "시장환경분석"
+            },
+            {
+              "code": "11",
+              "classification_number": "1003010211_16v2",
+              "name": "기술동향분석"
+            },
+            {
+              "code": "12",
+              "classification_number": "1003010212_16v2",
+              "name": "마케팅 관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "1003010213_16v2",
+              "name": "마케팅 성과측정과 활용"
+            }
+          ]
+        }
+      },
+      "100302": {
+        "10030201": {
+          "name_20260427": "매장판매",
+          "occupation_definition": "매장판매는 적합한 공간과 시설을 갖추고 매장방문 고객을 위하여 상품에 대한 이해를 바탕으로 상품판매 및 매장 운영활동을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1003020101_14v1",
+              "name": "판매 기본 정보 분석"
+            },
+            {
+              "code": "06",
+              "classification_number": "1003020106_16v2",
+              "name": "매장판매 마무리"
+            },
+            {
+              "code": "08",
+              "classification_number": "1003020108_16v2",
+              "name": "매장 판매촉진 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1003020111_16v2",
+              "name": "매장 영업전 판매 지원 점검"
+            },
+            {
+              "code": "12",
+              "classification_number": "1003020112_16v2",
+              "name": "매장판매상담"
+            },
+            {
+              "code": "13",
+              "classification_number": "1003020113_16v1",
+              "name": "전화고객 상담"
+            },
+            {
+              "code": "14",
+              "classification_number": "1003020114_16v2",
+              "name": "고객관계 관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "1003020115_16v2",
+              "name": "고객요구 관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "1003020116_16v2",
+              "name": "매장판매 교육"
+            },
+            {
+              "code": "17",
+              "classification_number": "1003020117_16v2",
+              "name": "매장영업 관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "1003020118_16v1",
+              "name": "디스플레이 관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "1003020119_16v2",
+              "name": "매장 경영 관리"
+            }
+          ]
+        },
+        "10030202": {
+          "name_20260427": "방문판매",
+          "occupation_definition": "방문판매는 판매자가 구매자를 직접 방문해서 상품을 시연, 설명, 설득, 판매하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1003020201_16v2",
+              "name": "방문판매 기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "1003020202_14v1",
+              "name": "방문판매 서비스마인드 구축"
+            },
+            {
+              "code": "03",
+              "classification_number": "1003020203_14v1",
+              "name": "방문판매 훈련"
+            },
+            {
+              "code": "04",
+              "classification_number": "1003020204_14v1",
+              "name": "방문고객 발굴"
+            },
+            {
+              "code": "05",
+              "classification_number": "1003020205_14v1",
+              "name": "방문고객 접근"
+            },
+            {
+              "code": "06",
+              "classification_number": "1003020206_14v1",
+              "name": "방문고객 상담"
+            },
+            {
+              "code": "07",
+              "classification_number": "1003020207_14v1",
+              "name": "방문판매 종결"
+            },
+            {
+              "code": "09",
+              "classification_number": "1003020209_14v1",
+              "name": "방문판매 성과관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "1003020211_16v2",
+              "name": "방문고객 사후관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "1003020212_16v1",
+              "name": "방문고객 불만대응"
+            },
+            {
+              "code": "13",
+              "classification_number": "1003020213_16v2",
+              "name": "방문판매 조직구성"
+            },
+            {
+              "code": "14",
+              "classification_number": "1003020214_16v1",
+              "name": "방문판매 조직운영"
+            }
+          ]
+        }
+      },
+      "100303": {
+        "10030301": {
+          "name_20260427": "농축수산물경매",
+          "occupation_definition": "농축수산물 경매란 출하자로부터 수탁 받은 농축수산물의 원활한 유통을 위하여, 정해진 절차와 방식에 의거하여 가격과 낙찰자를 공정하게 결정하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1003030101_24v2",
+              "name": "출하관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "1003030102_24v2",
+              "name": "시장조사"
+            },
+            {
+              "code": "03",
+              "classification_number": "1003030103_24v2",
+              "name": "경매준비"
+            },
+            {
+              "code": "04",
+              "classification_number": "1003030104_24v2",
+              "name": "경매실시"
+            },
+            {
+              "code": "05",
+              "classification_number": "1003030105_24v2",
+              "name": "경매 사후관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "1003030106_24v2",
+              "name": "거래참가자 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1003030107_24v2",
+              "name": "신규 출하처 개발"
+            },
+            {
+              "code": "08",
+              "classification_number": "1003030108_24v2",
+              "name": "정가·수의매매 관리"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1315 @@
+{
+  "07": {
+    "0701": {
+      "070101": {
+        "07010101": {
+          "name_20260427": "지역사회복지개발",
+          "occupation_definition": "지역사회복지개발은 지역주민복지를 증진시키기 위하여 지역사회 환경 및 복지욕구의 분석을 통해 개발된 지역사회문제 의제가 실행될 수 있도록 지역사회 네트워크, 주민 조직화, 지역 자원 관리를 추진하고 복지계획 수립 및 새로운 복지 정책을 제안하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0701010101_25v3",
+              "name": "지역사회 분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "0701010102_25v3",
+              "name": "지역사회 욕구분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "0701010103_25v3",
+              "name": "지역사회 과업 발굴"
+            },
+            {
+              "code": "04",
+              "classification_number": "0701010104_25v3",
+              "name": "지역사회 네트워크"
+            },
+            {
+              "code": "05",
+              "classification_number": "0701010105_25v3",
+              "name": "지역 주민 조직화"
+            },
+            {
+              "code": "06",
+              "classification_number": "0701010106_25v3",
+              "name": "지역사회 자원 관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0701010108_25v3",
+              "name": "복지계획수립"
+            },
+            {
+              "code": "09",
+              "classification_number": "0701010109_25v3",
+              "name": "정책제안"
+            }
+          ]
+        },
+        "07010102": {
+          "name_20260427": "사회복지조직운영",
+          "occupation_definition": "사회복지조직 운영이란 사회복지조직(시설, 기관, 단체)의 목적 달성을 위하여 인적·물적·정보 자원을 효과적·효율적으로 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0701010201_17v2",
+              "name": "사회복지조직 운영기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "0701010202_23v3",
+              "name": "사회복지조직 인사관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0701010203_17v2",
+              "name": "사회복지조직 교육·훈련"
+            },
+            {
+              "code": "04",
+              "classification_number": "0701010204_23v3",
+              "name": "사회복지조직 재무관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0701010205_23v3",
+              "name": "사회복지조직 정보자원관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0701010206_13v1",
+              "name": "사회복지조직 사무관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0701010207_23v3",
+              "name": "사회복지조직 환경(시설)관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0701010208_13v1",
+              "name": "사회복지조직 자원개발"
+            },
+            {
+              "code": "09",
+              "classification_number": "0701010209_13v1",
+              "name": "사회복지조직 홍보"
+            }
+          ]
+        },
+        "07010103": {
+          "name_20260427": "공공복지",
+          "occupation_definition": "공공복지는 국민의 삶의 질 향상을 위해 정부 및 지방자치단체에서 기획된 사회복지제도를 공공 사회복지 전달체계에서 실행하고 지역자원과 대상자를 발굴하며 지원하는 사회복지사업을 운영하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0701010301_23v2",
+              "name": "지역사회보장계획"
+            },
+            {
+              "code": "02",
+              "classification_number": "0701010302_23v2",
+              "name": "복지예산관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0701010303_23v3",
+              "name": "사회복지시설 지원"
+            },
+            {
+              "code": "04",
+              "classification_number": "0701010304_17v2",
+              "name": "자원발굴 민관협력"
+            },
+            {
+              "code": "05",
+              "classification_number": "0701010305_14v1",
+              "name": "대상자 발굴조사"
+            },
+            {
+              "code": "06",
+              "classification_number": "0701010306_14v1",
+              "name": "복지대상자 지원"
+            },
+            {
+              "code": "07",
+              "classification_number": "0701010307_14v1",
+              "name": "자활자립지원"
+            },
+            {
+              "code": "08",
+              "classification_number": "0701010308_23v2",
+              "name": "자격변동관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0701010309_23v2",
+              "name": "공공사례관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0701010310_23v2",
+              "name": "복지특이민원관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0701010311_23v2",
+              "name": "사회복지프로그램 전산운용"
+            }
+          ]
+        }
+      },
+      "070102": {
+        "07010201": {
+          "name_20260427": "사회복지프로그램운영",
+          "occupation_definition": "사회복지프로그램운영은 개인, 가족, 집단, 지역사회의 욕구 충족과 문제해결을 위해 사회복지의 가치를 기반으로 전문적인 지식·기술과 지역사회자원을 활용하여 프로그램을 계획, 실행, 평가하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0701020101_20v3",
+              "name": "사회복지프로그램 욕구조사"
+            },
+            {
+              "code": "02",
+              "classification_number": "0701020102_20v3",
+              "name": "사회복지프로그램 계획수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "0701020103_20v3",
+              "name": "사회복지프로그램 홍보"
+            },
+            {
+              "code": "04",
+              "classification_number": "0701020104_20v3",
+              "name": "사회복지프로그램 자원개발"
+            },
+            {
+              "code": "05",
+              "classification_number": "0701020105_20v3",
+              "name": "사회복지프로그램 실행"
+            },
+            {
+              "code": "06",
+              "classification_number": "0701020106_20v3",
+              "name": "사회복지프로그램 점검"
+            },
+            {
+              "code": "07",
+              "classification_number": "0701020107_20v3",
+              "name": "사회복지프로그램 종결"
+            },
+            {
+              "code": "08",
+              "classification_number": "0701020108_14v2",
+              "name": "사회복지프로그램 평가"
+            }
+          ]
+        },
+        "07010202": {
+          "name_20260427": "일상생활기능지원",
+          "occupation_definition": "일상생활기능지원이란 대상자의 보호·자립을 위해 일상생활 기능을 유지 및 향상시키기 위한 전문서비스를 제공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0701020201_20v2",
+              "name": "신체활동지원"
+            },
+            {
+              "code": "02",
+              "classification_number": "0701020202_20v2",
+              "name": "심리정서지원"
+            },
+            {
+              "code": "03",
+              "classification_number": "0701020203_20v2",
+              "name": "가사활동지원"
+            },
+            {
+              "code": "04",
+              "classification_number": "0701020204_20v2",
+              "name": "사회활동지원"
+            },
+            {
+              "code": "05",
+              "classification_number": "0701020205_20v2",
+              "name": "건강지원"
+            },
+            {
+              "code": "06",
+              "classification_number": "0701020206_20v2",
+              "name": "가족관계지원"
+            },
+            {
+              "code": "07",
+              "classification_number": "0701020207_20v2",
+              "name": "일상생활 위험관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0701020208_20v2",
+              "name": "일상생활 서비스 기록관리"
+            }
+          ]
+        },
+        "07010203": {
+          "name_20260427": "사회복지면담",
+          "occupation_definition": "사회복지면담은 클라이언트의 욕구 충족 및 문제 해결을 목적으로 개인, 집단, 가족 차원에서 전문적인 지식과 기술을 활용하여 상호작용하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0701020301_20v3",
+              "name": "사회복지면담 초기면접"
+            },
+            {
+              "code": "02",
+              "classification_number": "0701020302_20v3",
+              "name": "사회복지면담 기록관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0701020303_20v3",
+              "name": "사회복지면담 사정"
+            },
+            {
+              "code": "04",
+              "classification_number": "0701020304_20v3",
+              "name": "개인상담"
+            },
+            {
+              "code": "05",
+              "classification_number": "0701020305_20v3",
+              "name": "가족상담"
+            },
+            {
+              "code": "06",
+              "classification_number": "0701020306_20v3",
+              "name": "집단상담"
+            },
+            {
+              "code": "07",
+              "classification_number": "0701020307_20v3",
+              "name": "사회복지면담 종결"
+            },
+            {
+              "code": "08",
+              "classification_number": "0701020308_20v3",
+              "name": "사회복지면담 슈퍼비전"
+            }
+          ]
+        },
+        "07010204": {
+          "name_20260427": "사회복지사례관리",
+          "occupation_definition": "사회복지사례관리란 복합적이고 다양한 욕구가 있는 클라이언트와 그 가족의 사회적 기능 향상을 돕기 위해 운영체계를 확립하고, 클라이언트와 함께 체계적인 사정을 통하여 내적자원 및 지역사회 자원을 개발하고 연계·조정·활용하여 통합적으로 실천하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0701020401_23v4",
+              "name": "사회복지사례관리 외부운영체계 구축"
+            },
+            {
+              "code": "02",
+              "classification_number": "0701020402_23v4",
+              "name": "사회복지사례관리 내부운영체계 구축"
+            },
+            {
+              "code": "03",
+              "classification_number": "0701020403_23v4",
+              "name": "사회복지사례관리 인테이크"
+            },
+            {
+              "code": "04",
+              "classification_number": "0701020404_23v4",
+              "name": "사회복지사례관리 욕구사정"
+            },
+            {
+              "code": "05",
+              "classification_number": "0701020405_23v4",
+              "name": "사회복지사례관리 실행계획 수립"
+            },
+            {
+              "code": "08",
+              "classification_number": "0701020408_23v4",
+              "name": "사회복지사례관리 평가"
+            },
+            {
+              "code": "09",
+              "classification_number": "0701020409_23v4",
+              "name": "사회복지사례관리 종결"
+            },
+            {
+              "code": "10",
+              "classification_number": "0701020410_23v2",
+              "name": "사회복지사례관리 실행"
+            },
+            {
+              "code": "11",
+              "classification_number": "0701020411_23v1",
+              "name": "사회복지사례관리 슈퍼비전"
+            }
+          ]
+        },
+        "07010205": {
+          "name_20260427": "자원봉사관리",
+          "occupation_definition": "",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0701020501_24v1",
+              "name": "자원봉사 프로그램 기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "0701020502_24v1",
+              "name": "자원봉사 프로그램 운영"
+            },
+            {
+              "code": "03",
+              "classification_number": "0701020503_24v1",
+              "name": "자원봉사자 활동 관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0701020504_24v1",
+              "name": "자원봉사활동 인정"
+            },
+            {
+              "code": "05",
+              "classification_number": "0701020505_24v1",
+              "name": "자원봉사 팀 운영"
+            },
+            {
+              "code": "06",
+              "classification_number": "0701020506_24v1",
+              "name": "자원봉사 활동처 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0701020507_24v1",
+              "name": "자원봉사 교육"
+            },
+            {
+              "code": "08",
+              "classification_number": "0701020508_24v1",
+              "name": "자원봉사 홍보"
+            },
+            {
+              "code": "09",
+              "classification_number": "0701020509_24v1",
+              "name": "자원봉사 네트워크 운영"
+            },
+            {
+              "code": "10",
+              "classification_number": "0701020510_24v1",
+              "name": "재난현장 자원봉사활동 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0701020511_24v1",
+              "name": "자원봉사 정책 제안"
+            },
+            {
+              "code": "90",
+              "classification_number": "0701020590_13v1",
+              "name": "예산 관리"
+            },
+            {
+              "code": "91",
+              "classification_number": "0701020591_19v2",
+              "name": "총무보안관리"
+            },
+            {
+              "code": "92",
+              "classification_number": "0701020592_22v4",
+              "name": "사무행정 업무 관리"
+            }
+          ]
+        }
+      }
+    },
+    "0702": {
+      "070201": {
+        "07020101": {
+          "name_20260427": "직업상담",
+          "occupation_definition": "직업상담이란 인간의 생애진로주기와 관련하여 개인의 특성에 따라 진로탐색, 직업선택, 직업적응, 직업유지, 직업전환, 은퇴 등에서 발생하는 직업적 논점을 진단하고 상담·처치하는 업무에 종사.",
+          "units": [
+            {
+              "code": "49",
+              "classification_number": "0702010149_23v4",
+              "name": "직업상담 기획"
+            },
+            {
+              "code": "50",
+              "classification_number": "0702010150_23v4",
+              "name": "직업상담 홍보"
+            },
+            {
+              "code": "51",
+              "classification_number": "0702010151_23v4",
+              "name": "직업상담 진단"
+            },
+            {
+              "code": "52",
+              "classification_number": "0702010152_23v4",
+              "name": "직업상담 초기면담"
+            },
+            {
+              "code": "53",
+              "classification_number": "0702010153_23v3",
+              "name": "비대면 직업상담"
+            },
+            {
+              "code": "54",
+              "classification_number": "0702010154_23v2",
+              "name": "진로상담"
+            },
+            {
+              "code": "55",
+              "classification_number": "0702010155_23v4",
+              "name": "취업상담"
+            },
+            {
+              "code": "56",
+              "classification_number": "0702010156_23v4",
+              "name": "직업복귀상담"
+            },
+            {
+              "code": "57",
+              "classification_number": "0702010157_23v4",
+              "name": "직업적응상담"
+            },
+            {
+              "code": "58",
+              "classification_number": "0702010158_23v4",
+              "name": "다문화직업상담"
+            },
+            {
+              "code": "59",
+              "classification_number": "0702010159_23v4",
+              "name": "재활 직업상담"
+            },
+            {
+              "code": "60",
+              "classification_number": "0702010160_23v2",
+              "name": "해외취업상담"
+            },
+            {
+              "code": "61",
+              "classification_number": "0702010161_23v4",
+              "name": "창직상담"
+            },
+            {
+              "code": "62",
+              "classification_number": "0702010162_23v2",
+              "name": "직업훈련상담"
+            },
+            {
+              "code": "63",
+              "classification_number": "0702010163_23v4",
+              "name": "집단상담프로그램 운영"
+            },
+            {
+              "code": "64",
+              "classification_number": "0702010164_23v4",
+              "name": "심층직업상담"
+            },
+            {
+              "code": "65",
+              "classification_number": "0702010165_23v5",
+              "name": "직업상담 수퍼비전"
+            },
+            {
+              "code": "66",
+              "classification_number": "0702010166_23v4",
+              "name": "직업상담연구"
+            },
+            {
+              "code": "67",
+              "classification_number": "0702010167_23v3",
+              "name": "직업정보 수집"
+            },
+            {
+              "code": "68",
+              "classification_number": "0702010168_23v3",
+              "name": "직업정보 분석"
+            },
+            {
+              "code": "69",
+              "classification_number": "0702010169_23v3",
+              "name": "직업정보 체계화"
+            },
+            {
+              "code": "70",
+              "classification_number": "0702010170_23v3",
+              "name": "직업정보 가공"
+            },
+            {
+              "code": "71",
+              "classification_number": "0702010171_23v3",
+              "name": "직업정보 제공"
+            },
+            {
+              "code": "72",
+              "classification_number": "0702010172_23v2",
+              "name": "취업지원 행사운영"
+            },
+            {
+              "code": "73",
+              "classification_number": "0702010173_23v4",
+              "name": "직업상담서비스 협업체계 구축"
+            },
+            {
+              "code": "74",
+              "classification_number": "0702010174_23v4",
+              "name": "직업상담행정"
+            },
+            {
+              "code": "75",
+              "classification_number": "0702010175_23v1",
+              "name": "직업능력평가"
+            },
+            {
+              "code": "76",
+              "classification_number": "0702010176_23v1",
+              "name": "직무개발"
+            }
+          ]
+        },
+        "07020102": {
+          "name_20260427": "취업알선",
+          "occupation_definition": "“취업알선은 고용관련정보를 수집하고 분류하여 구직자에게는 취업에 필요한 서비스를 제공하고, 구인자에게는 충족되는 구직자를 소개하기 위한 업무를 지원하는 업무에 종사.”",
+          "units": [
+            {
+              "code": "05",
+              "classification_number": "0702010205_18v2",
+              "name": "직업훈련 상담"
+            },
+            {
+              "code": "12",
+              "classification_number": "0702010212_16v2",
+              "name": "구인자 초기상담"
+            },
+            {
+              "code": "13",
+              "classification_number": "0702010213_16v2",
+              "name": "구인자 일반상담"
+            },
+            {
+              "code": "14",
+              "classification_number": "0702010214_16v2",
+              "name": "구직자 초기상담"
+            },
+            {
+              "code": "15",
+              "classification_number": "0702010215_16v2",
+              "name": "구직자 일반상담"
+            },
+            {
+              "code": "16",
+              "classification_number": "0702010216_16v2",
+              "name": "직업심리검사 준비"
+            },
+            {
+              "code": "17",
+              "classification_number": "0702010217_16v2",
+              "name": "직업심리검사 운영"
+            },
+            {
+              "code": "18",
+              "classification_number": "0702010218_16v2",
+              "name": "구직기술상담준비"
+            },
+            {
+              "code": "19",
+              "classification_number": "0702010219_16v2",
+              "name": "구직기술 클리닉"
+            },
+            {
+              "code": "20",
+              "classification_number": "0702010220_16v2",
+              "name": "취업알선사업기획"
+            },
+            {
+              "code": "21",
+              "classification_number": "0702010221_16v2",
+              "name": "취업알선사업운영"
+            },
+            {
+              "code": "22",
+              "classification_number": "0702010222_16v2",
+              "name": "취업역량강화프로그램기획"
+            },
+            {
+              "code": "23",
+              "classification_number": "0702010223_16v2",
+              "name": "취업역량강화프로그램운영"
+            },
+            {
+              "code": "26",
+              "classification_number": "0702010226_18v1",
+              "name": "구직자 발굴"
+            },
+            {
+              "code": "27",
+              "classification_number": "0702010227_18v1",
+              "name": "구인개척"
+            },
+            {
+              "code": "28",
+              "classification_number": "0702010228_18v1",
+              "name": "구인구직매칭"
+            },
+            {
+              "code": "29",
+              "classification_number": "0702010229_18v1",
+              "name": "취업알선정보관리"
+            },
+            {
+              "code": "30",
+              "classification_number": "0702010230_18v1",
+              "name": "취업알선 사례관리"
+            }
+          ]
+        },
+        "07020103": {
+          "name_20260427": "전직지원",
+          "occupation_definition": "전직지원은 실직이나 퇴직으로 인한 위기를 극복하기 위해서 경력전환과 효율적인 인력관리에 필요한 경쟁력 강화와 변화관리를 위한 정보와 방법을 제공하고 지원하는 업무에 종사.",
+          "units": [
+            {
+              "code": "24",
+              "classification_number": "0702010324_20v1",
+              "name": "고객창출"
+            },
+            {
+              "code": "25",
+              "classification_number": "0702010325_20v3",
+              "name": "대상기업 요구 분석"
+            },
+            {
+              "code": "26",
+              "classification_number": "0702010326_20v3",
+              "name": "전직지원 서비스 기획"
+            },
+            {
+              "code": "27",
+              "classification_number": "0702010327_20v1",
+              "name": "전직 초기면담"
+            },
+            {
+              "code": "28",
+              "classification_number": "0702010328_20v3",
+              "name": "변화동기 지원"
+            },
+            {
+              "code": "29",
+              "classification_number": "0702010329_20v1",
+              "name": "전직 논점진단"
+            },
+            {
+              "code": "30",
+              "classification_number": "0702010330_20v1",
+              "name": "전직 역량분석"
+            },
+            {
+              "code": "31",
+              "classification_number": "0702010331_20v3",
+              "name": "전직 목표설정"
+            },
+            {
+              "code": "32",
+              "classification_number": "0702010332_20v3",
+              "name": "생애설계 지원"
+            },
+            {
+              "code": "33",
+              "classification_number": "0702010333_20v3",
+              "name": "전직지원 프로그램 운영"
+            },
+            {
+              "code": "34",
+              "classification_number": "0702010334_20v3",
+              "name": "재취업상담"
+            },
+            {
+              "code": "35",
+              "classification_number": "0702010335_20v3",
+              "name": "창업상담"
+            },
+            {
+              "code": "36",
+              "classification_number": "0702010336_20v2",
+              "name": "전직 훈련상담"
+            },
+            {
+              "code": "37",
+              "classification_number": "0702010337_20v1",
+              "name": "전직 심화상담"
+            },
+            {
+              "code": "38",
+              "classification_number": "0702010338_20v1",
+              "name": "전직지원상담 감독"
+            },
+            {
+              "code": "39",
+              "classification_number": "0702010339_20v1",
+              "name": "전직지원 정보관리"
+            },
+            {
+              "code": "40",
+              "classification_number": "0702010340_20v1",
+              "name": "전직지원 연구"
+            },
+            {
+              "code": "41",
+              "classification_number": "0702010341_20v2",
+              "name": "전직지원 사후관리"
+            },
+            {
+              "code": "42",
+              "classification_number": "0702010342_20v1",
+              "name": "전직행정"
+            }
+          ]
+        }
+      },
+      "070202": {
+        "07020201": {
+          "name_20260427": "청소년활동",
+          "occupation_definition": "청소년활동이란 청소년사업을 기획하고 홍보하며, 청소년프로그램을 개발하고 적용하며 평가하는 일련의 과정을 말하며, 자원관리, 인증관리, 행정관리, 협업체계관리, 정보관리 등을 통하여 이를 효율적으로 지원하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0702020101_24v3",
+              "name": "청소년사업 기획"
+            },
+            {
+              "code": "09",
+              "classification_number": "0702020109_24v3",
+              "name": "청소년기관 행정지원"
+            },
+            {
+              "code": "10",
+              "classification_number": "0702020110_24v3",
+              "name": "협업체계 구축·운영"
+            },
+            {
+              "code": "11",
+              "classification_number": "0702020111_24v3",
+              "name": "청소년활동정보관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "0702020113_24v3",
+              "name": "지도자 교육훈련"
+            },
+            {
+              "code": "14",
+              "classification_number": "0702020114_24v3",
+              "name": "청소년권익증진활동 지원"
+            },
+            {
+              "code": "15",
+              "classification_number": "0702020115_24v3",
+              "name": "청소년현장실습지도"
+            },
+            {
+              "code": "16",
+              "classification_number": "0702020116_24v3",
+              "name": "청소년조사연구"
+            },
+            {
+              "code": "36",
+              "classification_number": "0702020136_24v4",
+              "name": "청소년프로그램 기획 및 설계"
+            },
+            {
+              "code": "37",
+              "classification_number": "0702020137_24v4",
+              "name": "청소년프로그램 실행"
+            },
+            {
+              "code": "38",
+              "classification_number": "0702020138_24v4",
+              "name": "청소년프로그램 평가"
+            },
+            {
+              "code": "39",
+              "classification_number": "0702020139_24v4",
+              "name": "자원봉사활동 운영"
+            },
+            {
+              "code": "40",
+              "classification_number": "0702020140_24v4",
+              "name": "청소년자치활동 운영"
+            },
+            {
+              "code": "41",
+              "classification_number": "0702020141_24v4",
+              "name": "청소년생활지도"
+            },
+            {
+              "code": "42",
+              "classification_number": "0702020142_24v4",
+              "name": "청소년활동 안전·위생관리"
+            },
+            {
+              "code": "43",
+              "classification_number": "0702020143_24v4",
+              "name": "청소년수련활동 인증 및 신고"
+            },
+            {
+              "code": "44",
+              "classification_number": "0702020144_24v2",
+              "name": "청소년교류활동 지도"
+            },
+            {
+              "code": "45",
+              "classification_number": "0702020145_24v2",
+              "name": "청소년동아리활동 운영"
+            }
+          ]
+        },
+        "07020202": {
+          "name_20260427": "청소년상담복지",
+          "occupation_definition": "청소년상담복지는 청소년의 행복과 균형 있는 성장을 위하여 청소년과 그 주변인을 대상으로 전문적 상담서비스, 보호 및 위기개입, 지역사회 연계망 운영, 교육과 예방활동을 통합적으로 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "0702020202_22v2",
+              "name": "청소년 심리평가"
+            },
+            {
+              "code": "04",
+              "classification_number": "0702020204_22v2",
+              "name": "청소년 집단상담"
+            },
+            {
+              "code": "07",
+              "classification_number": "0702020207_22v2",
+              "name": "청소년보호자 상담"
+            },
+            {
+              "code": "08",
+              "classification_number": "0702020208_22v2",
+              "name": "청소년상담자문"
+            },
+            {
+              "code": "11",
+              "classification_number": "0702020211_22v2",
+              "name": "청소년상담 수퍼비전"
+            },
+            {
+              "code": "33",
+              "classification_number": "0702020233_22v2",
+              "name": "청소년상담 연구개발"
+            },
+            {
+              "code": "34",
+              "classification_number": "0702020234_22v2",
+              "name": "청소년상담복지 기관운영"
+            },
+            {
+              "code": "35",
+              "classification_number": "0702020235_22v3",
+              "name": "청소년 접수상담"
+            },
+            {
+              "code": "36",
+              "classification_number": "0702020236_22v3",
+              "name": "청소년 개인상담"
+            },
+            {
+              "code": "37",
+              "classification_number": "0702020237_22v3",
+              "name": "청소년 비대면상담"
+            },
+            {
+              "code": "38",
+              "classification_number": "0702020238_22v3",
+              "name": "청소년 위기개입"
+            },
+            {
+              "code": "39",
+              "classification_number": "0702020239_22v3",
+              "name": "청소년사례 통합관리"
+            },
+            {
+              "code": "40",
+              "classification_number": "0702020240_22v3",
+              "name": "청소년상담자 교육훈련"
+            },
+            {
+              "code": "41",
+              "classification_number": "0702020241_22v3",
+              "name": "청소년안전망 연계협력"
+            },
+            {
+              "code": "42",
+              "classification_number": "0702020242_22v1",
+              "name": "청소년 아웃리치"
+            },
+            {
+              "code": "43",
+              "classification_number": "0702020243_22v1",
+              "name": "거주형청소년 상담"
+            }
+          ]
+        },
+        "07020203": {
+          "name_20260427": "진로지원",
+          "occupation_definition": "진로지원은 청소년의 진로개발을 위하여 역량 진단과 환경 조성, 진로체험 기회 등을 제공하고, 진학·취업·창업 관련 역량을 강화하여 청소년 스스로가 자신의 진로를 개척하고 삶의 가치를 실현할 수 있도록 전문적으로 지원하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0702020301_24v3",
+              "name": "진로개발기획운영"
+            },
+            {
+              "code": "02",
+              "classification_number": "0702020302_24v3",
+              "name": "진로개발역량 진단"
+            },
+            {
+              "code": "03",
+              "classification_number": "0702020303_24v3",
+              "name": "진로개발상담"
+            },
+            {
+              "code": "04",
+              "classification_number": "0702020304_24v3",
+              "name": "진로개발프로그램 운영"
+            },
+            {
+              "code": "05",
+              "classification_number": "0702020305_24v3",
+              "name": "진로지원 자원개발"
+            },
+            {
+              "code": "06",
+              "classification_number": "0702020306_24v3",
+              "name": "진로체험활동 실시"
+            },
+            {
+              "code": "07",
+              "classification_number": "0702020307_24v3",
+              "name": "진로정보 제공"
+            },
+            {
+              "code": "09",
+              "classification_number": "0702020309_24v3",
+              "name": "진로개발지원 평가"
+            },
+            {
+              "code": "10",
+              "classification_number": "0702020310_24v3",
+              "name": "진로개발지원 연구"
+            },
+            {
+              "code": "11",
+              "classification_number": "0702020311_24v3",
+              "name": "진학·취업지원"
+            },
+            {
+              "code": "12",
+              "classification_number": "0702020312_24v3",
+              "name": "창업지원"
+            },
+            {
+              "code": "13",
+              "classification_number": "0702020313_24v2",
+              "name": "진로관련 법·제도 실천"
+            }
+          ]
+        }
+      },
+      "070203": {
+        "07020301": {
+          "name_20260427": "심리상담",
+          "occupation_definition": "심리상담은 심리사회적 문제 예방 및 해소, 심리성장을 위하여 전 연령의 개인 또는 그와 관련된 사람에게 전문적 상담관계에 기초하여 심리교육과 심리치료 등을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0702030101_21v2",
+              "name": "심리상담안내"
+            },
+            {
+              "code": "02",
+              "classification_number": "0702030102_21v2",
+              "name": "접수상담"
+            },
+            {
+              "code": "03",
+              "classification_number": "0702030103_21v2",
+              "name": "내담자 의뢰ㆍ연계"
+            },
+            {
+              "code": "04",
+              "classification_number": "0702030104_21v2",
+              "name": "개인심리치료상담"
+            },
+            {
+              "code": "05",
+              "classification_number": "0702030105_21v2",
+              "name": "집단상담"
+            },
+            {
+              "code": "06",
+              "classification_number": "0702030106_21v2",
+              "name": "관계자 상담"
+            },
+            {
+              "code": "07",
+              "classification_number": "0702030107_21v2",
+              "name": "위기상담"
+            },
+            {
+              "code": "08",
+              "classification_number": "0702030108_21v2",
+              "name": "심리상담 교육"
+            },
+            {
+              "code": "09",
+              "classification_number": "0702030109_21v2",
+              "name": "심리검사 활용"
+            },
+            {
+              "code": "10",
+              "classification_number": "0702030110_21v2",
+              "name": "심리상담 정보관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0702030111_21v2",
+              "name": "심리상담 자문"
+            },
+            {
+              "code": "12",
+              "classification_number": "0702030112_21v2",
+              "name": "수련상담자 교육"
+            },
+            {
+              "code": "13",
+              "classification_number": "0702030113_21v1",
+              "name": "심리상담 수퍼비전"
+            },
+            {
+              "code": "14",
+              "classification_number": "0702030114_21v1",
+              "name": "심리상담 사례개념화"
+            },
+            {
+              "code": "15",
+              "classification_number": "0702030115_21v1",
+              "name": "재난극복 상담"
+            },
+            {
+              "code": "16",
+              "classification_number": "0702030116_21v1",
+              "name": "트라우마 심리치료"
+            },
+            {
+              "code": "17",
+              "classification_number": "0702030117_21v1",
+              "name": "부부가족 상담"
+            },
+            {
+              "code": "18",
+              "classification_number": "0702030118_21v1",
+              "name": "비대면 심리상담"
+            },
+            {
+              "code": "19",
+              "classification_number": "0702030119_21v1",
+              "name": "집단상담 프로그램 개발"
+            },
+            {
+              "code": "20",
+              "classification_number": "0702030120_21v1",
+              "name": "심리상담 기획행정"
+            },
+            {
+              "code": "21",
+              "classification_number": "0702030121_21v1",
+              "name": "심리상담 홍보"
+            }
+          ]
+        }
+      }
+    },
+    "0703": {
+      "070301": {
+        "07030101": {
+          "name_20260427": "보육",
+          "occupation_definition": "보육은 표준보육과정을 기초로 어린이집의 운영 철학에 따라 영유아의 발달을 촉진하는 놀이활동의 기획과 보육업무를 수행하고 어린이집-보호자-지역사회 등의 인적·물적 네트워크와 협력을 이끌고 지원하는 직무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "18",
+              "classification_number": "0703010118_16v2",
+              "name": "생활지도"
+            },
+            {
+              "code": "25",
+              "classification_number": "0703010125_21v3",
+              "name": "건강지도"
+            },
+            {
+              "code": "26",
+              "classification_number": "0703010126_16v2",
+              "name": "안전지도"
+            },
+            {
+              "code": "27",
+              "classification_number": "0703010127_21v3",
+              "name": "영양지도"
+            },
+            {
+              "code": "28",
+              "classification_number": "0703010128_16v2",
+              "name": "영유아 관찰 및 평가"
+            },
+            {
+              "code": "29",
+              "classification_number": "0703010129_21v3",
+              "name": "보육과정 및 운영 평가"
+            },
+            {
+              "code": "30",
+              "classification_number": "0703010130_21v3",
+              "name": "발달지원 및 상담"
+            },
+            {
+              "code": "31",
+              "classification_number": "0703010131_21v3",
+              "name": "장애아 발달지원"
+            },
+            {
+              "code": "32",
+              "classification_number": "0703010132_21v3",
+              "name": "가정과의 협력"
+            },
+            {
+              "code": "33",
+              "classification_number": "0703010133_21v3",
+              "name": "지역사회와의 협력"
+            },
+            {
+              "code": "34",
+              "classification_number": "0703010134_21v3",
+              "name": "어린이집 행정관리"
+            },
+            {
+              "code": "35",
+              "classification_number": "0703010135_16v2",
+              "name": "보육실습지도"
+            },
+            {
+              "code": "36",
+              "classification_number": "0703010136_21v3",
+              "name": "영아놀이지원"
+            },
+            {
+              "code": "37",
+              "classification_number": "0703010137_21v3",
+              "name": "유아놀이지원"
+            },
+            {
+              "code": "38",
+              "classification_number": "0703010138_21v3",
+              "name": "어린이집 보육계획 수립"
+            },
+            {
+              "code": "39",
+              "classification_number": "0703010139_21v3",
+              "name": "어린이집 환경 구성"
+            },
+            {
+              "code": "40",
+              "classification_number": "0703010140_21v1",
+              "name": "아동학대 대응"
+            }
+          ]
+        },
+        "07030102": {
+          "name_20260427": "산후육아지원",
+          "occupation_definition": "산후육아지원은 출산 후 산모와 신생아가 신체적·정서적 건강 상태를 유지할 수 있도록 산후관리사가 산모와 신생아의 관찰과 상담을 통해 신체적, 정서적 지원과 일생생활에 필요한 지원을 제공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0703010201_21v2",
+              "name": "산후서비스요구확인"
+            },
+            {
+              "code": "03",
+              "classification_number": "0703010203_21v2",
+              "name": "산모관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0703010204_21v2",
+              "name": "신생아관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0703010205_21v2",
+              "name": "수유관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0703010206_15v1",
+              "name": "일상생활지원"
+            },
+            {
+              "code": "07",
+              "classification_number": "0703010207_21v2",
+              "name": "특수대상 산모관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0703010208_21v1",
+              "name": "산후육아지원 행정"
+            }
+          ]
+        },
+        "07030103": {
+          "name_20260427": "아이돌봄",
+          "occupation_definition": "아이돌봄이란 가정을 기반으로 만 12세 이하의 아동에게 개별적으로 보호 및 양육서비스를 제공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0703010301_17v1",
+              "name": "아이돌봄서비스관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "0703010302_23v2",
+              "name": "아이돌봄기본업무관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0703010303_23v2",
+              "name": "건강안전돌봄"
+            },
+            {
+              "code": "04",
+              "classification_number": "0703010304_17v1",
+              "name": "정서돌봄"
+            },
+            {
+              "code": "05",
+              "classification_number": "0703010305_23v2",
+              "name": "신체돌봄"
+            },
+            {
+              "code": "06",
+              "classification_number": "0703010306_17v1",
+              "name": "아이생활지원"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

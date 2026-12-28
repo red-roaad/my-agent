@@ -1,0 +1,295 @@
+{
+  "01": {
+    "0101": {
+      "010101": {
+        "01010101": {
+          "name_20260427": "공적개발원조사업관리",
+          "occupation_definition": "공적개발원조사업관리는 국가·지방자치단체 또는 공공기관이 개발도상국의 발전과 복지증진을 위하여 지원하는 사업을 관리하는 것으로서 사업개발 전략수립, 사업개발기획, PDM(사업설계모형)수립, 총괄운영관리, 프로젝트집행, 프로젝트성과 및 평가에 이르는 전 과정을 체계적으로 추진하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0101010101_17v2",
+              "name": "공적개발원조사업 개발전략수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0101010102_17v2",
+              "name": "공적개발원조사업 사업기획"
+            },
+            {
+              "code": "03",
+              "classification_number": "0101010103_17v2",
+              "name": "공적개발원조사업 PDM수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "0101010104_17v2",
+              "name": "공적개발원조사업 총괄운영관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0101010105_17v2",
+              "name": "공적개발원조사업 프로젝트 집행"
+            },
+            {
+              "code": "06",
+              "classification_number": "0101010106_17v2",
+              "name": "공적개발원조사업 성과관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0101010107_17v2",
+              "name": "공적개발원조사업 평가관리"
+            }
+          ]
+        },
+        "01010102": {
+          "name_20260427": "프로젝트관리",
+          "occupation_definition": "프로젝트관리란 프로젝트 목표를 성공적으로 달성하기 위하여 프로젝트를 기획하고, 추진하는 실행 계획에 대하여 지식, 기술, 기법 및 역량 등을 적용하여 프로젝트 이행 절차를 감시, 통제 및 종료하는 직무이다.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0101010201_17v2",
+              "name": "프로젝트 전략기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "0101010202_17v2",
+              "name": "프로젝트 통합관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0101010203_17v2",
+              "name": "프로젝트 이해관계자관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0101010204_17v2",
+              "name": "프로젝트 범위관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0101010205_17v2",
+              "name": "프로젝트 인적자원관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0101010206_17v2",
+              "name": "프로젝트 일정관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0101010207_17v2",
+              "name": "프로젝트 원가관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0101010208_17v2",
+              "name": "프로젝트 리스크관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0101010209_15v1",
+              "name": "프로젝트 품질관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0101010210_15v1",
+              "name": "프로젝트 조달관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0101010211_15v1",
+              "name": "프로젝트 의사소통관리"
+            }
+          ]
+        },
+        "01010103": {
+          "name_20260427": "산학협력관리",
+          "occupation_definition": "산학협력관리는 대학이 보유한 인적, 물적 자원을 기반으로 산업체 등이 요구하는 새로운 지식과 기술을 개발 및 확산하기 위하여 정부, 지방자치단체, 산업체 등과 협력하여 수행하는 산학협력 사업을 기획, 관리하며 지식재산권 등 사업성과를 기술이전 및 사업화를 통해 산업계에 확산하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0101010301_16v2",
+              "name": "산학협력 사업기획"
+            },
+            {
+              "code": "10",
+              "classification_number": "0101010310_16v2",
+              "name": "대학기술이전 기획"
+            },
+            {
+              "code": "11",
+              "classification_number": "0101010311_16v2",
+              "name": "대학기술이전 성과 관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "0101010312_16v2",
+              "name": "대학기술사업화"
+            },
+            {
+              "code": "13",
+              "classification_number": "0101010313_16v2",
+              "name": "산학협력 연구비관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "0101010314_16v2",
+              "name": "산학협력 과제관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "0101010315_16v2",
+              "name": "대학 창업교육 기획"
+            },
+            {
+              "code": "16",
+              "classification_number": "0101010316_16v2",
+              "name": "대학 창업교육 운영"
+            },
+            {
+              "code": "17",
+              "classification_number": "0101010317_16v2",
+              "name": "입주기업 지원관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "0101010318_16v2",
+              "name": "산학협력 지식재산권 관리전략"
+            },
+            {
+              "code": "19",
+              "classification_number": "0101010319_16v2",
+              "name": "산학협력 지식재산권 운영관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "0101010320_16v2",
+              "name": "산학협력 학술연구진흥"
+            },
+            {
+              "code": "21",
+              "classification_number": "0101010321_16v1",
+              "name": "산학협력 회계관리"
+            }
+          ]
+        }
+      },
+      "010102": {
+        "01010201": {
+          "name_20260427": "해외법인설립관리",
+          "occupation_definition": "해외법인설립관리란, 기업의 해외진출을 효과적으로 달성하기 위해 국내 및 현지의 업무 환경을 조사 분석하고 법인을 설립하는 전 과정을 계획, 실행, 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0101020101_15v1",
+              "name": "해외법인 설립목적 파악"
+            },
+            {
+              "code": "02",
+              "classification_number": "0101020102_15v1",
+              "name": "해외법인 설립내부역량 분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "0101020103_15v1",
+              "name": "해외법인 설립대상국 분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "0101020104_15v1",
+              "name": "해외법인 설립타당성 검토"
+            },
+            {
+              "code": "05",
+              "classification_number": "0101020105_15v1",
+              "name": "해외법인 설립계획 수립"
+            },
+            {
+              "code": "06",
+              "classification_number": "0101020106_15v1",
+              "name": "해외법인 운영계획 수립"
+            },
+            {
+              "code": "07",
+              "classification_number": "0101020107_15v1",
+              "name": "국내 해외법인 설립절차 진행"
+            },
+            {
+              "code": "08",
+              "classification_number": "0101020108_15v1",
+              "name": "현지 해외법인설립 절차 진행"
+            },
+            {
+              "code": "09",
+              "classification_number": "0101020109_15v1",
+              "name": "해외법인설립 위험 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0101020110_15v1",
+              "name": "해외법인 설립 이해 관계자 관리"
+            }
+          ]
+        },
+        "01010202": {
+          "name_20260427": "해외취업관리",
+          "occupation_definition": "해외취업관리란, 내국인이 해외에서 일자리를 가질 수 있도록 구인처를 탐색, 발굴하고 알선하며 해외취업 이후 사후관리까지의 전반적인 과정을 운영, 관리 밎 지원하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0101020201_15v1",
+              "name": "해외취업 정보수집"
+            },
+            {
+              "code": "02",
+              "classification_number": "0101020202_15v1",
+              "name": "해외취업 사업기획"
+            },
+            {
+              "code": "03",
+              "classification_number": "0101020203_15v1",
+              "name": "해외구인처 발굴"
+            },
+            {
+              "code": "04",
+              "classification_number": "0101020204_15v1",
+              "name": "해외취업 구직자 발굴"
+            },
+            {
+              "code": "05",
+              "classification_number": "0101020205_15v1",
+              "name": "해외취업 구직자 컨설팅"
+            },
+            {
+              "code": "06",
+              "classification_number": "0101020206_15v1",
+              "name": "해외취업 구직자 교육 훈련"
+            },
+            {
+              "code": "07",
+              "classification_number": "0101020207_15v1",
+              "name": "해외취업 알선"
+            },
+            {
+              "code": "08",
+              "classification_number": "0101020208_15v1",
+              "name": "해외취업 정착 지원"
+            },
+            {
+              "code": "09",
+              "classification_number": "0101020209_15v1",
+              "name": "해외취업자 모니터링"
+            },
+            {
+              "code": "10",
+              "classification_number": "0101020210_15v1",
+              "name": "해외취업 일반관리"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

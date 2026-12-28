@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>JD Lens — 현황판</title>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --muted: #6b6b6b;
+    --line: #e2e2e2;
+    --soft: #f6f6f4;
+    --accent: #2f5d8a;
+    --done: #2f6b45;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: #ffffff;
+    color: var(--ink);
+    font-family: "맑은 고딕", "Apple SD Gothic Neo", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    word-break: keep-all;
+    overflow-wrap: normal;
+    line-break: strict;
+    hyphens: none;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: #1f4668; }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  [hidden] { display: none !important; }
+  .page { max-width: 1320px; margin: 0 auto; padding: 40px 40px 72px; }
+  .hero { padding: 8px 0 40px; }
+  .eyebrow { margin: 0 0 14px; color: var(--accent); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; }
+  h1 {
+    margin: 0 0 16px;
+    font-size: clamp(2.2rem, 4.2vw, 3.6rem);
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+  }
+  .lede { max-width: 780px; margin: 0; color: var(--muted); font-size: 1.02rem; }
+  .kpis {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 28px 0 32px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .kpi { padding: 16px 20px 18px 0; }
+  .kpi + .kpi { padding-left: 20px; border-left: 1px solid var(--line); }
+  .kpi-num {
+    display: block;
+    font-size: 1.15rem; font-weight: 700;
+    letter-spacing: -0.01em;
+    font-variant-numeric: tabular-nums;
+  }
+  .kpi-label { display: block; margin-top: 2px; color: var(--muted); font-size: 0.75rem; }
+  .kpis .kpi-num { color: var(--accent); font-size: 1.25rem; }
+  .kpis .kpi-label { color: #1a1a1a; font-size: 1rem; font-weight: 600; margin-top: 6px; }
+  .diagram { margin: 0; padding: 24px; border: 1px solid var(--line); background: #ffffff; }
+  .diagram svg { display: block; width: 100%; height: auto; }
+  .diagram figcaption { margin: 14px 0 0; color: var(--muted); font-size: 0.8rem; }
+  .layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 56px; align-items: start; }
+  .tab-side { position: sticky; top: 24px; }
+  .tab-side-label {
+    margin: 0 0 10px;
+    color: var(--muted);
+    font-size: 0.68rem; font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+  .tabs { display: flex; flex-direction: column; gap: 2px; }
+  .tab {
+    display: flex; align-items: baseline; gap: 12px;
+    width: 100%;
+    padding: 14px 16px;
+    border: 0;
+    border-left: 3px solid transparent;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 0.92rem;
+    text-align: left;
+    cursor: pointer;
+  }
+  .tab:hover { color: var(--ink); background: var(--soft); }
+  .tab:focus-visible { outline: 3px solid #8fb4d6; outline-offset: 2px; }
+  .tab[aria-selected="true"] {
+    color: var(--ink);
+    background: var(--soft);
+    border-left-color: var(--accent);
+  }
+  .tab-num {
+    color: var(--accent);
+    font-size: 0.7rem; font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .tab-label { line-height: 1.4; }
+  .tab-content { min-width: 0; }
+  .panel { padding: 28px 0 0; border-top: 1px solid var(--line); }
+  h2 {
+    display: flex; align-items: baseline; gap: 12px;
+    margin: 0 0 20px;
+    font-size: 1.45rem; line-height: 1.35;
+    letter-spacing: -0.02em;
+  }
+  .sec-num {
+    color: var(--accent);
+    font-size: 0.72rem; font-weight: 700;
+    letter-spacing: 0.08em;
+    font-variant-numeric: tabular-nums;
+  }
+  .quick {
+    display: grid; grid-template-columns: 180px 180px minmax(0, 1fr);
+    gap: 24px;
+    padding: 22px 0;
+    border-top: 1px solid var(--line);
+  }
+  .quick strong { display: block; margin-top: 4px; font-size: 1.05rem; }
+  .quick p { margin: 4px 0 0; color: var(--muted); font-size: 0.9rem; }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; min-width: 680px; border-collapse: collapse; font-size: 0.95rem; }
+  th, td {
+    padding: 14px 16px 14px 0;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  thead th {
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--ink);
+    color: var(--muted);
+    font-size: 0.7rem; font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+  tbody th { width: 30%; font-weight: 700; }
+  td { color: #333333; }
+  td.num { text-align: right; white-space: nowrap; }
+  .value { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .na { color: var(--muted); }
+  .status {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .status::before {
+    content: "";
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+  .status-done { color: var(--done); }
+  .status-active { color: #b7791f; }
+  .status-planned { color: var(--accent); }
+  .note { margin: 12px 0 0; color: var(--muted); font-size: 0.8rem; }
+  .trial { margin: 20px 0 0; }
+  .trial h3 { margin: 0 0 4px; font-size: 0.82rem; font-weight: 700; }
+  .trial-list { margin: 0; padding-left: 18px; color: var(--muted); font-size: 0.82rem; }
+  .trial-list li { margin: 3px 0; }
+  .timeline { margin: 0 0 22px; }
+  .timeline svg { display: block; width: 100%; height: auto; }
+  .timeline-legend {
+    display: flex; gap: 20px; flex-wrap: wrap;
+    margin: 10px 0 0; color: var(--muted); font-size: 0.78rem;
+  }
+  .timeline-legend span { display: inline-flex; gap: 6px; align-items: center; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+  .dot.done { background: var(--accent); }
+  .dot.planned { border: 1px solid var(--muted); background: #ffffff; }
+  .dot.active { background: #b7791f; }
+  .na-box {
+    margin: 0; padding: 18px 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    color: var(--muted);
+  }
+  .na-box strong { color: var(--ink); }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 32px;
+    margin: 0; padding: 0; list-style: none;
+  }
+  .link-grid li { padding: 14px 0; border-top: 1px solid var(--line); }
+  .link-grid a { color: var(--ink); text-decoration: none; font-size: 0.95rem; font-weight: 700; }
+  .link-grid a:hover { color: var(--accent); text-decoration: underline; }
+  .link-grid .desc { display: block; margin-top: 2px; color: var(--muted); font-size: 0.78rem; font-weight: 400; }
+  footer {
+    margin-top: 40px; padding-top: 18px;
+    border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 0.78rem;
+  }
+  @media (max-width: 960px) {
+    .page { padding: 28px 22px 56px; }
+    .layout { grid-template-columns: 1fr; gap: 28px; }
+    .tab-side { position: static; }
+    .tab-side-label { display: none; }
+    .tabs {
+      flex-direction: row;
+      gap: 8px;
+      padding-bottom: 8px;
+      overflow-x: auto;
+    }
+    .tab {
+      width: auto;
+      flex: 0 0 auto;
+      white-space: nowrap;
+      border-top: 3px solid transparent;
+      border-left: 0;
+      padding: 10px 14px;
+    }
+    .tab[aria-selected="true"] { border-top-color: var(--accent); border-left: 0; }
+    .quick { grid-template-columns: 1fr; gap: 14px; }
+    .kpis { grid-template-columns: 1fr; }
+    .kpi, .kpi + .kpi { padding: 12px 0; border-left: 0; border-top: 1px solid var(--line); }
+    .kpi:first-child { border-top: 0; }
+    .link-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 560px) {
+    .page { padding: 22px 16px 44px; }
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.25rem; }
+    table { font-size: 0.85rem; }
+    thead th { font-size: 0.62rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <p class="eyebrow">진행 현황판</p>
+    <h1>JD Lens</h1>
+    <p class="lede">JD와 내 역량을 NCS 역량기준표 단위로 쪼개 비교하고, 최종적으론 JD와 내 매칭적합도를 알려줍니다</p>
+
+    <div class="kpis">
+      <div class="kpi">
+        <span class="kpi-num">URL 본문 파싱 성공률</span>
+        <span class="kpi-label">목표 80% 이상 &nbsp;·&nbsp; 달성률 76.2%</span>
+      </div>
+      <div class="kpi">
+        <span class="kpi-num">JD 분석 결과</span>
+        <span class="kpi-label">필수정보 포함률<br>목표 90% 이상 · 달성률 91.82%<br>정보 왜곡률<br>목표 3% 이하 · 달성률 1.44%↓</span>
+      </div>
+      <div class="kpi">
+        <span class="kpi-num">NCS 세분류단위 맵핑 적합률</span>
+        <span class="kpi-label">목표 80% 이상 &nbsp;·&nbsp; 달성률 78.8%</span>
+      </div>
+    </div>
+      <svg viewBox="0 0 960 230" role="img" aria-labelledby="flow-title flow-desc">
+        <title id="flow-title">입력에서 분석, 출력으로 이어지는 도식</title>
+        <desc id="flow-desc">JD 텍스트 입력이 분석되어 1페이지 결과 화면으로 나오는 과정이에요.</desc>
+        <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0 0 L10 5 L0 10 z" fill="#2f5d8a"></path>
+          </marker>
+        </defs>
+        <g font-family="'맑은 고딕', 'Apple SD Gothic Neo', sans-serif">
+          <text x="35" y="42" fill="#6b6b6b" font-size="10" font-weight="700" letter-spacing="1.4">INPUT</text>
+          <rect x="35" y="54" width="250" height="112" fill="#ffffff" stroke="#d8d8d8" stroke-width="1"></rect>
+          <text x="59" y="92" fill="#1a1a1a" font-size="17" font-weight="700">입력</text>
+          <text x="59" y="118" fill="#333333" font-size="13">채용공고 URL</text>
+          <text x="59" y="142" fill="#333333" font-size="13">내 역량 문서 (자소서, 이력서 포트폴리오 등)</text>
+
+          <text x="355" y="42" fill="#6b6b6b" font-size="10" font-weight="700" letter-spacing="1.4">PROCESS</text>
+          <rect x="355" y="54" width="250" height="112" fill="#ffffff" stroke="#d8d8d8" stroke-width="1"></rect>
+          <text x="379" y="92" fill="#1a1a1a" font-size="17" font-weight="700">분석</text>
+          <text x="379" y="118" fill="#333333" font-size="13">URL/내 역량 문서 -&gt; 본문 파싱</text>
+          <text x="379" y="142" fill="#333333" font-size="13">NCS 기반 세분류단위로 맵핑</text>
+
+          <text x="675" y="42" fill="#6b6b6b" font-size="10" font-weight="700" letter-spacing="1.4">OUTPUT</text>
+          <rect x="675" y="54" width="250" height="112" fill="#ffffff" stroke="#d8d8d8" stroke-width="1"></rect>
+          <text x="699" y="92" fill="#1a1a1a" font-size="17" font-weight="700">출력</text>
+          <text x="699" y="118" fill="#333333" font-size="13">판정</text>
+          <text x="699" y="134" fill="#333333" font-size="13">근거 기록</text>
+          <text x="699" y="152" fill="#333333" font-size="13">적합도 계산</text>
+
+          <line x1="295" y1="110" x2="347" y2="110" stroke="#2f5d8a" stroke-width="1.5" marker-end="url(#arrow)"></line>
+          <line x1="615" y1="110" x2="667" y2="110" stroke="#2f5d8a" stroke-width="1.5" marker-end="url(#arrow)"></line>
+
+        </g>
+      </svg>
+    </figure>
+  </header>
+
+  <div class="layout">
+    <div class="tab-side">
+      <p class="tab-side-label">항목</p>
+      <div class="tabs" role="tablist" aria-label="현황판 항목">
+        <button class="tab is-active" id="tab-1" type="button" role="tab" aria-selected="true" aria-controls="panel-1">
+          <span class="tab-num">01</span><span class="tab-label">과제 한 줄</span>
+        </button>
+        <button class="tab" id="tab-2" type="button" role="tab" aria-selected="false" aria-controls="panel-2">
+          <span class="tab-num">02</span><span class="tab-label">지금과 목표</span>
+        </button>
+        <button class="tab" id="tab-3" type="button" role="tab" aria-selected="false" aria-controls="panel-3">
+          <span class="tab-num">03</span><span class="tab-label">로드맵</span>
+        </button>
+        <button class="tab" id="tab-4" type="button" role="tab" aria-selected="false" aria-controls="panel-4">
+          <span class="tab-num">04</span><span class="tab-label">막힌 것과 도움</span>
+        </button>
+        <button class="tab" id="tab-5" type="button" role="tab" aria-selected="false" aria-controls="panel-5">
+          <span class="tab-num">05</span><span class="tab-label">결과물 링크</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="tab-content">
+      <section class="panel" id="panel-1" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
+        <h2><span class="sec-num">01</span>과제 한 줄</h2>
+        <div class="quick">
+          <div>
+            <span class="label">과제</span>
+            <strong>JD Lens</strong>
+          </div>
+          <div>
+            <span class="label">담당자</span>
+            <strong>이홍길</strong>
+            <p>IT PM·서비스기획자 취업준비생</p>
+          </div>
+          <div>
+            <span class="label">한 줄</span>
+            <p>JD와 내 역량을 NCS 역량기준표 단위로 쪼개 비교하고, 최종적으론 JD와 내 매칭적합도를 알려줍니다</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" tabindex="0" hidden>
+        <h2><span class="sec-num">02</span>지금과 목표</h2>
+        <div class="table-wrap">
+          <table>
+            <caption class="sr-only">지표와 지금 값, 목표 값, 재는 방법, 점수</caption>
+            <thead>
+              <tr>
+                <th scope="col">지표</th>
+                <th scope="col">지금 값</th>
+                <th scope="col">목표 값</th>
+                <th scope="col">재는 방법</th>
+                <th scope="col">점수</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">URL 본문 파싱 성공률</th>
+                <td class="num"><span class="value">76.2%</span></td>
+                <td class="num"><span class="value">80% 이상</span></td>
+                <td>HTML 파싱 + OCR, Solar mini 4.5 기반</td>
+                <td class="na">—</td>
+              </tr>
+              <tr>
+                <th scope="row">JD 분석 — 필수정보 포함률</th>
+                <td class="num"><span class="value">91.82%</span></td>
+                <td class="num"><span class="value">90% 이상</span></td>
+                <td>roadmap-results.json metrics, 전체 필수 사실 대비 반영 필수 사실</td>
+                <td class="na">달성</td>
+              </tr>
+              <tr>
+                <th scope="row">JD 분석 — 정보 왜곡률</th>
+                <td class="num"><span class="value">1.44%</span></td>
+                <td class="num"><span class="value">3% 이하</span></td>
+                <td>roadmap-results.json metrics, (왜곡 주장 + 근거 없는 주장) / 전체 주장</td>
+                <td class="na">달성</td>
+              </tr>
+              <tr>
+                <th scope="row">NCS 세분류 후보 포함률</th>
+                <td class="num"><span class="value">78.8%</span></td>
+                <td class="num"><span class="value">80% 이상</span></td>
+                <td>score-independent.mjs, requiredGroups 368개 대비 candidateCovered 290개</td>
+                <td class="na">근접</td>
+              </tr>
+              <tr>
+                <th scope="row">NCS 세분류 적합률 (정확 매칭)</th>
+                <td class="num"><span class="value">47.28%</span></td>
+                <td class="num"><span class="value">—</span></td>
+                <td>score-independent.mjs, requiredGroups 368개 대비 satisfied 174개</td>
+                <td class="na">—</td>
+              </tr>
+              <tr>
+                <th scope="row">샘플 매핑 (NCS)</th>
+                <td class="num"><span class="value">30/30 완료</span></td>
+                <td class="num"><span class="value">일반 JD 확장</span></td>
+                <td>roadmap-results.json, 30건 전체 JD 분석·매핑 완료</td>
+                <td class="na">—</td>
+              </tr>
+              <tr>
+                <th scope="row">판정 레코드</th>
+                <td class="num"><span class="value">30건 (정량평가 전체)</span></td>
+                <td class="num"><span class="value">실데이터/라벨 평가 후 재판정</span></td>
+                <td>roadmap-results.json completed 30건</td>
+                <td class="na">—</td>
+              </tr>
+              <tr>
+                <th scope="row">LLM/Solar 연동</th>
+                <td class="num"><span class="value">solar mini 4.5 연동</span></td>
+                <td class="num"><span class="value">llm 연동 성공</span></td>
+                <td>연동 테스트 확인</td>
+                <td class="na">아직</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">수치는 roadmap-results.json(30건 독립 평가, 2026-12-28)과 codex·Solar mini 4.5 테스트 기반이에요.</p>
+        <p class="note">레코드는 모의 판정 4건(고유 입력 3건, 버전 1건 교체)이고 모두 보류예요. 실제 프로필/증거가 없어 점수는 아직 없어요.</p>
+        <div class="trial">
+          <h3>개발 기록</h3>
+          <ul class="trial-list">
+            <li><strong>2026-12-23 (Day 3):</strong> 작업 단위 정리(flow.md, match-task.md, task4-fit-judgment.md, persona-profile.md), 13848 모의 계산 60/100(화면 설계 미확인으로 보류), 69.4/100 리뷰와 재설계 57.7/100, P0/P1/P2 우선순위 정리.</li>
+            <li><strong>2026-12-24 (Day 4):</strong> mapping-rules.json(v1.0.0)과 mappingEngine/scoringEngine/matcher 재작성. 요구사항/원자 단위 가중(필수 85/우대 15), 규칙 없으면 unknown, 필수 미확인=보류/우대 미확인=범위/커버리지. fit-engine.test.js 추가 후 전체 19개 통과, 샘플 13/15·70.96/부분 적합 확인. 레코드 4건(고유 입력 3건)/버전 교체 확인. README/task4/flow/tasks/results/메모리 갱신.</li>
+            <li><strong>2026-12-28 (Day 5):</strong> JD Lens 현황판(02 탭 지표 테이블)을 roadmap-results.json(30건 독립 평가, 2026-12-28) 실측치로 전면 갱신. 필수정보 포함률 91.82%·정보 왜곡률 1.44%·NCS 세분류 후보 포함률 78.8%·적합률 47.28% 반영. KPI 카드(URL 본문 파싱 76.2%·JD 분석·NCS) 및 흐름도(INPUT/PROCESS/OUTPUT)·01 탭 '한 줄' 문구도 오늘 기준으로 수정. 하단 노트도 최신 기준으로 변경.</li>
+            <li><strong>2026-12-29 (Day 6, 오늘):</strong> 현황판 02 탭 지표 테이블에서 '텍스트 입력 후 결과 화면까지 시간·자동 테스트·라벨 평가셋' 3개 행 삭제. URL 본문 파싱 성공률 재는 방법을 'codex 테스트 기반'에서 'Solar mini 4.5 기반'으로 변경. LLM/Solar 연동 행을 'solar mini 4.5 연동 / 목표 llm 연동 성공 / 재는 방법 연동 테스트 확인'으로 수정. 개발 기록·재설계 요점·리뷰 요약 섹션을 오늘 기준으로更新.</li>
+          </ul>
+        </div>
+        <p class="note">Day 3 목표는 검수 단위 작업 분담과 산출물 정리로 완료예요. Day 4의 매칭/점수 재설계와 19/19 테스트도 완료됐고, 모의 5케이스 검증과 평가셋/LLM 연동/실제 프로필은 다음 단계예요.</p>
+        <div class="trial">
+          <h3>재설계 요점 (2026-12-24, 2026-12-29 갱신)</h3>
+          <ul class="trial-list">
+            <li>규칙 데이터화 + 요구사항/원자 단위 가중(필수 85/우대 15). 미확인 필수는 점수 없이 보류, 우대 미확인은 중간값/범위/커버리지로 처리.</li>
+            <li>정량평가(roadmap-results.json, 30건) 결과: 필수정보 포함률 91.82%·정보 왜곡률 1.44%로 목표 달성, NCS 세분류 후보 포함률 78.8%(목표 80% 근접)·적합률 47.28%는 추가 개선 필요.</li>
+            <li>LLM/Solar는 현재 미연동. 02 탭에서 'solar mini 4.5 연동' 상태로 표기, 목표는 'llm 연동 성공'. 도입 시 매핑·근거 후보만 Solar가 만들고 점수/게이트는 코드가 계산하는 하이브리드 방식.</li>
+            <li>현황판 지표 테이블은 2026-12-28 독립 평가 실측치와 Solar mini 4.5 테스트 기반으로 갱신 완료. 오늘(12-29) 추가 수정: 불필요 행 삭제, codex→Solar mini 4.5 표기 변경, LLM/Solar 연동 행 값 수정.</li>
+          </ul>
+        </div>
+        <div class="trial">
+          <h3>리뷰 요약 (2026-12-23, 2026-12-29 갱신)</h3>
+          <ul class="trial-list">
+            <li>JD 추출은 95/100으로 양호하지만, 기업 Context 30/100·가중치 설계 55/100·최종 판정 신뢰성 55/100이 약해요. 종합 69.4/100, 개선 필요예요. (2026-12-23 리뷰 기준)</li>
+            <li>오늘(12-29) 정량평가 결과로 보완: JD 분석 필수정보 포함률 91.82%·정보 왜곡률 1.44%로 목표 달성. NCS 세분류 후보 포함률 78.8%로 목표 80%에 근접, 적합률(정확 매칭) 47.28%는 추가 개선 영역.</li>
+            <li>핵심은 점수 숫자보다 계산의 일관성/재현성이에요. 미확인(Unknown)을 0점/부적합으로 처리하지 말고, 확인 전 판정은 보류로 남겨야 해요.</li>
+            <li>API 경험 누락, n8n/Power Automate와 Zapier/Make의 동등 역량, 해커톤/포트폴리오 과소평가, 선호 조건 해석 오류를 보완해야 해요.</li>
+            <li>재설계로는 확인 기여 57.7/100, 독립 미확인 12, 평가 항목 내 미획득 30.3이고, 독립 미확인 제외 충족도는 65.6%예요. 확인에 따른 범위는 57.7~69.7이에요.</li>
+            <li>우선순위는 P0 판정 신뢰성, P1 매칭 정확도, P2 시스템 최적화예요. LLM/Solar 연동은 오늘 기준 미연동 상태, 목표는 llm 연동 성공.</li>
+          </ul>
+        </div>
+        <p class="note">리뷰 전문은 <a href="work/results/review-2026-12-23.md">review-2026-12-23.md</a>에 있어요. 리뷰 점수는 정성적 감사 점수이고 60/100은 모의 계산이라 실제 벤치마크는 아니에요. 리뷰의 57.7은 기업/도메인 단계를 분리하기 전 기준이라 60/100과 직접 비교하지 않아요. 2026-12-29 갱신: 정량평가(roadmap-results.json 30건) 실측치 반영.</p>
+      </section>
+
+      <section class="panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" tabindex="0" hidden>
+        <h2><span class="sec-num">03</span>로드맵</h2>
+        <div class="timeline">
+          <svg viewBox="0 0 960 120" role="img" aria-labelledby="timeline-title timeline-desc">
+            <title id="timeline-title">Day 1부터 Day 5~6까지의 상태</title>
+            <desc id="timeline-desc">Day 1~4는 완료, Day 5~6은 예정이에요.</desc>
+            <line x1="40" y1="62" x2="920" y2="62" stroke="#d8d8d8" stroke-width="1"></line>
+            <circle cx="80" cy="62" r="9" fill="#2f5d8a"></circle>
+            <circle cx="220" cy="62" r="9" fill="#2f5d8a"></circle>
+            <circle cx="360" cy="62" r="9" fill="#2f5d8a"></circle>
+            <circle cx="660" cy="62" r="9" fill="#2f5d8a"></circle>
+            <circle cx="800" cy="62" r="9" fill="#ffffff" stroke="#9a9a9a" stroke-width="1"></circle>
+            <g fill="#1a1a1a" font-size="12" text-anchor="middle" font-family="'맑은 고딕', 'Apple SD Gothic Neo', sans-serif">
+              <text x="80" y="102">Day 1</text>
+              <text x="220" y="102">Day 2</text>
+              <text x="360" y="102">Day 3</text>
+              <text x="660" y="102">Day 4</text>
+              <text x="800" y="102">Day 5~6</text>
+            </g>
+          </svg>
+          <p class="timeline-legend">
+            <span><i class="dot done"></i>완료 4</span>
+            <span><i class="dot planned"></i>예정 2</span>
+          </p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption class="sr-only">Day 1부터 Day 5~6까지의 목표와 확인할 것, 상태</caption>
+            <thead>
+              <tr>
+                <th scope="col">목표</th>
+                <th scope="col">확인할 것</th>
+                <th scope="col">상태</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Day 1 · 입력/수집/추출 기초</th>
+                <td>task1-4 결과/백로그</td>
+                <td><span class="status status-done">완료</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Day 2 · 주제/에이전트 팀/문서</th>
+                <td>agents-plan/문서 정리</td>
+                <td><span class="status status-done">완료</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Day 3 · 검수 단위/리뷰/문서</th>
+                <td>2026-12-23, 69.4/100 리뷰</td>
+                <td><span class="status status-done">완료</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Day 4 · 계산 검증/평가셋/LLM 연동/실제 프로필</th>
+                <td>19/19 통과, 샘플 70.96 / 레코드 4건·버전 교체 확인</td>
+                <td><span class="status status-done">완료</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Day 5~6 · GitHub/발표 준비/발표</th>
+                <td>-</td>
+                <td><span class="status status-planned">예정</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">완료 4 · 예정 2. 확인할 것은 파일에 없어 '아직'이에요. Day 4의 점수/매핑 재설계와 19/19 테스트는 완료했고, 경계 테스트도 추가했어요. 모의 5케이스 전체 검증과 평가셋/LLM 연동/실제 프로필은 다음 단계예요.</p>
+      </section>
+
+      <section class="panel" id="panel-4" role="tabpanel" aria-labelledby="tab-4" tabindex="0" hidden>
+        <h2><span class="sec-num">04</span>막힌 것과 도움이 필요한 것</h2>
+        <div class="trial">
+          <h3>막힌 것</h3>
+          <ul class="trial-list">
+            <li>실제 프로필과 증거 데이터가 아직 없어요. 지금은 가상 예시(demo-001)로만 검증하고 있어요.</li>
+            <li>20~30건 라벨 평가셋과 섀도 운영이 아직 없어요.</li>
+            <li>Solar/LLM 연동은 미결정/미구현이에요. API/약관/비용/구조화 출력 확인이 필요해요.</li>
+            <li>실제 JD/페르소나 일반화 검증이 부족해요. 규칙 커버리지와 오통과율을 확인해야 해요.</li>
+            <li>JD 구조화 출력(JSON 사이드카)/오케스트레이터와 기업 Context 수집 도구는 아직이에요.</li>
+          </ul>
+        </div>
+        <div class="trial">
+          <h3>도움이 필요한 것</h3>
+          <ul class="trial-list">
+            <li>실제 프로필/증거 입력 — 본인 확인이 필요해요.</li>
+            <li>라벨 평가셋 작성과 전문가 검토 — 다음 단계에서 처리할게요.</li>
+            <li>Solar API 접근/약관/비용 확인 — 필요 시 판단할게요.</li>
+            <li>실제 JD/페르소나로 규칙 커버리지 확인 — 다음 단계에서 처리할게요.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-5" role="tabpanel" aria-labelledby="tab-5" tabindex="0" hidden>
+        <h2><span class="sec-num">05</span>결과물 링크</h2>
+        <ul class="link-grid">
+          <li><a href="topic.html">topic.html<span class="desc">주제 페이지</span></a></li>
+          <li><a href="../../agents-plan.md">agents-plan.md<span class="desc">계획표</span></a></li>
+          <li><a href="../../draft.md">draft.md<span class="desc">요구사항 초안</span></a></li>
+          <li><a href="../../agents-memo.txt">agents-memo.txt<span class="desc">사용자 메모</span></a></li>
+          <li><a href="../../requirements-choices.html">requirements-choices.html<span class="desc">선택 페이지</span></a></li>
+          <li><a href="../../review-rule-demo.html">review-rule-demo.html<span class="desc">리뷰 예시</span></a></li>
+          <li><a href="../../work/results/review-2026-12-23.md">review-2026-12-23.md<span class="desc">오늘 작성한 리뷰</span></a></li>
+          <li><a href="../../work/tasks2/flow.md">flow.md<span class="desc">JD→적합도 전체 흐름</span></a></li>
+          <li><a href="../../work/tasks2/match-task.md">match-task.md<span class="desc">매칭/판정 task</span></a></li>
+          <li><a href="../../work/tasks2/task4-fit-judgment.md">task4-fit-judgment.md<span class="desc">적합도 계산/정책</span></a></li>
+          <li><a href="../../work/tasks2/persona-profile.md">persona-profile.md<span class="desc">페르소나 스키마/예시</span></a></li>
+          <li><a href="../app/data/mapping-rules.json">mapping-rules.json<span class="desc">매핑 규칙 v1.0.0</span></a></li>
+          <li><a href="../app/lib/mappingEngine.js">mappingEngine.js<span class="desc">증거/매핑 엔진</span></a></li>
+          <li><a href="../app/lib/scoringEngine.js">scoringEngine.js<span class="desc">점수/게이트/범위</span></a></li>
+          <li><a href="../app/test/fit-engine.test.js">fit-engine.test.js<span class="desc">평가/경계 테스트</span></a></li>
+          <li><a href="../../work/results/scoring-redesign-2026-12-24.md">scoring-redesign-2026-12-24.md<span class="desc">재설계 기록</span></a></li>
+          <li><a href="README.md">README.md<span class="desc">업데이트된 문서</span></a></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+
+  <footer>값은 topic.html/작업 문서 기준이에요. Day 4(2026-12-24) 매칭/점수 재설계를 반영했고, 없는 내용은 '아직'이에요.</footer>
+</div>
+
+<script>
+  (function () {
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+    var panels = tabs.map(function (tab) {
+      return document.getElementById(tab.getAttribute('aria-controls'));
+    });
+
+    if (!tabs.length || panels.some(function (panel) { return !panel; })) return;
+
+    function selectTab(index, moveFocus) {
+      tabs.forEach(function (tab, i) {
+        var selected = i === index;
+        tab.setAttribute('aria-selected', selected ? 'true' : 'false');
+        tab.tabIndex = selected ? 0 : -1;
+        if (selected) {
+          tab.classList.add('is-active');
+        } else {
+          tab.classList.remove('is-active');
+        }
+      });
+
+      panels.forEach(function (panel, i) {
+        panel.hidden = i !== index;
+      });
+
+      if (moveFocus) tabs[index].focus();
+    }
+
+    tabs.forEach(function (tab, index) {
+      tab.addEventListener('click', function () {
+        selectTab(index, false);
+      });
+
+      tab.addEventListener('keydown', function (event) {
+        var next = null;
+        if (event.key === 'ArrowRight' || event.key === 'ArrowDown') {
+          next = (index + 1) % tabs.length;
+        }
+        if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') {
+          next = (index - 1 + tabs.length) % tabs.length;
+        }
+        if (event.key === 'Home') next = 0;
+        if (event.key === 'End') next = tabs.length - 1;
+        if (next !== null) {
+          event.preventDefault();
+          selectTab(next, true);
+        }
+      });
+    });
+
+    selectTab(0, false);
+  })();
+</script>
+</body>
+</html>

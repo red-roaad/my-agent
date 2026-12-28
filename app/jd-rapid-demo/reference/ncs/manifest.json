@@ -1,0 +1,87 @@
+{
+  "dataset_version": "training-20260427+units-20251231+hrdk-20261228",
+  "sources": {
+    "15175388": {
+      "source_version": "20260427",
+      "title": "한국산업인력공단_NCS 훈련기준 정보",
+      "source_url": "https://www.data.go.kr/data/15175388/fileData.do",
+      "retrieved_at": "2026-12-28T05:14:19.043357+00:00",
+      "sha256": "4daf59fa2678c4af8aee43b54c33c387383c6a2d0aaa65e6cd6e99f72d507434",
+      "license": "이용허락범위 제한 없음",
+      "rows": 23341
+    },
+    "15175394": {
+      "source_version": "20241024",
+      "title": "한국산업인력공단_NCS 능력단위별 훈련 정보",
+      "source_url": "https://www.data.go.kr/data/15175394/fileData.do",
+      "retrieved_at": "2026-12-28T05:14:21.324715+00:00",
+      "sha256": "f13e245a31c869015db9a0d41ecbc52250e96fd099a97e6a1c9a9227fc854bb7",
+      "license": "이용허락범위 제한 없음",
+      "rows": 142833
+    },
+    "15083321": {
+      "source_version": "20251231",
+      "title": "한국산업인력공단_국가직무능력표준 정보",
+      "source_url": "https://www.data.go.kr/data/15083321/fileData.do",
+      "license": "공공누리 제1유형",
+      "rows": 13442,
+      "sha256": "210730f3904e8429e68ef86b17ee31bd0e7e316e2bb1ab0e32285875f7570a33"
+    },
+    "56342": {
+      "source_url": "https://hrdkorea.or.kr/1/7/2?k=56342",
+      "published": "2026-12-28",
+      "sha256": {
+        "20070702.pdf": "2e5cc0a596c0a04b316b6878ee07a53828eb8abdc2e979fcda032b56cc405bf2",
+        "20010217.pdf": "d0656c2fa30ff927b631e5108a89ef9fb70d7d86f6ccbb57c337b6f60fb8c2c4"
+      }
+    },
+    "56343": {
+      "source_url": "https://hrdkorea.or.kr/1/7/2?k=56343",
+      "published": "2026-12-28",
+      "sha256": {
+        "20.zip": "1b7fbec521ea0f133a08a6f811839abb1be84670029ce36cd2f30b93ea7cda4f"
+      }
+    }
+  },
+  "coverage": {
+    "major_prefixes": 24,
+    "classifications": 1096,
+    "units": 13304,
+    "elements": false,
+    "upper_level_names": false,
+    "excluded_units": 138,
+    "pdf_verified": 153,
+    "goals": 9978
+  },
+  "compatible_schema_versions": [],
+  "updated_at": "2026-12-28",
+  "checksum": {
+    "01.json": "e59a54cf2acfc71802028f41480b0e0659c7ddb726f59f99740105518179c557",
+    "02.json": "fab8264189ef82a8870793d0b2d2a54248a251baad594c7bacf593b86bde6ac4",
+    "03.json": "d97df8c85752d3cf10495ad42c8029774e1652cc3045f0157d4e3d36ae36251b",
+    "04.json": "22a1b52e5f43a10925870a3193b661cc3b6ff776df605b732ee3896ff2b8e2e6",
+    "05.json": "c5ead2e7d89b93bf5d6b06b20bfa049b3859a36bf618e88e75543d65e9e6839c",
+    "06.json": "74350c9a0ee7c21693ff985ebcf45044c2dca49ca29d14225d58d223f7ff014b",
+    "07.json": "a0ef8af085944385b5f187712de0637f3ae70c608e971bc9c3fee24bc7db0c3f",
+    "08.json": "598c096d5970e8938c68aedeacd27944367e71c4b4042312c3ec2c3cb6f6d302",
+    "09.json": "4d370971e5580644fa8155556c65b620a2ec734c38168d7cffe979f332f37186",
+    "10.json": "688a9916de2d6f27a99f65cafb7e5dfa7c28c9bae9eadde66b3bdfd6821bbd64",
+    "11.json": "22d30cc6af93f6f2190b86cb6a4e47b37cbdc62992aa52971b530f926c2aa222",
+    "12.json": "83c6f1a602d91f1b01717c746e1f5c34f63ac8243a32b3ad06f04540af1ead0a",
+    "13.json": "849693581c5b58bc91b01499bf0ce96d96767d1906482c3494b75f208dc578a3",
+    "14.json": "0506a52939ab79a7251a6ff3f22c2b8965d4fbe2eb8dfa64f1990e6aea863845",
+    "15.json": "e8a6670bfa76a10393327707b0f1e523b887b61c0e396972181b24c4637bb90d",
+    "16.json": "914087a62109d6233f5e18c618bfa05480efe2bd672e22622a7ce463e5601464",
+    "17.json": "42737f1c8b3db302b7b81a99ed43b139f2ab61bc0c1a2bb254d40e449b961998",
+    "18.json": "eb8728a78e1b51f7e9edfe76f244c06e1c94739f0e4df48a16056bb9844669a8",
+    "19.json": "4d3d79b3537d3d6cf5fbc6f13dcd9836d93e0610c78f4e81324e50c249b39979",
+    "20.json": "820d7318cf552ee2945f3d651eb1581a23f2ef304bbae60eb50fa0931cbde85f",
+    "21.json": "2dc0db74fcb20636bf352441bb5f53c6f6e5a3b5be0e62d23208bf0dff1bb58c",
+    "22.json": "bec40d60f8a14e319ef9d8e93fe2b721484b5ad41cd2d49fbb8c4d77bec892ca",
+    "23.json": "0aaecc384622c9ef441bad257b79b4da4143cfcc8cb9863a3080ccdf94ab949e",
+    "24.json": "1ff99ae96145083462c7096e59f648de921c3134ac5c9ac8b63efa3b9883c7e1",
+    "classification.csv": "5407abf4de71a1288b7c1c9b0123eacc4726eeddf0bf67921a9cb947b0dfbda4",
+    "goals.json.gz": "f642b076ea5bc575b824808100894468f4d420382d5763ec7e0d5d22022474ff",
+    "units.csv": "709e65c3b7dddf9b0343ca9b9a265f834c85d5777c2a3fbec58c2e345397003e"
+  }
+}

@@ -1,0 +1,35 @@
+github-publish/
+.env
+*.mp4
+*.mov
+.DS_Store
+
+# 이름·전화번호·이메일 포함 파일
+agents-memo.txt
+p55844864.html
+mail-eval/valid.csv
+
+# 테스트·평가 데이터
+mail-eval/
+app/jd-rapid-demo/dummy-eval-data/
+app/jd-rapid-demo/workspace/independent-1798467214270/dummy-*.json
+app/jd-rapid-demo/workspace/groupby-14058-web/input.json
+app/jd-rapid-demo/workspace/web-*/input.json
+app/data/
+app/jd-rapid-demo/data/
+sample/
+
+# Node.js 설치본·패키지 (프로젝트 소스 아님)
+node-v22.24.0-darwin-arm64/
+node22.tar.xz
+nodes-index.json
+node_modules/
+이홍길.html.zip
+
+# 내부 작업 폴더
+.solar-work/
+
+# 기타 업로드 불필요
+*.log
+app/eng.traineddata
+app/kor.traineddata

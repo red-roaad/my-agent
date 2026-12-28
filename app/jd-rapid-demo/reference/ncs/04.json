@@ -1,0 +1,627 @@
+{
+  "04": {
+    "0402": {
+      "040202": {
+        "04020201": {
+          "name_20260427": "평생교육프로그램 기획·개발·평가",
+          "occupation_definition": "평생교육프로그램기획·개발·평가는 학습자, 기관, 지역사회의 성장과 발전을 위하여 교육 수요를 조사, 분석한 결과를 바탕으로 평생교육프로그램을 설계하고, 그 운영 결과를 평가하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0402020101_16v2",
+              "name": "평생교육 상황분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "0402020102_16v2",
+              "name": "평생교육 요구분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "0402020103_16v2",
+              "name": "평생교육 자원조사"
+            },
+            {
+              "code": "04",
+              "classification_number": "0402020104_16v2",
+              "name": "평생교육 프로그램설계"
+            },
+            {
+              "code": "05",
+              "classification_number": "0402020105_14v1",
+              "name": "평생교육 교수학습자료개발"
+            },
+            {
+              "code": "09",
+              "classification_number": "0402020109_16v1",
+              "name": "기관 프로그램 통합관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0402020110_16v2",
+              "name": "평생교육 프로그램 평가"
+            },
+            {
+              "code": "11",
+              "classification_number": "0402020111_16v1",
+              "name": "평생학습 결과인정"
+            }
+          ]
+        },
+        "04020202": {
+          "name_20260427": "평생교육프로그램 운영·상담·교수",
+          "occupation_definition": "평생교육프로그램운영·상담·교수는 프로그램의 목적달성과 학습자들의 요구를 충족시키기 위해 프로그램을 운영하고, 적절한 지도와 조언 등 상담활동을 제공하며, 학습성취도 증진을 위한 교수 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0402020201_16v2",
+              "name": "평생교육프로그램 홍보"
+            },
+            {
+              "code": "04",
+              "classification_number": "0402020204_16v2",
+              "name": "프로그램 현장관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0402020205_14v1",
+              "name": "평생교육 교수업무 실행"
+            },
+            {
+              "code": "06",
+              "classification_number": "0402020206_16v2",
+              "name": "평생학습설계"
+            },
+            {
+              "code": "11",
+              "classification_number": "0402020211_16v2",
+              "name": "평생교육 인적자원 관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "0402020212_16v1",
+              "name": "학습동아리 운영"
+            },
+            {
+              "code": "13",
+              "classification_number": "0402020213_16v1",
+              "name": "평생교육 조직운영"
+            },
+            {
+              "code": "14",
+              "classification_number": "0402020214_16v1",
+              "name": "평생교육 네트워크 관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "0402020215_16v1",
+              "name": "평생교육 현장실습관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "0402020216_16v2",
+              "name": "평생교육 실무행정"
+            }
+          ]
+        }
+      }
+    },
+    "0403": {
+      "040301": {
+        "04030101": {
+          "name_20260427": "경력지도",
+          "occupation_definition": "경력지도는 경력발전을 위하여 직업환경과 관련된 정보와 개인보유역량 및 직업요구역량과 관련된 정보의 수집과 분석을 기반으로 경력지도 실행계획을 수립하여, 경력상담, 경력코칭 리더십개발의 지도 활동을 진행하고, 그에 대한 결과를 보고하며, 조직에 경력개발제도를 수립하고 실행함으로써 성과를 창출할 수 있도록 돕는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0403010101_16v2",
+              "name": "경력지도 설계"
+            },
+            {
+              "code": "02",
+              "classification_number": "0403010102_22v3",
+              "name": "경력지도 관련정보 수집"
+            },
+            {
+              "code": "10",
+              "classification_number": "0403010110_22v3",
+              "name": "경력지도 매뉴얼 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0403010111_16v2",
+              "name": "개인보유역량 분석"
+            },
+            {
+              "code": "12",
+              "classification_number": "0403010112_22v3",
+              "name": "직업요구역량 분석"
+            },
+            {
+              "code": "13",
+              "classification_number": "0403010113_22v3",
+              "name": "경력지도 실행계획 수립"
+            },
+            {
+              "code": "14",
+              "classification_number": "0403010114_22v3",
+              "name": "경력상담"
+            },
+            {
+              "code": "15",
+              "classification_number": "0403010115_22v3",
+              "name": "경력코칭"
+            },
+            {
+              "code": "16",
+              "classification_number": "0403010116_22v3",
+              "name": "리더십 개발"
+            },
+            {
+              "code": "17",
+              "classification_number": "0403010117_22v3",
+              "name": "경력지도 결과 보고"
+            },
+            {
+              "code": "18",
+              "classification_number": "0403010118_22v2",
+              "name": "경력개발제도 수립"
+            },
+            {
+              "code": "19",
+              "classification_number": "0403010119_22v2",
+              "name": "경력개발제도 실행"
+            }
+          ]
+        },
+        "04030102": {
+          "name_20260427": "기업교육",
+          "occupation_definition": "기업교육은 기업이 추구하는 목적과 비전에 적합한 인재를 개발하기 위하여, 인재상과 인재개발 전략에 의거하여, 교육 기획·교육과정의 개발과 운영·교육성과의 측정과 평가·교육 사후관리 등을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0403010201_16v2",
+              "name": "인재개발전략 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0403010202_22v2",
+              "name": "교육체계 수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "0403010204_16v2",
+              "name": "교육과정 운영"
+            },
+            {
+              "code": "05",
+              "classification_number": "0403010205_22v3",
+              "name": "교수활동 수행"
+            },
+            {
+              "code": "06",
+              "classification_number": "0403010206_22v3",
+              "name": "교육성과 평가"
+            },
+            {
+              "code": "07",
+              "classification_number": "0403010207_16v2",
+              "name": "교육 사후관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0403010209_22v3",
+              "name": "교육과정 설계"
+            },
+            {
+              "code": "10",
+              "classification_number": "0403010210_22v3",
+              "name": "교육과정 개발"
+            },
+            {
+              "code": "11",
+              "classification_number": "0403010211_22v3",
+              "name": "교육운영기획"
+            },
+            {
+              "code": "12",
+              "classification_number": "0403010212_22v3",
+              "name": "교육자원관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "0403010213_22v2",
+              "name": "정부지원사업·제도 활용"
+            },
+            {
+              "code": "14",
+              "classification_number": "0403010214_22v2",
+              "name": "교육·훈련과정 환급실행관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "0403010215_22v2",
+              "name": "역량모델개발"
+            },
+            {
+              "code": "16",
+              "classification_number": "0403010216_22v2",
+              "name": "학습조직구축"
+            }
+          ]
+        },
+        "04030103": {
+          "name_20260427": "직무분석",
+          "occupation_definition": "직무분석은 직무의 내용을 체계적으로 밝히는 활동으로, 조직의 인력 운용에 있어 채용, 배치, 직무전환, 승진, 평가, 보상, 교육훈련, 경력개발 등 인적자원관리 및 개발에 활용하기 위하여 각 직무와 관련된 기초적이고 구체적인 정보를 수집, 분석하여 해당 직무에서 수행하는 과업과 책무의 내용을 서술하고, 해당 과업과 책무의 수행에 요구되는 지식, 기술, 태도 등을 도출하고 분석한 직무정보를 조직 내에 공유하는 업무에 종사.",
+          "units": [
+            {
+              "code": "04",
+              "classification_number": "0403010304_22v3",
+              "name": "직무분석 자료 수집"
+            },
+            {
+              "code": "05",
+              "classification_number": "0403010305_16v2",
+              "name": "직무분류체계 설정"
+            },
+            {
+              "code": "08",
+              "classification_number": "0403010308_22v3",
+              "name": "직무분석 결과 정리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0403010311_22v3",
+              "name": "직무분석 결과관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "0403010313_22v3",
+              "name": "직무분석 설계"
+            },
+            {
+              "code": "14",
+              "classification_number": "0403010314_22v3",
+              "name": "직무분석 실행"
+            }
+          ]
+        }
+      },
+      "040302": {
+        "04030201": {
+          "name_20260427": "이러닝시스템개발",
+          "occupation_definition": "이러닝시스템개발은 학습과 관련된 모든 시스템에 대해 제안, 프로젝트 관리를 포함한 학습의 운영과 관리에 필요한 소프트웨어를 설계하고 개발하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0403020101_22v4",
+              "name": "학습시스템 기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "0403020102_16v3",
+              "name": "학습시스템 프로젝트 관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0403020104_22v4",
+              "name": "학습시스템 설계"
+            },
+            {
+              "code": "07",
+              "classification_number": "0403020107_22v4",
+              "name": "학습시스템 테스트"
+            },
+            {
+              "code": "08",
+              "classification_number": "0403020108_16v3",
+              "name": "학습시스템 시범운영"
+            },
+            {
+              "code": "09",
+              "classification_number": "0403020109_16v3",
+              "name": "학습시스템 이전"
+            },
+            {
+              "code": "10",
+              "classification_number": "0403020110_16v3",
+              "name": "학습시스템 유지관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0403020111_16v3",
+              "name": "학습시스템 환경분석"
+            },
+            {
+              "code": "12",
+              "classification_number": "0403020112_16v3",
+              "name": "학습시스템 기능분석"
+            },
+            {
+              "code": "13",
+              "classification_number": "0403020113_22v4",
+              "name": "학습시스템 DB설계"
+            },
+            {
+              "code": "14",
+              "classification_number": "0403020114_16v3",
+              "name": "학습시스템 아키텍쳐설계"
+            },
+            {
+              "code": "15",
+              "classification_number": "0403020115_16v3",
+              "name": "학습시스템 프레임워크 개발"
+            },
+            {
+              "code": "16",
+              "classification_number": "0403020116_16v3",
+              "name": "학습시스템 단위프로그램 개발"
+            },
+            {
+              "code": "17",
+              "classification_number": "0403020117_16v1",
+              "name": "이러닝 학습분석"
+            },
+            {
+              "code": "18",
+              "classification_number": "0403020118_16v1",
+              "name": "이러닝 표준적용"
+            },
+            {
+              "code": "19",
+              "classification_number": "0403020119_16v1",
+              "name": "학습시스템 특성분석"
+            }
+          ]
+        },
+        "04030202": {
+          "name_20260427": "이러닝콘텐츠개발",
+          "occupation_definition": "이러닝콘텐츠 개발은 콘텐츠에 대한 기획력을 갖고 교수 목적에 맞는 학습을 고려하여 교수방법을 결정하거나, 설계된 내용을 이해하여 멀티미디어 요소를 활용하여 콘텐츠를 구현하거나, 콘텐츠 구현의 전 과정을 지원하는 역할을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "0403020202_14v2",
+              "name": "콘텐츠 설계전략분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "0403020203_16v3",
+              "name": "학습자 시스템 환경분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "0403020204_18v3",
+              "name": "콘텐츠개발 환경분석"
+            },
+            {
+              "code": "06",
+              "classification_number": "0403020206_18v4",
+              "name": "프로토타입개발"
+            },
+            {
+              "code": "09",
+              "classification_number": "0403020209_18v4",
+              "name": "콘텐츠 포팅"
+            },
+            {
+              "code": "10",
+              "classification_number": "0403020210_14v2",
+              "name": "콘텐츠 품질관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "0403020212_16v3",
+              "name": "콘텐츠개발 전략수립"
+            },
+            {
+              "code": "13",
+              "classification_number": "0403020213_16v3",
+              "name": "콘텐츠개발디자인수립"
+            },
+            {
+              "code": "14",
+              "classification_number": "0403020214_18v4",
+              "name": "그래픽요소개발"
+            },
+            {
+              "code": "15",
+              "classification_number": "0403020215_18v4",
+              "name": "동영상요소개발"
+            },
+            {
+              "code": "16",
+              "classification_number": "0403020216_18v4",
+              "name": "애니메이션요소개발"
+            },
+            {
+              "code": "17",
+              "classification_number": "0403020217_16v3",
+              "name": "프로그래밍 통합개발"
+            },
+            {
+              "code": "18",
+              "classification_number": "0403020218_18v4",
+              "name": "학습지원기능개발"
+            },
+            {
+              "code": "19",
+              "classification_number": "0403020219_18v3",
+              "name": "프로토타입 품질관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "0403020220_16v1",
+              "name": "이러닝콘텐츠의 파악"
+            },
+            {
+              "code": "21",
+              "classification_number": "0403020221_16v1",
+              "name": "이러닝교수설계 특성 파악"
+            },
+            {
+              "code": "22",
+              "classification_number": "0403020222_16v1",
+              "name": "콘텐츠개발통합관리"
+            },
+            {
+              "code": "23",
+              "classification_number": "0403020223_18v2",
+              "name": "교수설계요구분석"
+            },
+            {
+              "code": "24",
+              "classification_number": "0403020224_16v1",
+              "name": "학습목표설계"
+            },
+            {
+              "code": "25",
+              "classification_number": "0403020225_16v1",
+              "name": "학습평가설계"
+            },
+            {
+              "code": "26",
+              "classification_number": "0403020226_16v1",
+              "name": "학습내용설계"
+            },
+            {
+              "code": "27",
+              "classification_number": "0403020227_18v2",
+              "name": "미시설계전략"
+            },
+            {
+              "code": "28",
+              "classification_number": "0403020228_16v1",
+              "name": "상호작용설계"
+            },
+            {
+              "code": "29",
+              "classification_number": "0403020229_18v2",
+              "name": "스토리보드 설계"
+            },
+            {
+              "code": "30",
+              "classification_number": "0403020230_18v2",
+              "name": "UI기획"
+            },
+            {
+              "code": "31",
+              "classification_number": "0403020231_16v1",
+              "name": "콘텐츠 개발 진행"
+            },
+            {
+              "code": "33",
+              "classification_number": "0403020233_18v3",
+              "name": "콘텐츠개발사업제안"
+            },
+            {
+              "code": "34",
+              "classification_number": "0403020234_18v3",
+              "name": "콘텐츠개발 착수관리"
+            },
+            {
+              "code": "35",
+              "classification_number": "0403020235_18v3",
+              "name": "콘텐츠개발 완료관리"
+            },
+            {
+              "code": "36",
+              "classification_number": "0403020236_18v1",
+              "name": "프로토타입설계"
+            },
+            {
+              "code": "37",
+              "classification_number": "0403020237_18v1",
+              "name": "거시설계전략"
+            }
+          ]
+        },
+        "04030203": {
+          "name_20260427": "이러닝과정(process)운영",
+          "occupation_definition": "이러닝과정운영은 학습자의 학습목표 달성과 학습성과를 극대화하기 위하여 교육과정에 대한 운영계획을 수립하고, 학습자와 교강사 활동을 지원하며, 학습과 관련한 불편사항을 개선하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0403020301_16v2",
+              "name": "이러닝운영 기획관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "0403020302_22v3",
+              "name": "이러닝운영 준비"
+            },
+            {
+              "code": "03",
+              "classification_number": "0403020303_22v3",
+              "name": "이러닝운영 학사관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0403020304_22v3",
+              "name": "이러닝운영 교강사지원"
+            },
+            {
+              "code": "05",
+              "classification_number": "0403020305_16v2",
+              "name": "이러닝운영 학습활동지원"
+            },
+            {
+              "code": "06",
+              "classification_number": "0403020306_22v3",
+              "name": "이러닝운영 고객사지원"
+            },
+            {
+              "code": "07",
+              "classification_number": "0403020307_16v2",
+              "name": "이러닝운영 평가관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0403020309_22v3",
+              "name": "이러닝운영 업무협력"
+            },
+            {
+              "code": "10",
+              "classification_number": "0403020310_16v1",
+              "name": "이러닝 산업파악"
+            },
+            {
+              "code": "11",
+              "classification_number": "0403020311_16v1",
+              "name": "이러닝운영 활동관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "0403020312_16v1",
+              "name": "이러닝운영 교육과정관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "0403020313_22v2",
+              "name": "이러닝운영 학습자관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "0403020314_16v1",
+              "name": "이러닝운영 지원도구관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "0403020315_16v2",
+              "name": "이러닝운영 전략관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "0403020316_16v2",
+              "name": "이러닝운영 결과관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "0403020317_16v1",
+              "name": "이러닝운영 통합관리"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

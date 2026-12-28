@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>JD 분석기 — 한 건 정리</title>
+<style>
+  :root {
+    --ink: #1b1f24;
+    --muted: #5b6470;
+    --line: #d9dee5;
+    --soft: #f4f6f9;
+    --accent: #2f5d8a;
+    --accent-dark: #244a6b;
+    --accent-soft: #eaf0f6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #f6f7f9;
+    color: var(--ink);
+    font-family: "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 40px 20px 72px;
+  }
+  .hero { padding: 8px 0 24px; }
+  .eyebrow {
+    margin: 0 0 8px;
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+  }
+  h1 {
+    margin: 0 0 12px;
+    font-size: clamp(1.7rem, 4vw, 2.3rem);
+    line-height: 1.3;
+    letter-spacing: -0.025em;
+  }
+  .lede {
+    max-width: 760px;
+    margin: 0;
+    color: var(--muted);
+    font-size: 1.02rem;
+  }
+  .input-card {
+    margin-top: 24px;
+    padding: 22px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+  }
+  .input-card label {
+    display: block;
+    margin: 0 0 8px;
+    font-weight: 700;
+  }
+  .hint {
+    margin: 0 0 12px;
+    color: var(--muted);
+    font-size: 0.88rem;
+  }
+  textarea {
+    width: 100%;
+    min-height: 230px;
+    padding: 14px 16px;
+    border: 1px solid #c9ced6;
+    border-radius: 12px;
+    background: #fcfcfd;
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.95rem;
+    line-height: 1.75;
+    resize: vertical;
+  }
+  textarea:focus {
+    outline: 3px solid rgba(47, 93, 138, 0.2);
+    border-color: var(--accent);
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+  }
+  button {
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 10px 16px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  button.primary {
+    background: var(--accent);
+    color: #ffffff;
+  }
+  button.primary:hover { background: var(--accent-dark); }
+  button.ghost {
+    background: #ffffff;
+    border-color: var(--line);
+    color: var(--ink);
+  }
+  button.ghost:hover { background: var(--soft); }
+  button:focus-visible {
+    outline: 3px solid rgba(47, 93, 138, 0.35);
+    outline-offset: 2px;
+  }
+  .status {
+    min-height: 1.6em;
+    margin: 12px 0 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  .status.error { color: #a33a2b; }
+  .result {
+    margin-top: 24px;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+  }
+  .result[hidden] { display: none; }
+  .result-head {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    align-items: baseline;
+    justify-content: space-between;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--line);
+  }
+  .result-head h2 {
+    margin: 0;
+    font-size: 1.3rem;
+    letter-spacing: -0.015em;
+  }
+  .timing {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.82rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .result-block {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .result-block:first-of-type { padding-top: 20px; }
+  .result-block:last-of-type { border-bottom: 0; padding-bottom: 0; }
+  .result-block h3 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: baseline;
+    margin: 0 0 12px;
+    font-size: 1.05rem;
+  }
+  .count {
+    color: var(--accent);
+    font-size: 0.82rem;
+    font-weight: 700;
+  }
+  .summary-lines {
+    margin: 0;
+    padding-left: 20px;
+  }
+  .summary-lines li {
+    margin: 0 0 6px;
+    font-size: 1.02rem;
+  }
+  .summary-lines li:last-child { margin-bottom: 0; }
+  .item-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .item-list li {
+    padding: 10px 0;
+    border-top: 1px dashed var(--line);
+  }
+  .item-list li:first-child { border-top: 0; padding-top: 0; }
+  .item-list li:last-child { padding-bottom: 0; }
+  .item-text {
+    display: block;
+  }
+  .item-src {
+    display: block;
+    margin-top: 2px;
+    color: var(--muted);
+    font-size: 0.78rem;
+  }
+  .empty {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .note {
+    margin: 20px 0 0;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.84rem;
+  }
+  @media (max-width: 620px) {
+    .wrap { padding: 28px 16px 56px; }
+    .input-card, .result { padding: 18px; }
+    textarea { min-height: 200px; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">JD ANALYSIS</p>
+    <h1>JD 분석기</h1>
+    <p class="lede">채용 공고(JD) 텍스트 한 건을 붙여넣고 전송하면 직무 요약 두 줄, 요구 역량·우대 역량 구분, 학력·자격 정리를 한 화면에 보여 줘요.</p>
+  </header>
+
+  <section class="input-card" aria-labelledby="input-title">
+    <label id="input-title" for="jd-input">공고 텍스트 한 건</label>
+    <p class="hint">‘담당 업무’, ‘자격 요건’, ‘우대 사항’, ‘학력’ 같은 제목을 포함해 그대로 붙여넣어요. 실제 개인 정보는 넣지 말고, 가상 공고로 먼저 확인해 보세요.</p>
+    <textarea id="jd-input" spellcheck="false" placeholder="예를 들어)&#10;담당 업무&#10;- 커머스 프로모션 기획·운영&#10;자격 요건&#10;- 기획·데이터 관련 경력 3년 이상&#10;우대 사항&#10;- 이커머스 운영 경험"></textarea>
+    <div class="actions">
+      <button type="button" id="analyze" class="primary">분석하기</button>
+      <button type="button" id="sample" class="ghost">가상 예시로 바로 보기</button>
+      <button type="button" id="clear" class="ghost">지우기</button>
+    </div>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+  </section>
+
+  <section class="result" id="result" aria-live="polite" hidden>
+    <div class="result-head">
+      <h2>한 건 정리</h2>
+      <p class="timing" id="timing"></p>
+    </div>
+
+    <div class="result-block">
+      <h3>직무 요약 <span class="count">두 줄</span></h3>
+      <ol class="summary-lines" id="summary"></ol>
+    </div>
+
+    <div class="result-block">
+      <h3>요구 역량 <span class="count" id="required-count"></span></h3>
+      <ul class="item-list" id="required-list"></ul>
+      <p class="empty" id="required-empty" hidden></p>
+    </div>
+
+    <div class="result-block">
+      <h3>우대 역량 <span class="count" id="preferred-count"></span></h3>
+      <ul class="item-list" id="preferred-list"></ul>
+      <p class="empty" id="preferred-empty" hidden></p>
+    </div>
+
+    <div class="result-block">
+      <h3>학력·자격</h3>
+      <div id="education-box"></div>
+    </div>
+
+    <p class="note">공고 문구를 짧게 인용한 참고용 정리예요. 점수와 판정은 넣지 않았고, 최종 판단과 제출은 직접 확인해요.</p>
+  </section>
+</main>
+
+<script>
+  const SAMPLE_JD = `[한빛커머스] 커머스기획 담당자 채용 (가상 공고)
+
+담당 업무
+- 커머스 프로모션 기획·운영
+- 판매 데이터 확인 및 보고
+- 상품·마케팅 팀과 협업해 프로모션 운영
+
+자격 요건
+- 기획·데이터 관련 경력 3년 이상
+- 스프레드시트 활용 가능자
+
+우대 사항
+- 이커머스 운영 경험
+- SQL 사용 가능자
+
+학력
+- 무관
+
+고용 형태
+- 정규직`;
+
+  const sections = {
+    work: [],
+    required: [],
+    preferred: [],
+    education: []
+  };
+
+  const SECTION_PATTERNS = [
+    { key: 'preferred', re: /^\s*(우대\s*사항|우대\s*조건|우대|선호\s*사항|선호)\s*$/ },
+    { key: 'required', re: /^\s*(자격\s*요건|지원\s*자격|자격\s*조건|자격|요건|필수\s*요건|필수)\s*$/ },
+    { key: 'education', re: /^\s*(학력\s*조건|학력\s*요건|학력|자격증\s*요건|자격증)\s*$/ },
+    { key: 'work', re: /^\s*(담당\s*업무|주요\s*업무|모집\s*업무|업무\s*내용|직무\s*내용|주요\s*직무|업무)\s*$/ }
+  ];
+
+  const IGNORE_HEADERS = /^(고용\s*형태|근무\s*형태|근무\s*시간|급여|연봉|모집\s*기간|마감\s*일|채용\s*절차|복리후생|회사\s*소개|대표자|주소|연락처)/;
+
+  function sectionKey(line) {
+    const text = line.trim();
+    for (const entry of SECTION_PATTERNS) {
+      if (entry.re.test(text)) return entry.key;
+    }
+    return null;
+  }
+
+  function isBullet(line) {
+    return /^\s*(?:[-•·▪◦*]|\d+[.)])\s+/.test(line);
+  }
+
+  function stripBullet(line) {
+    return line.replace(/^\s*(?:[-•·▪◦*]|\d+[.)])\s+/, '').trim();
+  }
+
+  function inlineHeader(line) {
+    const match = line.match(/^([^:]{2,40}?)\s*:\s*(.+)$/);
+    if (!match) return null;
+    const key = sectionKey(match[1]);
+    return key ? { key, text: match[2].trim() } : null;
+  }
+
+  function pushItem(list, section, text) {
+    const item = { text, section };
+    list.push(item);
+    return item;
+  }
+
+  function isEducation(text) {
+    return /학력|학위|학사|석사|박사|무관/.test(text);
+  }
+
+  function normalize(text) {
+    return text.replace(/\s+/g, '').replace(/[.,;:·•\-–—]/g, '');
+  }
+
+  function dedupe(items) {
+    const seen = new Set();
+    return items.filter((item) => {
+      const key = normalize(item.text);
+      if (!key || seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  }
+
+  function shorten(text, max) {
+    if (text.length <= max) return text;
+    const cut = text.slice(0, max);
+    const breakAt = Math.max(cut.lastIndexOf(' '), cut.lastIndexOf('·'), cut.lastIndexOf(','));
+    const trimmed = breakAt > max * 0.6 ? cut.slice(0, breakAt) : cut;
+    return trimmed.trim() + '…';
+  }
+
+  function parseJD(raw) {
+    const text = (raw || '').replace(/\r\n?/g, '\n').replace(/\u00a0/g, ' ').trim();
+    if (!text) return { error: 'empty' };
+
+    for (const key of Object.keys(sections)) sections[key] = [];
+
+    let current = null;
+    let lastItem = null;
+
+    for (const rawLine of text.split('\n')) {
+      const line = rawLine.trim();
+      if (!line) continue;
+
+      if (isBullet(line)) {
+        if (!current) continue;
+        const item = pushItem(sections[current], current, stripBullet(line));
+        lastItem = item;
+        continue;
+      }
+
+      const inline = inlineHeader(line);
+      if (inline) {
+        current = inline.key;
+        lastItem = pushItem(sections[inline.key], inline.key, inline.text);
+        continue;
+      }
+
+      const header = sectionKey(line);
+      if (header) {
+        current = header;
+        lastItem = null;
+        continue;
+      }
+
+      if (IGNORE_HEADERS.test(line)) {
+        current = null;
+        lastItem = null;
+        continue;
+      }
+
+      if (current && lastItem && /^(및|등|·)\s/.test(line)) {
+        lastItem.text += ' ' + line;
+        continue;
+      }
+
+      if (current) {
+        lastItem = pushItem(sections[current], current, line);
+      }
+    }
+
+    const hasAny = Object.keys(sections).some((key) => sections[key].length > 0);
+    if (!hasAny) {
+      const lines = text.split('\n').map((line) => line.trim()).filter(Boolean);
+      const fallback = lines
+        .filter((line) => !/^https?:\/\//.test(line) && !/^\[.*\]\s*$/.test(line))
+        .slice(0, 20)
+        .map((line) => {
+          const section = /우대|선호|있으면\s*좋/.test(line) ? 'preferred' : 'work';
+          return { text: line, section };
+        });
+      if (fallback.length) {
+        for (const item of fallback) sections[item.section].push(item);
+      }
+    }
+
+    const required = [];
+    const preferred = [];
+    const education = [];
+
+    sections.work.forEach((item) => required.push(item));
+    sections.required.forEach((item) => {
+      if (isEducation(item.text)) education.push(item);
+      else required.push(item);
+    });
+    sections.preferred.forEach((item) => preferred.push(item));
+    sections.education.forEach((item) => education.push(item));
+
+    return {
+      required: dedupe(required),
+      preferred: dedupe(preferred),
+      education: dedupe(education),
+      workSections: sections.work.length > 0
+    };
+  }
+
+  function buildSummary(parsed) {
+    const source = parsed.required.concat(parsed.preferred, parsed.education);
+    if (!source.length) return ['공고에서 분석 항목을 찾지 못했어요.'];
+    const picked = source.slice(0, 2).map((item) => shorten(item.text, 80));
+    while (picked.length < 2) picked.push('공고에 더 적혀 있지 않아요.');
+    return picked;
+  }
+
+  function makeItem(item) {
+    const li = document.createElement('li');
+    const text = document.createElement('span');
+    text.className = 'item-text';
+    text.textContent = item.text;
+    const src = document.createElement('span');
+    src.className = 'item-src';
+    src.textContent = '근거 · ' + labelFor(item.section);
+    li.append(text, src);
+    return li;
+  }
+
+  function labelFor(section) {
+    if (section === 'work') return '담당 업무';
+    if (section === 'required') return '자격 요건';
+    if (section === 'preferred') return '우대 사항';
+    if (section === 'education') return '학력·자격';
+    return '공고';
+  }
+
+  function render(parsed, started) {
+    const result = document.getElementById('result');
+    const status = document.getElementById('status');
+    const timing = document.getElementById('timing');
+
+    result.hidden = false;
+
+    const summary = buildSummary(parsed);
+    const summaryList = document.getElementById('summary');
+    summaryList.replaceChildren();
+    for (const line of summary) {
+      const li = document.createElement('li');
+      li.textContent = line;
+      summaryList.appendChild(li);
+    }
+
+    const requiredList = document.getElementById('required-list');
+    const requiredEmpty = document.getElementById('required-empty');
+    requiredList.replaceChildren();
+    if (parsed.required.length) {
+      requiredList.append(...parsed.required.map(makeItem));
+      requiredEmpty.hidden = true;
+    } else {
+      requiredEmpty.hidden = false;
+      requiredEmpty.textContent = '공고에 요구 역량으로 볼 항목이 없어요.';
+    }
+    document.getElementById('required-count').textContent = parsed.required.length ? parsed.required.length + '개' : '';
+
+    const preferredList = document.getElementById('preferred-list');
+    const preferredEmpty = document.getElementById('preferred-empty');
+    preferredList.replaceChildren();
+    if (parsed.preferred.length) {
+      preferredList.append(...parsed.preferred.map(makeItem));
+      preferredEmpty.hidden = true;
+    } else {
+      preferredEmpty.hidden = false;
+      preferredEmpty.textContent = '우대 표기가 따로 없어서 요구 역량으로 묶었어요.';
+    }
+    document.getElementById('preferred-count').textContent = parsed.preferred.length ? parsed.preferred.length + '개' : '';
+
+    const educationBox = document.getElementById('education-box');
+    educationBox.replaceChildren();
+    if (parsed.education.length) {
+      const list = document.createElement('ul');
+      list.className = 'item-list';
+      list.append(...parsed.education.map(makeItem));
+      educationBox.appendChild(list);
+    } else {
+      const empty = document.createElement('p');
+      empty.className = 'empty';
+      empty.textContent = '공고에 학력·자격 조건이 따로 적혀 있지 않아요.';
+      educationBox.appendChild(empty);
+    }
+
+    const ms = Math.round(performance.now() - started);
+    timing.textContent = '결과 표시까지 ' + ms + 'ms';
+  }
+
+  function analyze() {
+    const input = document.getElementById('jd-input');
+    const status = document.getElementById('status');
+    const text = input.value;
+
+    if (!text.trim()) {
+      status.className = 'status error';
+      status.textContent = '공고 텍스트를 먼저 붙여넣어 주세요.';
+      document.getElementById('result').hidden = true;
+      input.focus();
+      return;
+    }
+
+    const started = performance.now();
+    const parsed = parseJD(text);
+    if (!parsed.required.length && !parsed.preferred.length && !parsed.education.length) {
+      status.className = 'status error';
+      status.textContent = '분석할 항목을 찾지 못했어요. ‘담당 업무’, ‘자격 요건’, ‘우대 사항’ 같은 제목으로 적어 주세요.';
+      document.getElementById('result').hidden = true;
+      input.focus();
+      return;
+    }
+
+    status.className = 'status';
+    status.textContent = '';
+    render(parsed, started);
+  }
+
+  function init() {
+    document.getElementById('analyze').addEventListener('click', analyze);
+    document.getElementById('clear').addEventListener('click', () => {
+      document.getElementById('jd-input').value = '';
+      document.getElementById('result').hidden = true;
+      const status = document.getElementById('status');
+      status.className = 'status';
+      status.textContent = '';
+      document.getElementById('jd-input').focus();
+    });
+    document.getElementById('sample').addEventListener('click', () => {
+      document.getElementById('jd-input').value = SAMPLE_JD;
+      analyze();
+    });
+    document.getElementById('jd-input').addEventListener('keydown', (event) => {
+      if ((event.metaKey || event.ctrlKey) && event.key === 'Enter') analyze();
+    });
+  }
+
+  if (typeof document !== 'undefined') {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  }
+</script>
+</body>
+</html>

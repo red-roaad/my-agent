@@ -1,0 +1,151 @@
+[
+  {
+    "url": "https://www.saramin.co.kr/zf_user/search?search_area=main&search_done=y&search_optional_item=n&searchType=search&searchword=pm",
+    "http": 502,
+    "ok": false,
+    "textLength": null,
+    "ms": 1016,
+    "error": "정적/JS 모두 본문을 찾지 못했어요. 텍스트 입력이나 캡처로 진행해 주세요.",
+    "ajaxError": null,
+    "staticError": "페이지가 너무 커요.",
+    "jsError": "browserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /Users/ihong-gil/Library/Caches/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-mac-arm64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,SuppressFullscreenFromUnfocusedView,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --optimization-guide-performance-class=8 --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/var/folders/s3/cf6xc0qj5mv1tgyjbg1h02p00000gn/T/solar-out-6251b791-784c-4516-bec4-2e3eebbd2463/tmp/playwright_chromiumdev_profile-MkL5jU --remote-debugging-pipe --no-startup-window\n<launched> pid=39419\n[pid=39419][err] [1223/113155.805206:FATAL:base/apple/mach_port_rendezvous_mac.cc:159] Check failed: kr == KERN_SUCCESS. bootstrap_check_in org.chromium.Chromium.MachPortRendezvousServer.39419: Permission denied (1100)\nCall log:\n  - <launching> /Users/ihong-gil/Library/Caches/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-mac-arm64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,SuppressFullscreenFromUnfocusedView,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --optimization-guide-performance-class=8 --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/var/folders/s3/cf6xc0qj5mv1tgyjbg1h02p00000gn/T/solar-out-6251b791-784c-4516-bec4-2e3eebbd2463/tmp/playwright_chromiumdev_profile-MkL5jU --remote-debugging-pipe --no-startup-window\n  - <launched> pid=39419\n  - [pid=39419][err] [1223/113155.805206:FATAL:base/apple/mach_port_rendezvous_mac.cc:159] Check failed: kr == KERN_SUCCESS. bootstrap_check_in org.chromium.Chromium.MachPortRendezvousServer.39419: Permission denied (1100)\n  - [pid=39419] <gracefully close start>\n  - [pid=39419] <kill>\n  - [pid=39419] <will force kill>\n  - [pid=39419] exception while trying to kill process: Error: kill ESRCH\n  - [pid=39419] <process did exit: exitCode=null, signal=SIGTRAP>\n  - [pid=39419] starting temporary directories cleanup\n  - [pid=39419] finished temporary directories cleanup\n  - [pid=39419] <gracefully close end>\n",
+    "parsed": null
+  },
+  {
+    "url": "https://groupby.kr/positions/12032",
+    "http": 200,
+    "ok": true,
+    "mode": "static",
+    "title": "프로젝트 매니저(PM) — AI·공공사업 채용 | 주식회사 테크니플로우즈",
+    "textLength": 3845,
+    "ms": 103,
+    "parsed": {
+      "required": [
+        {
+          "text": "제품 개발, 고객 PoC, 정부지원사업, R&D 과제 일정 관리",
+          "section": "work"
+        },
+        {
+          "text": "개발팀·연구팀·사업팀 간 업무 조율",
+          "section": "work"
+        },
+        {
+          "text": "회의록, 요구사항, 일정표, 산출물 문서 관리",
+          "section": "work"
+        },
+        {
+          "text": "고객/기관 커뮤니케이션 및 진행 상황 정리",
+          "section": "work"
+        },
+        {
+          "text": "리스크·이슈·변경사항 추적 및 해결 흐름 관리",
+          "section": "work"
+        },
+        {
+          "text": "여러 이해관계자 사이에서 일을 정리하고 끝까지 밀고 가는 능력",
+          "section": "required"
+        },
+        {
+          "text": "일정·요구사항·산출물을 문서로 명확히 관리하는 능력",
+          "section": "required"
+        },
+        {
+          "text": "기술팀과 비기술팀 사이의 언어를 연결하는 커뮤니케이션 능력",
+          "section": "required"
+        },
+        {
+          "text": "꼼꼼함과 우선순위 판단 능력",
+          "section": "required"
+        }
+      ],
+      "preferred": [
+        {
+          "text": "IT/SW 프로젝트 관리 경험",
+          "section": "preferred"
+        },
+        {
+          "text": "정부지원사업·R&D 과제·공공기관 프로젝트 운영 경험",
+          "section": "preferred"
+        },
+        {
+          "text": "Notion, Jira, GitHub Projects, Slack, Google Workspace 등 협업툴 경험",
+          "section": "preferred"
+        },
+        {
+          "text": "개인정보보호·AI·데이터 관련 프로젝트 경험",
+          "section": "preferred"
+        }
+      ],
+      "education": [],
+      "workSections": true
+    }
+  },
+  {
+    "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50543111?eventToken=isTNYlqhoIx3cIM5xvv4vo6CUVb5zy4tb_FwP3x1u2guUtbpSs3P7k-Mwc2RWxdOROyj4h5M-dshoQz899VAgjEXErqXcSiv_zvKWIrvypCe33SDGuwKhwoO7oGDPfYQoy745Ei_IfEgVosJ8dfWUHW-5m1kcNeJmyiqP0djbOIg34Do0OCBNURPMlHe_2D3RML-qpY6phcvUFtiI-6yaOL50vpK77TKenNF7w&Oem_Code=C1&logpath=1&stext=pm&listno=1&pageNo=0&pageIndex=0&positionId=0SHJVHEJV1YZW",
+    "http": 502,
+    "ok": false,
+    "textLength": null,
+    "ms": 590,
+    "error": "정적/JS 모두 본문을 찾지 못했어요. 텍스트 입력이나 캡처로 진행해 주세요.",
+    "ajaxError": null,
+    "staticError": null,
+    "jsError": "browserType.launch: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /Users/ihong-gil/Library/Caches/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-mac-arm64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,SuppressFullscreenFromUnfocusedView,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --optimization-guide-performance-class=8 --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/var/folders/s3/cf6xc0qj5mv1tgyjbg1h02p00000gn/T/solar-out-6251b791-784c-4516-bec4-2e3eebbd2463/tmp/playwright_chromiumdev_profile-18hNCo --remote-debugging-pipe --no-startup-window\n<launched> pid=39420\n[pid=39420][err] [1223/113156.513395:FATAL:base/apple/mach_port_rendezvous_mac.cc:159] Check failed: kr == KERN_SUCCESS. bootstrap_check_in org.chromium.Chromium.MachPortRendezvousServer.39420: Permission denied (1100)\nCall log:\n  - <launching> /Users/ihong-gil/Library/Caches/ms-playwright/chromium_headless_shell-1260/chrome-headless-shell-mac-arm64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,SuppressFullscreenFromUnfocusedView,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --optimization-guide-performance-class=8 --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/var/folders/s3/cf6xc0qj5mv1tgyjbg1h02p00000gn/T/solar-out-6251b791-784c-4516-bec4-2e3eebbd2463/tmp/playwright_chromiumdev_profile-18hNCo --remote-debugging-pipe --no-startup-window\n  - <launched> pid=39420\n  - [pid=39420][err] [1223/113156.513395:FATAL:base/apple/mach_port_rendezvous_mac.cc:159] Check failed: kr == KERN_SUCCESS. bootstrap_check_in org.chromium.Chromium.MachPortRendezvousServer.39420: Permission denied (1100)\n  - [pid=39420] <gracefully close start>\n  - [pid=39420] <kill>\n  - [pid=39420] <will force kill>\n  - [pid=39420] exception while trying to kill process: Error: kill EPERM\n  - [pid=39420] <process did exit: exitCode=null, signal=SIGTRAP>\n  - [pid=39420] starting temporary directories cleanup\n  - [pid=39420] finished temporary directories cleanup\n  - [pid=39420] <gracefully close end>\n",
+    "parsed": null
+  },
+  {
+    "url": "https://www.wanted.co.kr/wd/403984",
+    "http": 200,
+    "ok": true,
+    "mode": "static",
+    "title": "[리디(RIDI)] 프로덕트 매니저(Product Manager) 채용 공고 | 원티드",
+    "textLength": 2369,
+    "ms": 205,
+    "parsed": {
+      "required": [
+        {
+          "text": "프로덕트 매니저(PM) 또는 관련 직무 경력 7년 이상을 보유하신 분",
+          "section": "required"
+        },
+        {
+          "text": "신규 서비스 또는 핵심 기능을 기획부터 론칭까지 주도적으로 리드해 본 경험이 있으신 분",
+          "section": "required"
+        },
+        {
+          "text": "불확실성이 높은 환경에서 핵심 문제와 최소 실행 범위(MVP)를 명확히 정의하고, 기민하게 실행에 옮길 수 있는 분",
+          "section": "required"
+        },
+        {
+          "text": "정책과 예외 케이스가 복잡한 도메인을 논리적이고 구조적으로 정리할 수 있는 분",
+          "section": "required"
+        },
+        {
+          "text": "실험 설계 및 데이터 분석 역량을 바탕으로 제품 성과 지표를 주도적으로 관리할 수 있는 분",
+          "section": "required"
+        },
+        {
+          "text": "사업·법무·재무·개발·디자인 등 다양한 직군의 이해관계자와 원활하게 협업하고 합의를 도출할 수 있는 커뮤니케이션 역량을 갖추신 분",
+          "section": "required"
+        },
+        {
+          "text": "제한된 리소스 내에서 명확한 기준에 따라 우선순위를 판단하고 목표를 달성할 수 있는 분",
+          "section": "required"
+        },
+        {
+          "text": "상세 정보 더 보기",
+          "section": "required"
+        },
+        {
+          "text": "기술 스택 • 툴",
+          "section": "required"
+        },
+        {
+          "text": "태그",
+          "section": "required"
+        }
+      ],
+      "preferred": [],
+      "education": [],
+      "workSections": false
+    }
+  }
+]

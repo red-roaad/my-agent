@@ -1,0 +1,1132 @@
+{
+  "05": {
+    "0501": {
+      "050102": {
+        "05010201": {
+          "name_20260427": "지식재산관리",
+          "occupation_definition": "지식재산관리는 특허, 실용신안, 상표, 디자인, 저작물(컴퓨터 프로그램 등), 영업비밀, 식물신품종, 유전자원 등 지식재산의 창출, 보호, 활용을 위한 사무를 다루는 업무에 종사.",
+          "units": [
+            {
+              "code": "06",
+              "classification_number": "0501020106_14v1",
+              "name": "지식재산 권리 행사"
+            },
+            {
+              "code": "07",
+              "classification_number": "0501020107_14v1",
+              "name": "지식재산 분쟁 방어"
+            },
+            {
+              "code": "08",
+              "classification_number": "0501020108_14v1",
+              "name": "지식재산 서비스 수행"
+            },
+            {
+              "code": "09",
+              "classification_number": "0501020109_14v1",
+              "name": "지식재산 해외 법무 수행"
+            },
+            {
+              "code": "10",
+              "classification_number": "0501020110_16v2",
+              "name": "지식재산 발굴"
+            },
+            {
+              "code": "11",
+              "classification_number": "0501020111_16v2",
+              "name": "발명서식 검토"
+            },
+            {
+              "code": "12",
+              "classification_number": "0501020112_16v2",
+              "name": "지식재산 권리화"
+            },
+            {
+              "code": "13",
+              "classification_number": "0501020113_16v2",
+              "name": "지식재산 계약관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "0501020114_16v2",
+              "name": "지식재산 계약이행"
+            },
+            {
+              "code": "15",
+              "classification_number": "0501020115_16v2",
+              "name": "지식재산 유지"
+            },
+            {
+              "code": "16",
+              "classification_number": "0501020116_16v2",
+              "name": "지식재산 관리시스템 운영"
+            },
+            {
+              "code": "17",
+              "classification_number": "0501020117_16v2",
+              "name": "지식재산 경영수행"
+            },
+            {
+              "code": "18",
+              "classification_number": "0501020118_16v2",
+              "name": "지식재산 경영전략 수립"
+            },
+            {
+              "code": "19",
+              "classification_number": "0501020119_16v1",
+              "name": "디자인 도면 작성"
+            },
+            {
+              "code": "20",
+              "classification_number": "0501020120_16v1",
+              "name": "특허 도면 작성"
+            },
+            {
+              "code": "21",
+              "classification_number": "0501020121_16v1",
+              "name": "3D 모델링"
+            },
+            {
+              "code": "22",
+              "classification_number": "0501020122_16v1",
+              "name": "디자인 도면 서식 작성"
+            },
+            {
+              "code": "23",
+              "classification_number": "0501020123_16v1",
+              "name": "지식재산 출원 서식 작성"
+            },
+            {
+              "code": "24",
+              "classification_number": "0501020124_16v1",
+              "name": "지식재산 등록 서식 작성"
+            },
+            {
+              "code": "25",
+              "classification_number": "0501020125_16v1",
+              "name": "지식재산 심판 서식 작성"
+            },
+            {
+              "code": "26",
+              "classification_number": "0501020126_16v1",
+              "name": "해외출원 도면 작성"
+            },
+            {
+              "code": "27",
+              "classification_number": "0501020127_16v1",
+              "name": "해외 출원 서류 준비"
+            }
+          ]
+        },
+        "05010202": {
+          "name_20260427": "지식재산평가·거래",
+          "occupation_definition": "지식재산평가거래는 지식재산의 가치가 최대한 발휘될 수 있도록 지식재산의 경제적 가치 및 우수성을 객관적인 가액, 등급 또는 점수 등으로 평가하고, 양도 또는 실시권 허락, 기술 지도 등의 방법으로 홍보, 알선, 중개하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "0501020202_14v1",
+              "name": "지식재산 기술성 평가"
+            },
+            {
+              "code": "03",
+              "classification_number": "0501020203_14v1",
+              "name": "지식재산 권리성 평가"
+            },
+            {
+              "code": "04",
+              "classification_number": "0501020204_14v1",
+              "name": "지식재산 시장성 평가"
+            },
+            {
+              "code": "05",
+              "classification_number": "0501020205_14v1",
+              "name": "지식재산 사업성 평가"
+            },
+            {
+              "code": "06",
+              "classification_number": "0501020206_14v1",
+              "name": "지식재산 평가 결과 도출"
+            },
+            {
+              "code": "09",
+              "classification_number": "0501020209_14v1",
+              "name": "지식재산 거래 조건 협상"
+            },
+            {
+              "code": "11",
+              "classification_number": "0501020211_16v2",
+              "name": "지식재산 평가 기획"
+            },
+            {
+              "code": "12",
+              "classification_number": "0501020212_16v2",
+              "name": "지식재산 평가 수행"
+            },
+            {
+              "code": "13",
+              "classification_number": "0501020213_16v2",
+              "name": "지식재산 거래수요 발굴"
+            },
+            {
+              "code": "14",
+              "classification_number": "0501020214_16v2",
+              "name": "지식재산 거래전략 수립"
+            },
+            {
+              "code": "15",
+              "classification_number": "0501020215_16v2",
+              "name": "지식재산 기술 마케팅"
+            },
+            {
+              "code": "16",
+              "classification_number": "0501020216_16v2",
+              "name": "지식재산 거래 사후 관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "0501020217_16v1",
+              "name": "지식재산 거래고객 관리"
+            }
+          ]
+        },
+        "05010203": {
+          "name_20260427": "지식재산정보조사분석",
+          "occupation_definition": "지식재산 정보조사분석이란 산업재산권, 저작권, 신지식재산권에 대한 조사 분석을 수행하거나 이를 통해 객관적 정보와 목적에 따른 합리적 판단 근거를 제시하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0501020301_14v1",
+              "name": "지식재산 요구분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "0501020302_14v1",
+              "name": "지식재산 환경분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "0501020303_14v1",
+              "name": "지식재산 정보검색"
+            },
+            {
+              "code": "04",
+              "classification_number": "0501020304_16v2",
+              "name": "지식재산 유효자료 선별"
+            },
+            {
+              "code": "05",
+              "classification_number": "0501020305_16v2",
+              "name": "지식재산 자료정리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0501020306_16v2",
+              "name": "지식재산 정량분석"
+            },
+            {
+              "code": "07",
+              "classification_number": "0501020307_16v2",
+              "name": "지식재산 정성분석"
+            },
+            {
+              "code": "08",
+              "classification_number": "0501020308_16v2",
+              "name": "지식재산 개발방향 수립"
+            },
+            {
+              "code": "09",
+              "classification_number": "0501020309_16v2",
+              "name": "지식재산권 확보전략 수립"
+            },
+            {
+              "code": "10",
+              "classification_number": "0501020310_16v1",
+              "name": "디자인 맵 검토"
+            }
+          ]
+        },
+        "05010204": {
+          "name_20260427": "특허엔지니어링",
+          "occupation_definition": "특허엔지니어링이란 연구·개발 활동을 통해 산출된 기술을 보호하기 위해 특허를 발굴 및 개발하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0501020401_16v1",
+              "name": "발명상담"
+            },
+            {
+              "code": "02",
+              "classification_number": "0501020402_24v2",
+              "name": "선행기술 조사분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "0501020403_16v1",
+              "name": "발명 사업성 분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "0501020404_24v2",
+              "name": "출원전략 수립"
+            },
+            {
+              "code": "05",
+              "classification_number": "0501020405_24v2",
+              "name": "출원서류 검토"
+            },
+            {
+              "code": "06",
+              "classification_number": "0501020406_24v2",
+              "name": "기계·금속·토목 특허명세서 검토"
+            },
+            {
+              "code": "07",
+              "classification_number": "0501020407_24v2",
+              "name": "전기·전자·통신 특허명세서 검토"
+            },
+            {
+              "code": "08",
+              "classification_number": "0501020408_24v2",
+              "name": "화학·바이오 특허명세서 검토"
+            },
+            {
+              "code": "09",
+              "classification_number": "0501020409_24v2",
+              "name": "심사절차 대응 검토"
+            },
+            {
+              "code": "10",
+              "classification_number": "0501020410_16v1",
+              "name": "특허 유지관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0501020411_16v1",
+              "name": "직무발명제도 설계"
+            }
+          ]
+        }
+      }
+    },
+    "0502": {
+      "050201": {
+        "05020101": {
+          "name_20260427": "소방시설설계·감리",
+          "occupation_definition": "특정 소방대상물에 적합한 소방시설을 설계하고 시공을 감리하여 인명안전과 재산손실을 최소화하는 업무에 종사.",
+          "units": [
+            {
+              "code": "03",
+              "classification_number": "0502010103_13v1",
+              "name": "기본설계"
+            },
+            {
+              "code": "04",
+              "classification_number": "0502010104_13v1",
+              "name": "종합방재계획 수립"
+            },
+            {
+              "code": "05",
+              "classification_number": "0502010105_13v1",
+              "name": "성능위주 설계"
+            },
+            {
+              "code": "06",
+              "classification_number": "0502010106_13v1",
+              "name": "사전재난영향성 평가"
+            },
+            {
+              "code": "07",
+              "classification_number": "0502010107_17v2",
+              "name": "수계소화설비 실시설계"
+            },
+            {
+              "code": "09",
+              "classification_number": "0502010109_13v1",
+              "name": "경보설비 실시설계"
+            },
+            {
+              "code": "10",
+              "classification_number": "0502010110_13v1",
+              "name": "제연설비 실시설계"
+            },
+            {
+              "code": "11",
+              "classification_number": "0502010111_13v1",
+              "name": "소화활동설비와 피난설비 실시설계"
+            },
+            {
+              "code": "12",
+              "classification_number": "0502010112_17v2",
+              "name": "소방전기설비 실시설계"
+            },
+            {
+              "code": "13",
+              "classification_number": "0502010113_13v1",
+              "name": "설계감리"
+            },
+            {
+              "code": "18",
+              "classification_number": "0502010118_17v2",
+              "name": "설계 계획 준비ㆍ수립"
+            },
+            {
+              "code": "19",
+              "classification_number": "0502010119_17v2",
+              "name": "가스계 물분무등소화설비 실시설계"
+            },
+            {
+              "code": "20",
+              "classification_number": "0502010120_17v2",
+              "name": "수계 물분무등소화설비 실시설계"
+            },
+            {
+              "code": "21",
+              "classification_number": "0502010121_17v2",
+              "name": "공사감리 수행계획 수립·행정처리"
+            },
+            {
+              "code": "22",
+              "classification_number": "0502010122_17v2",
+              "name": "공사감리 수행· 감리결과보고"
+            }
+          ]
+        },
+        "05020102": {
+          "name_20260427": "소방시설공사",
+          "occupation_definition": "소방시설공사는 소화설비, 경보설비, 피난설비, 소화용수설비, 소화활동설비의 각 설비별 설계도서를 파악하고, 관계법규 및 국가화재안전기준을 준수하여 장비 및 기구, 배관, 배선을 설치하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0502010201_14v1",
+              "name": "시공계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0502010202_14v1",
+              "name": "시공관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0502010203_20v2",
+              "name": "수계소화설비 시공"
+            },
+            {
+              "code": "04",
+              "classification_number": "0502010204_14v1",
+              "name": "가스계소화설비 시공"
+            },
+            {
+              "code": "05",
+              "classification_number": "0502010205_14v1",
+              "name": "경보설비 시공"
+            },
+            {
+              "code": "06",
+              "classification_number": "0502010206_14v1",
+              "name": "소방용 전원설비 시공"
+            },
+            {
+              "code": "07",
+              "classification_number": "0502010207_14v1",
+              "name": "피난·소화용수설비 시공"
+            },
+            {
+              "code": "08",
+              "classification_number": "0502010208_14v1",
+              "name": "소화활동설비 시공"
+            },
+            {
+              "code": "09",
+              "classification_number": "0502010209_14v1",
+              "name": "제연설비 시공"
+            },
+            {
+              "code": "10",
+              "classification_number": "0502010210_14v1",
+              "name": "성능평가 시행"
+            }
+          ]
+        },
+        "05020103": {
+          "name_20260427": "구조구급",
+          "occupation_definition": "재난현장에서 위험에 처해있는 사람을 긴급구조하고 생명이 위중한 응급환자를 처치하고 신속하게 병원으로 이송하여 국민의 생명을 보호하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0502010301_13v1",
+              "name": "행정관리·계획"
+            },
+            {
+              "code": "02",
+              "classification_number": "0502010302_13v1",
+              "name": "구조구급 교육훈련"
+            },
+            {
+              "code": "03",
+              "classification_number": "0502010303_13v1",
+              "name": "장비점검·출동준비"
+            },
+            {
+              "code": "04",
+              "classification_number": "0502010304_22v2",
+              "name": "일반구조"
+            },
+            {
+              "code": "05",
+              "classification_number": "0502010305_13v1",
+              "name": "생활안전구조"
+            },
+            {
+              "code": "06",
+              "classification_number": "0502010306_13v1",
+              "name": "특수구조"
+            },
+            {
+              "code": "07",
+              "classification_number": "0502010307_22v2",
+              "name": "환자평가"
+            },
+            {
+              "code": "08",
+              "classification_number": "0502010308_22v2",
+              "name": "응급처치"
+            },
+            {
+              "code": "09",
+              "classification_number": "0502010309_13v1",
+              "name": "환자이송"
+            },
+            {
+              "code": "10",
+              "classification_number": "0502010310_22v2",
+              "name": "구급 안전관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0502010311_13v1",
+              "name": "출동결과 평가"
+            },
+            {
+              "code": "12",
+              "classification_number": "0502010312_22v2",
+              "name": "수상구조"
+            }
+          ]
+        },
+        "05020104": {
+          "name_20260427": "소방안전관리",
+          "occupation_definition": "소방·피난·방화시설의 점검·정비, 유지 관리, 소방안전 교육훈련을 통하여 화재를 예방하고 소방시설을 정상작동하게 하며, 소방안전에 관련된 대상물을 관리하여 인명과 재산을 보호하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0502010401_23v2",
+              "name": "소방계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0502010402_23v2",
+              "name": "소방안전 교육훈련"
+            },
+            {
+              "code": "03",
+              "classification_number": "0502010403_23v2",
+              "name": "소방안전 관리 감독"
+            },
+            {
+              "code": "05",
+              "classification_number": "0502010405_23v3",
+              "name": "경보설비 점검"
+            },
+            {
+              "code": "07",
+              "classification_number": "0502010407_23v2",
+              "name": "점검장비 관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0502010408_23v2",
+              "name": "소방시설 자체점검"
+            },
+            {
+              "code": "09",
+              "classification_number": "0502010409_23v2",
+              "name": "소방시설 자율점검"
+            },
+            {
+              "code": "10",
+              "classification_number": "0502010410_23v2",
+              "name": "소방시설 유지보수"
+            },
+            {
+              "code": "11",
+              "classification_number": "0502010411_23v2",
+              "name": "사고대응조치"
+            },
+            {
+              "code": "12",
+              "classification_number": "0502010412_23v3",
+              "name": "소화기구·수계소화설비점검"
+            },
+            {
+              "code": "13",
+              "classification_number": "0502010413_23v3",
+              "name": "가스계·분말소화설비 점검"
+            },
+            {
+              "code": "14",
+              "classification_number": "0502010414_23v3",
+              "name": "피난구조설비 점검"
+            },
+            {
+              "code": "15",
+              "classification_number": "0502010415_23v3",
+              "name": "소화용수·소화활동설비 점검"
+            },
+            {
+              "code": "16",
+              "classification_number": "0502010416_23v3",
+              "name": "방재안전시설 점검"
+            }
+          ]
+        },
+        "05020105": {
+          "name_20260427": "위험물운송·운반관리",
+          "occupation_definition": "위험물을 안전하게 출하·수송·저장하기 위하여 위험물 관련 법규 준수, 유별 위험물의 위험성과 취급기준을 파악하고, 운송·운반 시 효과적으로 사고대응조치를 실시하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "0502010502_22v2",
+              "name": "위험물 분류"
+            },
+            {
+              "code": "03",
+              "classification_number": "0502010503_20v2",
+              "name": "제4류 위험물 취급"
+            },
+            {
+              "code": "04",
+              "classification_number": "0502010504_20v2",
+              "name": "제1류, 제6류 위험물 취급"
+            },
+            {
+              "code": "05",
+              "classification_number": "0502010505_20v2",
+              "name": "제2류, 제5류 위험물 취급"
+            },
+            {
+              "code": "06",
+              "classification_number": "0502010506_20v2",
+              "name": "제3류 위험물 취급"
+            },
+            {
+              "code": "07",
+              "classification_number": "0502010507_20v2",
+              "name": "위험물 운송ㆍ운반시설 기준 파악"
+            },
+            {
+              "code": "08",
+              "classification_number": "0502010508_22v2",
+              "name": "위험물 운송ㆍ운반 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0502010509_22v2",
+              "name": "사고대응조치"
+            },
+            {
+              "code": "11",
+              "classification_number": "0502010511_20v2",
+              "name": "국내 관련 법령 적용"
+            },
+            {
+              "code": "12",
+              "classification_number": "0502010512_20v2",
+              "name": "국제 관련 규정 적용"
+            }
+          ]
+        },
+        "05020106": {
+          "name_20260427": "위험물안전관리",
+          "occupation_definition": "위험물안전관리는 위험물을 안전하게 관리하기 위하여 위험물의 특성에 따른 유별 분류, 저장·취급 및 비상시에 대한 대응을 위험물안전관리 관련법령에 따라 위험물 안전관리업무를 실시하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0502010601_22v2",
+              "name": "위험물 안전계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0502010602_22v2",
+              "name": "저장·취급 위험물 분류"
+            },
+            {
+              "code": "03",
+              "classification_number": "0502010603_22v2",
+              "name": "위험물 저장"
+            },
+            {
+              "code": "04",
+              "classification_number": "0502010604_14v1",
+              "name": "위험물 취급"
+            },
+            {
+              "code": "05",
+              "classification_number": "0502010605_14v1",
+              "name": "위험물 제조소 유지관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0502010606_14v1",
+              "name": "위험물 저장소 유지관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0502010607_14v1",
+              "name": "위험물 취급소 유지관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0502010608_22v2",
+              "name": "위험물안전관리 감독"
+            },
+            {
+              "code": "09",
+              "classification_number": "0502010609_14v1",
+              "name": "위험물안전관리 교육훈련"
+            },
+            {
+              "code": "10",
+              "classification_number": "0502010610_22v3",
+              "name": "위험물 사고 대비·대응"
+            },
+            {
+              "code": "11",
+              "classification_number": "0502010611_22v2",
+              "name": "위험물 행정관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "0502010612_20v1",
+              "name": "위험물 화재예방·소화방법"
+            },
+            {
+              "code": "13",
+              "classification_number": "0502010613_22v2",
+              "name": "위험물 제조소등의 소방설비 적용"
+            },
+            {
+              "code": "14",
+              "classification_number": "0502010614_20v1",
+              "name": "유기화합물 위험성 파악"
+            },
+            {
+              "code": "15",
+              "classification_number": "0502010615_20v1",
+              "name": "무기화합물 위험성 파악"
+            }
+          ]
+        },
+        "05020107": {
+          "name_20260427": "화재감식평가",
+          "occupation_definition": "화재감식평가는 화재의 원인 및 피해를 조사하고 증거물을 수집·분석하여 이에 대한 사실관계를 밝히는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0502010701_17v1",
+              "name": "화재조사계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0502010702_17v1",
+              "name": "발화지점 판정"
+            },
+            {
+              "code": "03",
+              "classification_number": "0502010703_17v1",
+              "name": "전기화재 감식"
+            },
+            {
+              "code": "04",
+              "classification_number": "0502010704_17v1",
+              "name": "방화화재 감식"
+            },
+            {
+              "code": "05",
+              "classification_number": "0502010705_17v1",
+              "name": "화학화재 감식"
+            },
+            {
+              "code": "06",
+              "classification_number": "0502010706_17v1",
+              "name": "차량화재 감식"
+            },
+            {
+              "code": "07",
+              "classification_number": "0502010707_17v1",
+              "name": "가스화재 감식"
+            },
+            {
+              "code": "08",
+              "classification_number": "0502010708_17v1",
+              "name": "기타화재 감식"
+            },
+            {
+              "code": "09",
+              "classification_number": "0502010709_17v1",
+              "name": "증거 수집·관리·검사"
+            },
+            {
+              "code": "10",
+              "classification_number": "0502010710_17v1",
+              "name": "화재피해 파악"
+            },
+            {
+              "code": "11",
+              "classification_number": "0502010711_17v1",
+              "name": "화재조사보고서 작성"
+            }
+          ]
+        }
+      },
+      "050202": {
+        "05020201": {
+          "name_20260427": "방재시설",
+          "occupation_definition": "방재시설은 국민의 생명과 재산에 막대한 영향을 주는 자연재해를 예방하기 위하여 설치되는 방재시설의 특성분석, 계획, 조사, 재해유형별 설계, 시공관리, 유지관리, 피해저감능력 측정을 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0502020101_22v2",
+              "name": "방재시설 특성분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "0502020102_22v2",
+              "name": "방재시설 계획"
+            },
+            {
+              "code": "03",
+              "classification_number": "0502020103_22v2",
+              "name": "방재시설 조사"
+            },
+            {
+              "code": "04",
+              "classification_number": "0502020104_22v2",
+              "name": "하천재해 방재시설 설계"
+            },
+            {
+              "code": "05",
+              "classification_number": "0502020105_22v2",
+              "name": "내수재해 방재시설 설계"
+            },
+            {
+              "code": "06",
+              "classification_number": "0502020106_22v2",
+              "name": "사면재해 방재시설 설계"
+            },
+            {
+              "code": "07",
+              "classification_number": "0502020107_22v2",
+              "name": "토사재해 방재시설 설계"
+            },
+            {
+              "code": "08",
+              "classification_number": "0502020108_22v2",
+              "name": "해안재해 방재시설 설계"
+            },
+            {
+              "code": "09",
+              "classification_number": "0502020109_13v1",
+              "name": "방재시설 시공관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0502020110_22v2",
+              "name": "방재시설 유지관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0502020111_13v1",
+              "name": "재해유형별 전산프로그램운용"
+            },
+            {
+              "code": "13",
+              "classification_number": "0502020113_22v2",
+              "name": "방재시설 피해저감 능력 평가"
+            },
+            {
+              "code": "14",
+              "classification_number": "0502020114_22v3",
+              "name": "소하천정비 방향설정"
+            },
+            {
+              "code": "15",
+              "classification_number": "0502020115_22v3",
+              "name": "소하천정비종합계획 수립"
+            }
+          ]
+        },
+        "05020202": {
+          "name_20260427": "기업재난관리",
+          "occupation_definition": "기업 재난관리는 조직의 생명, 신체, 재산 및 발전 가능성을 저해하는 요인에 대하여 발생 가능성과 영향을 최소화하기 위한 방법 및 절차를 계획, 구축, 점검, 개선하는 업무에 종사.",
+          "units": [
+            {
+              "code": "03",
+              "classification_number": "0502020203_13v1",
+              "name": "기업자원 분석"
+            },
+            {
+              "code": "07",
+              "classification_number": "0502020207_13v1",
+              "name": "업무연속성 전략 수립"
+            },
+            {
+              "code": "09",
+              "classification_number": "0502020209_22v2",
+              "name": "기업재난 비상대응훈련"
+            },
+            {
+              "code": "11",
+              "classification_number": "0502020211_13v1",
+              "name": "기업재난관리 교육"
+            },
+            {
+              "code": "14",
+              "classification_number": "0502020214_16v2",
+              "name": "조직상황 분석"
+            },
+            {
+              "code": "15",
+              "classification_number": "0502020215_16v2",
+              "name": "기업 재난관리 범위 및 체계 설정"
+            },
+            {
+              "code": "16",
+              "classification_number": "0502020216_16v2",
+              "name": "핵심업무 및 영향 분석"
+            },
+            {
+              "code": "17",
+              "classification_number": "0502020217_16v2",
+              "name": "복구전략 수립 및 소요자원 분석"
+            },
+            {
+              "code": "22",
+              "classification_number": "0502020222_22v3",
+              "name": "사고대응 체계 구축"
+            },
+            {
+              "code": "23",
+              "classification_number": "0502020223_22v3",
+              "name": "사고대응 절차 수립"
+            },
+            {
+              "code": "24",
+              "classification_number": "0502020224_16v2",
+              "name": "기업 재난관리심사 절차 학습"
+            },
+            {
+              "code": "25",
+              "classification_number": "0502020225_16v2",
+              "name": "기업 재난관리 심사역량 개발"
+            },
+            {
+              "code": "26",
+              "classification_number": "0502020226_16v1",
+              "name": "업무 연속성 커뮤니케이션"
+            },
+            {
+              "code": "27",
+              "classification_number": "0502020227_16v1",
+              "name": "기업 경영현황 분석하기"
+            },
+            {
+              "code": "28",
+              "classification_number": "0502020228_16v1",
+              "name": "유지관리 계획수립하기"
+            },
+            {
+              "code": "29",
+              "classification_number": "0502020229_22v3",
+              "name": "기업 재난사례 분석"
+            },
+            {
+              "code": "30",
+              "classification_number": "0502020230_22v3",
+              "name": "리스크(위험성) 평가"
+            },
+            {
+              "code": "31",
+              "classification_number": "0502020231_22v3",
+              "name": "리스크(위험성) 관리"
+            }
+          ]
+        },
+        "05020203": {
+          "name_20260427": "방재안전대책관리",
+          "occupation_definition": "방재안전대책관리는 자연재해 위험으로부터 안전을 확보하기 위해 재난 예방, 대비, 대응, 복구과정을 포함하는 프로젝트를 기획하고 타당성검토, 조사, 분석, 평가, 재해저감대책수립, 비상대응관리 등의 방재안전대책 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "0502020302_22v2",
+              "name": "방재 기초자료 조사"
+            },
+            {
+              "code": "03",
+              "classification_number": "0502020303_13v1",
+              "name": "방재안전대책 현장 조사"
+            },
+            {
+              "code": "06",
+              "classification_number": "0502020306_22v2",
+              "name": "재해저감대책 수립"
+            },
+            {
+              "code": "07",
+              "classification_number": "0502020307_22v2",
+              "name": "재해지도 작성"
+            },
+            {
+              "code": "08",
+              "classification_number": "0502020308_13v1",
+              "name": "비상대응 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0502020309_22v2",
+              "name": "방재 성능목표 설정"
+            },
+            {
+              "code": "10",
+              "classification_number": "0502020310_22v2",
+              "name": "자연재해 안전도 진단"
+            },
+            {
+              "code": "11",
+              "classification_number": "0502020311_22v3",
+              "name": "재난예방 및 대비대책기획"
+            },
+            {
+              "code": "12",
+              "classification_number": "0502020312_22v3",
+              "name": "재난대응 및 복구대책 기획"
+            },
+            {
+              "code": "13",
+              "classification_number": "0502020313_22v3",
+              "name": "재해유형구분 및 취약성 분석·평가"
+            },
+            {
+              "code": "14",
+              "classification_number": "0502020314_22v3",
+              "name": "재해위험 및 복구사업 분석·평가"
+            },
+            {
+              "code": "15",
+              "classification_number": "0502020315_22v3",
+              "name": "재난피해액 및 방재사업비 산정"
+            },
+            {
+              "code": "16",
+              "classification_number": "0502020316_22v3",
+              "name": "방재사업 타당성 및 투자우선순위 설정"
+            }
+          ]
+        }
+      },
+      "050203": {
+        "05020301": {
+          "name_20260427": "스마트재난위험예측",
+          "occupation_definition": "스마트 재난위험예측은 재난위험으로부터 안전을 확보하기 위하여 스마트 기술을 이용, 재난정보를 수집, 분석, 평가, 해석하는 업무에 종사. ※ 스마트기술 : 4차 산업혁명 미래기술인 ICBMA기술을 이용하여 수집되는 데이터를 분석하여 예측 및 운영에 적용하는 기술",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0502030101_17v1",
+              "name": "스마트재난정보수집"
+            },
+            {
+              "code": "02",
+              "classification_number": "0502030102_17v1",
+              "name": "스마트재난정보저장관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0502030103_17v1",
+              "name": "스마트재난전조감지"
+            },
+            {
+              "code": "04",
+              "classification_number": "0502030104_17v1",
+              "name": "스마트재난원인분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "0502030105_17v1",
+              "name": "스마트재난위해성평가"
+            },
+            {
+              "code": "06",
+              "classification_number": "0502030106_17v1",
+              "name": "스마트재난취약성평가"
+            },
+            {
+              "code": "07",
+              "classification_number": "0502030107_17v1",
+              "name": "스마트재난영향평가"
+            },
+            {
+              "code": "08",
+              "classification_number": "0502030108_17v1",
+              "name": "스마트재난해석"
+            }
+          ]
+        },
+        "05020302": {
+          "name_20260427": "스마트재난관리설계",
+          "occupation_definition": "스마트 재난관리설계는 스마트기술을 적용하여 예방, 대비, 대응, 복구 등의 재난관리업무를 수행하기 위해 업무별 정보와 프로세스를 기획하고 설계하는 업무에 종사. ※스마트기술 : 4차 산업혁명 미래기술인 ICBMA기술을 이용하여 수집되는 데이터를 분석하여 예측 및 운영에 적용하는 기술",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0502030201_17v1",
+              "name": "스마트재난관리기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "0502030202_17v1",
+              "name": "스마트재난관리정보설계"
+            },
+            {
+              "code": "03",
+              "classification_number": "0502030203_17v1",
+              "name": "스마트재난예방업무설계"
+            },
+            {
+              "code": "04",
+              "classification_number": "0502030204_17v1",
+              "name": "스마트재난대비업무설계"
+            },
+            {
+              "code": "05",
+              "classification_number": "0502030205_17v1",
+              "name": "스마트재난대응업무설계"
+            },
+            {
+              "code": "06",
+              "classification_number": "0502030206_17v1",
+              "name": "스마트재난복구업무설계"
+            },
+            {
+              "code": "07",
+              "classification_number": "0502030207_17v1",
+              "name": "스마트재난관리기술적용"
+            },
+            {
+              "code": "08",
+              "classification_number": "0502030208_17v1",
+              "name": "스마트재난관리환류"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2172 @@
+{
+  "03": {
+    "0301": {
+      "030101": {
+        "03010101": {
+          "name_20260427": "창구사무",
+          "occupation_definition": "창구사무는 고객이 원하는 금융거래를 위하여 고객접점에서 서비스를 제공하고 금융상품을 세일즈 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "0301010102_14v1",
+              "name": "예금상품 세일즈"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301010103_14v1",
+              "name": "제신고 처리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301010104_14v1",
+              "name": "출납관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301010105_14v1",
+              "name": "외국환거래"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301010106_14v1",
+              "name": "전자금융 서비스"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301010107_16v2",
+              "name": "개인대출 세일즈"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301010108_14v1",
+              "name": "펀드 세일즈"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301010109_14v1",
+              "name": "방카슈랑스 세일즈"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301010110_14v1",
+              "name": "신용카드 세일즈"
+            },
+            {
+              "code": "11",
+              "classification_number": "0301010111_16v2",
+              "name": "부수업무 처리"
+            },
+            {
+              "code": "12",
+              "classification_number": "0301010112_14v1",
+              "name": "금융소비자 보호"
+            },
+            {
+              "code": "13",
+              "classification_number": "0301010113_16v2",
+              "name": "입지급 거래"
+            },
+            {
+              "code": "14",
+              "classification_number": "0301010114_16v2",
+              "name": "예금 관리"
+            }
+          ]
+        },
+        "03010102": {
+          "name_20260427": "기업영업",
+          "occupation_definition": "기업영업은 기업활동에 필요한 금융상품과 서비스의 제공을 통해 기업과 금융사의 동반성장을 목적으로 고객발굴 및 상담능력, 기업분석능력, 컨설팅능력을 가지고, 가망고객발굴, 대상기업분석, 고객접촉활동·관계형성, 고객상담, 고객니즈 파악·분석, 거래제안·협상, 약정에 따른 거래성사, 거래심화, 고객관리를 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301010201_14v1",
+              "name": "가망기업 고객 발굴"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301010202_14v1",
+              "name": "대상기업분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301010203_14v1",
+              "name": "고객접촉활동·관계형성"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301010204_14v1",
+              "name": "기업고객 상담"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301010205_14v1",
+              "name": "기업고객니즈 파악·분석"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301010206_14v1",
+              "name": "거래 제안·협상"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301010207_14v1",
+              "name": "거래신청 심사·승인"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301010208_14v1",
+              "name": "거래약정"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301010209_14v1",
+              "name": "기업 거래심화"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301010210_14v1",
+              "name": "기업고객관리"
+            }
+          ]
+        },
+        "03010103": {
+          "name_20260427": "PB영업",
+          "occupation_definition": "PB(Private Banker)영업이란 일정 규모 이상의 부를 가진 고객에 대한 재무적, 비재무적 니즈를 파악하여 니즈에 맞는 종합적이고 체계적인 자산관리 서비스를 제공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301010301_14v1",
+              "name": "고객창출"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301010302_14v1",
+              "name": "고객상담"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301010303_14v1",
+              "name": "고객정보수집·분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301010304_14v1",
+              "name": "금융자산 투자설계"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301010305_14v1",
+              "name": "비금융자산 상담·자문"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301010306_14v1",
+              "name": "고객제안·실행"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301010307_14v1",
+              "name": "투자 사후관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301010308_14v1",
+              "name": "고객관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301010309_14v1",
+              "name": "PB컴플라이언스"
+            }
+          ]
+        },
+        "03010104": {
+          "name_20260427": "카드영업",
+          "occupation_definition": "카드영업이란 고객의 특성, 카드상품, 판매채널, 관련 법규 등의 이해를 기반으로, 고객의 생활양식에 적합한 결제수단 및 편의 서비스를 제공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301010401_14v1",
+              "name": "개인영업"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301010402_14v1",
+              "name": "기업영업"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301010403_14v1",
+              "name": "제휴영업"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301010404_16v2",
+              "name": "회원마케팅"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301010405_14v1",
+              "name": "가맹점마케팅"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301010408_16v2",
+              "name": "신용리스크관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301010409_14v1",
+              "name": "고객상담"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301010410_16v2",
+              "name": "심사관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0301010411_16v2",
+              "name": "발급관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "0301010412_16v2",
+              "name": "국내 정산관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "0301010413_16v2",
+              "name": "국제 정산관리"
+            }
+          ]
+        },
+        "03010105": {
+          "name_20260427": "여신전문금융영업",
+          "occupation_definition": "여신전문금융영업은 고객이 필요로 하는 금융과 서비스를 리스, 렌탈, 할부, 대출의 방식에 따라 고객발굴, 상담, 신용분석 및 계약의 과정을 거쳐 고객에게 제공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301010501_17v1",
+              "name": "설비금융영업"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301010502_17v1",
+              "name": "자동차 리스영업"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301010503_17v1",
+              "name": "자동차 할부대출영업"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301010504_17v1",
+              "name": "기업여신영업"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301010505_17v1",
+              "name": "여신전문금융 심사"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301010506_17v1",
+              "name": "여신전문금융 회계"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301010507_17v1",
+              "name": "여신전문금융 컴플라이언스"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301010508_17v1",
+              "name": "여신전문금융 사후관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301010509_17v1",
+              "name": "여신전문금융 채널관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301010510_17v1",
+              "name": "여신전문금융 채권관리"
+            }
+          ]
+        }
+      },
+      "030102": {
+        "03010201": {
+          "name_20260427": "여수신상품개발",
+          "occupation_definition": "여수신상품개발은 공공성을 기반으로 여수신고객의 수요충족, 금융회사의 수익성 확보를 위하여 시장기회를 탐색하고 상품 타당성을 검토하여 기획·설계된 여수신상품을 수요자에게 제공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301020101_14v1",
+              "name": "시장기회 탐색"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301020102_14v1",
+              "name": "여수신상품개발 타당성 검토"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301020103_14v1",
+              "name": "여신상품 기획"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301020104_14v1",
+              "name": "수신상품 기획"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301020105_14v1",
+              "name": "여신상품 설계"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301020106_14v1",
+              "name": "수신상품 설계"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301020107_14v1",
+              "name": "컴플라이언스"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301020108_14v1",
+              "name": "전산개발 지원"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301020109_14v1",
+              "name": "여수신상품 마케팅"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301020110_14v1",
+              "name": "여수신상품 사후관리"
+            }
+          ]
+        },
+        "03010202": {
+          "name_20260427": "투자상품개발",
+          "occupation_definition": "투자상품개발은 금융소비자의 투자수요 충족을 위하여 다양한 투자 아이디어를 토대로 투자상품을 개발하고 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301020201_19v2",
+              "name": "아이디어 수집"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301020203_14v1",
+              "name": "투자수요 분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301020204_19v2",
+              "name": "전통상품 설계"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301020205_19v2",
+              "name": "파생내재상품 설계"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301020206_19v2",
+              "name": "대체상품 설계"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301020207_19v2",
+              "name": "투자상품 마케팅 전략수립"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301020208_19v2",
+              "name": "투자상품 출시준비"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301020210_19v2",
+              "name": "투자상품 사후관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0301020211_19v2",
+              "name": "투자상품 제도분석"
+            },
+            {
+              "code": "12",
+              "classification_number": "0301020212_19v2",
+              "name": "투자 상품성 분석"
+            },
+            {
+              "code": "13",
+              "classification_number": "0301020213_19v2",
+              "name": "투자상품 위험관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "0301020214_19v2",
+              "name": "투자환경 위험관리"
+            }
+          ]
+        },
+        "03010203": {
+          "name_20260427": "연금상품개발",
+          "occupation_definition": "연금상품개발은 지속적이고 안정적인 노후소득의 확보를 위하여 고객맞춤의 은퇴자산 적립 및 인출 전략을 설계하고 부담금의 납입, 자산운용, 가입자 관리 등을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301020301_14v1",
+              "name": "연금시장 분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301020302_14v1",
+              "name": "연금관련 제도분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301020303_14v1",
+              "name": "연금고객 수요분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301020304_14v1",
+              "name": "연금상품 판매인프라 구축"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301020305_14v1",
+              "name": "연금 컨설팅"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301020306_14v1",
+              "name": "연금상품 설계"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301020307_14v1",
+              "name": "연금계리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301020308_14v1",
+              "name": "연금자산 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301020309_14v1",
+              "name": "연금제도 운영"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301020310_14v1",
+              "name": "연금상품 사후관리"
+            }
+          ]
+        },
+        "03010204": {
+          "name_20260427": "카드상품개발",
+          "occupation_definition": "카드상품개발은 고객의 소비 편의성 증진과 기업의 경영 목표 달성을 위하여 시장을 조사하고 신상품을 기획하여 카드 본연의 결제 기능 및 부가적인 혜택을 제공할 수 있는 유·무형의 상품을 개발하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301020401_14v1",
+              "name": "카드상품 기회발견"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301020402_14v1",
+              "name": "카드상품개발 타당성 검토"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301020403_14v1",
+              "name": "카드상품 설계"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301020404_14v1",
+              "name": "브랜드 기획"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301020405_14v1",
+              "name": "카드상품 구성"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301020406_14v1",
+              "name": "카드상품 마케팅 전략수립"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301020407_14v1",
+              "name": "카드상품 출시준비"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301020408_14v1",
+              "name": "카드상품 출시마케팅"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301020409_14v1",
+              "name": "카드상품 모니터링"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301020410_14v1",
+              "name": "컴플라이언스"
+            }
+          ]
+        }
+      },
+      "030103": {
+        "03010301": {
+          "name_20260427": "개인신용분석",
+          "occupation_definition": "개인신용분석이란 분석대상 개인(개인사업자 포함)의 재무 및 비재무적인 정보를 분석하여 개인(개인사업자 포함)의 현재 및 미래의 채무원리금 상환능력과 상환의지 등을 종합적으로 평가하는 직무이다.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301030101_14v1",
+              "name": "정보수집"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301030102_14v1",
+              "name": "재무정보 분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301030103_14v1",
+              "name": "비재무정보 분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301030104_14v1",
+              "name": "신용등급의 개발"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301030105_16v2",
+              "name": "신용등급의 운용"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301030107_14v1",
+              "name": "신용정보 집중관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301030108_14v1",
+              "name": "개인정보 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301030109_14v1",
+              "name": "개인신용 분석·응용"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301030110_16v2",
+              "name": "외부정보 신용등급 사후관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0301030111_16v2",
+              "name": "내부정보 신용등급 사후관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "0301030112_16v2",
+              "name": "부실징후 분석"
+            }
+          ]
+        },
+        "03010302": {
+          "name_20260427": "기업신용분석",
+          "occupation_definition": "기업신용분석이란 분석대상기업의 산업위험, 경영위험, 영업위험, 재무위험 등 위험도를 분석하여 기업의 현재 및 미래의 채무원리금 상환능력 및 상환의지 등을 종합적으로 평가하는 직무이다.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301030201_16v2",
+              "name": "기업신용분석 관련 정보수집"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301030202_16v2",
+              "name": "산업위험 분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301030204_14v1",
+              "name": "재무상태 분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301030205_16v2",
+              "name": "경영성과 분석"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301030206_14v1",
+              "name": "현금흐름분석"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301030207_14v1",
+              "name": "사업성검토·기업가치 평가"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301030208_16v2",
+              "name": "기업신용등급 결정"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301030209_16v2",
+              "name": "경영위험 분석"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301030210_16v2",
+              "name": "영업위험 분석"
+            }
+          ]
+        },
+        "03010303": {
+          "name_20260427": "여신심사",
+          "occupation_definition": "여신심사란 신용 공여자가 여신 자산의 건전성 및 수익성 확보를 위해, 여신거래 상대방의 리스크 점검 등을 통하여 여신 의사 결정을 지원하는 직무이다.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301030301_14v1",
+              "name": "여신상담"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301030302_14v1",
+              "name": "채무관계인 분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301030303_14v1",
+              "name": "자금용도 검토"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301030304_14v1",
+              "name": "상환가능성 평가"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301030305_14v1",
+              "name": "채권 보전 검토"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301030306_14v1",
+              "name": "여신조건 결정"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301030307_14v1",
+              "name": "여신 심사보고서 작성"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301030308_14v1",
+              "name": "여신 실행"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301030309_14v1",
+              "name": "여신사후관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0301030311_16v2",
+              "name": "문제여신발견"
+            },
+            {
+              "code": "12",
+              "classification_number": "0301030312_16v2",
+              "name": "문제여신회수"
+            }
+          ]
+        }
+      },
+      "030104": {
+        "03010401": {
+          "name_20260427": "펀드운용",
+          "occupation_definition": "펀드운용은 고객자산의 수익 극대화를 위해 거시경제, 산업 및 기업분석을 기반으로 포트폴리오를 구성하여 투자자산을 운용하고, 이와 관련한 컴플라이언스, 펀드 리스크관리, 성과평가, 펀드회계 및 수탁업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "0301040102_19v2",
+              "name": "펀드 자산배분"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301040103_19v2",
+              "name": "산업별 개별투자대상 분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301040104_19v2",
+              "name": "포트폴리오 운용"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301040105_19v2",
+              "name": "위탁운용사 자문사 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301040106_19v2",
+              "name": "주문실행"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301040107_14v1",
+              "name": "펀드 컴플라이언스"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301040108_19v2",
+              "name": "펀드 리스크관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301040109_19v2",
+              "name": "펀드 성과분석"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301040110_19v2",
+              "name": "펀드회계"
+            },
+            {
+              "code": "11",
+              "classification_number": "0301040111_19v2",
+              "name": "펀드 수탁관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "0301040112_19v2",
+              "name": "펀드상품 기획"
+            },
+            {
+              "code": "13",
+              "classification_number": "0301040113_19v2",
+              "name": "펀드등록 관리"
+            }
+          ]
+        },
+        "03010402": {
+          "name_20260427": "주식·채권운용",
+          "occupation_definition": "주식·채권운용은 투자자의 수익창출을 위해 경제, 산업, 기업 등을 분석하여 주식 및 채권의 가치를 평가하고, 이에 대한 투자전략을 수립하고 포트폴리오를 구성·운용하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "0301040202_14v1",
+              "name": "거시경제분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301040203_14v1",
+              "name": "산업분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301040204_14v1",
+              "name": "계량모형분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301040205_14v1",
+              "name": "기업분석"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301040206_14v1",
+              "name": "주식가치평가"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301040207_14v1",
+              "name": "채권가치평가"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301040208_14v1",
+              "name": "주식투자전략 수립"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301040209_14v1",
+              "name": "채권투자전략 수립"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301040210_14v1",
+              "name": "주식·채권 포트폴리오 구성"
+            },
+            {
+              "code": "11",
+              "classification_number": "0301040211_14v1",
+              "name": "주식·채권 리스크 관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "0301040212_14v1",
+              "name": "주식·채권 운용성과 분석"
+            },
+            {
+              "code": "13",
+              "classification_number": "0301040213_16v2",
+              "name": "주식 투자목표 수립"
+            },
+            {
+              "code": "14",
+              "classification_number": "0301040214_16v2",
+              "name": "채권 투자목표 수립"
+            }
+          ]
+        },
+        "03010403": {
+          "name_20260427": "파생상품운용",
+          "occupation_definition": "파생상품운용은 고객과 기업의 리스크 회피 또는 수익 창출을 위해 선물, 옵션, 스왑 등 장내·외 파생상품을 활용하여 효율적인 포트폴리오를 구성하고 투기, 차익, 헤지 등 투자목적에 따라 최적화된 운용업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301040301_14v1",
+              "name": "파생상품 운용목표 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301040302_14v1",
+              "name": "파생상품 운용시스템 개발"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301040304_14v1",
+              "name": "파생상품분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301040305_14v1",
+              "name": "파생상품 운용전략 수립"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301040306_14v1",
+              "name": "파생상품 매매실행"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301040307_14v1",
+              "name": "파생상품 매매관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301040308_14v1",
+              "name": "파생상품 리스크관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301040309_14v1",
+              "name": "파생상품 컴플라이언스"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301040310_14v1",
+              "name": "파생상품 성과평가"
+            },
+            {
+              "code": "11",
+              "classification_number": "0301040311_16v2",
+              "name": "파생상품 시장분석"
+            },
+            {
+              "code": "12",
+              "classification_number": "0301040312_16v2",
+              "name": "파생상품 거래분석"
+            }
+          ]
+        },
+        "03010404": {
+          "name_20260427": "대체투자",
+          "occupation_definition": "대체투자는 주식·채권 등 전통적인 투자에 대비되는 개념으로, 효율적인 수익 창출을 위해 정형화된 공개시장을 통하지 않고 주로 협상을 통해 유가증권·실물자산 등에 투자하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301040401_14v1",
+              "name": "투자시장 분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301040402_14v1",
+              "name": "투자전략 수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301040403_14v1",
+              "name": "투자자금 모집"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301040404_14v1",
+              "name": "투자 발굴 실사"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301040405_14v1",
+              "name": "투자실행"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301040406_14v1",
+              "name": "투자자산 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301040407_14v1",
+              "name": "투자회수"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301040408_14v1",
+              "name": "투자 사무관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301040409_14v1",
+              "name": "투자 성과평가"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301040410_14v1",
+              "name": "투자 리스크관리"
+            }
+          ]
+        },
+        "03010405": {
+          "name_20260427": "신탁자산관리",
+          "occupation_definition": "신탁자산관리는 위탁된 자산의 위탁 목적에 부합하도록 관리 계획을 수립하고 그 자산을 금전, 금전채권, 부동산, 동산, 유가증권 등의 형태로 운용, 보관, 처분하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "0301040502_19v2",
+              "name": "신탁자산관리 기획"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301040503_19v2",
+              "name": "금전신탁관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301040504_19v2",
+              "name": "금전채권신탁관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301040505_19v2",
+              "name": "신탁부동산개발"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301040506_19v2",
+              "name": "실물자산 신탁관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301040507_14v1",
+              "name": "증권신탁관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301040508_14v1",
+              "name": "신탁회계"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301040509_14v1",
+              "name": "신탁리스크관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301040510_14v1",
+              "name": "신탁자산 보관결제"
+            },
+            {
+              "code": "11",
+              "classification_number": "0301040511_19v2",
+              "name": "신탁상품 기획"
+            },
+            {
+              "code": "12",
+              "classification_number": "0301040512_19v2",
+              "name": "신탁상품 출시"
+            }
+          ]
+        }
+      },
+      "030105": {
+        "03010501": {
+          "name_20260427": "결제",
+          "occupation_definition": "결제는 금융거래에서 발생하는 채권과 채무를 해소하기 위하여, 결제당사자 및 결제수단 별로 실행계획을 수립하고, 결제시스템을 통하여 지급함으로써 채권·채무관계를 종결시키는 제반업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301050101_14v1",
+              "name": "결제 기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301050102_14v1",
+              "name": "금융거래 확인"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301050103_14v1",
+              "name": "결제방법 결정"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301050105_14v1",
+              "name": "거액 결제"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301050106_14v1",
+              "name": "증권 결제"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301050107_14v1",
+              "name": "외환 결제"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301050108_14v1",
+              "name": "결제 보고"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301050109_14v1",
+              "name": "결제 마감"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301050110_14v1",
+              "name": "결제위험 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0301050111_16v2",
+              "name": "소액 결제"
+            },
+            {
+              "code": "12",
+              "classification_number": "0301050112_16v2",
+              "name": "금융공동망 결제"
+            }
+          ]
+        },
+        "03010502": {
+          "name_20260427": "채권추심",
+          "occupation_definition": "채권추심은 금융거래나 상거래에서 발생했거나 발생할 가능성이 있는 채권에 대한 손실을 최소화하기 위하여, 적법한 절차와 채권 회수계획에 따라 채무자에 대한 재산조사, 채권에 대한 변제요구 및 법적조치, 변제수령 등을 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301050201_14v1",
+              "name": "채권추심 사전관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301050202_14v1",
+              "name": "채무자 재산조사"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301050203_14v1",
+              "name": "채무자 부실징후 파악"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301050206_16v2",
+              "name": "채권 회수전략 수립"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301050207_16v2",
+              "name": "채권 회수활동"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301050208_14v1",
+              "name": "채권 보전조치"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301050209_14v1",
+              "name": "추심소송"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301050210_14v1",
+              "name": "강제집행"
+            },
+            {
+              "code": "11",
+              "classification_number": "0301050211_16v2",
+              "name": "채무자 상환능력 분석"
+            },
+            {
+              "code": "12",
+              "classification_number": "0301050212_16v2",
+              "name": "채무자 관련 인적 정보 분석"
+            },
+            {
+              "code": "13",
+              "classification_number": "0301050213_16v2",
+              "name": "담보상태 분석"
+            },
+            {
+              "code": "14",
+              "classification_number": "0301050214_16v2",
+              "name": "담보가치 분석"
+            }
+          ]
+        },
+        "03010503": {
+          "name_20260427": "리스크관리",
+          "occupation_definition": "리스크관리는 조직의 지속적인 성장을 위하여 대내외 환경변화에 따른 리스크를 감내 가능한 수준 내에 있도록 일련의 프로세스를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "0301050302_19v2",
+              "name": "리스크 식별"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301050303_14v1",
+              "name": "리스크 평가"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301050304_19v2",
+              "name": "리스크 측정"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301050305_19v2",
+              "name": "자산 건전성 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301050306_19v2",
+              "name": "신용포트폴리오 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301050307_19v2",
+              "name": "적정성 관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301050308_14v1",
+              "name": "위기상황 분석"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301050309_14v1",
+              "name": "리스크관리 모니터링"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301050310_14v1",
+              "name": "위험조정성과평가"
+            },
+            {
+              "code": "11",
+              "classification_number": "0301050311_19v2",
+              "name": "리스크관리 기획"
+            },
+            {
+              "code": "12",
+              "classification_number": "0301050312_19v2",
+              "name": "리스크관리 조직운영"
+            }
+          ]
+        }
+      },
+      "030106": {
+        "03010601": {
+          "name_20260427": "증권거래업무",
+          "occupation_definition": "증권거래업무는 고객의 자산관리와 투자기회 확보를 위해 고객을 발굴하여 상담하고 증권에 관한 조사분석을 통해 투자를 권유하거나 자산설계와 배분을 조언하며 부가적으로 발생하는 제반업무를 처리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301060101_15v2",
+              "name": "증권거래 고객마케팅"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301060102_16v2",
+              "name": "증권거래 투자상담"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301060103_15v2",
+              "name": "증권거래 조사분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301060104_16v3",
+              "name": "국내 증권관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301060105_16v3",
+              "name": "해외 증권관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301060106_14v1",
+              "name": "금융상품 투자중개"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301060107_15v2",
+              "name": "고객자산 포트폴리오 제공"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301060108_14v1",
+              "name": "증권거래 컴플라이언스"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301060109_14v1",
+              "name": "증권거래업무 지원"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301060110_15v2",
+              "name": "증권 계좌관리"
+            }
+          ]
+        },
+        "03010602": {
+          "name_20260427": "외환·파생업무",
+          "occupation_definition": "외환·파생업무란 외환·파생거래를 실행함으로써 공정한 가격 형성에 이바지하고 고객 편의를 증진시킴은 물론 금융 회사의 수익성 제고 및 건전성 유지에 기여하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301060201_24v2",
+              "name": "외환·파생 고객관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301060202_24v3",
+              "name": "외국환 확인업무"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301060203_24v3",
+              "name": "외국환 창구업무"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301060204_24v3",
+              "name": "외환·파생 상품설계 제안"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301060205_24v2",
+              "name": "은행간거래 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301060206_24v2",
+              "name": "대고객거래 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301060207_24v3",
+              "name": "외환·파생 리스크관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301060208_24v2",
+              "name": "외환·파생 후선업무"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301060209_24v2",
+              "name": "외환·파생 조사분석"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301060210_24v3",
+              "name": "외환·파생 업무지원"
+            },
+            {
+              "code": "11",
+              "classification_number": "0301060211_24v3",
+              "name": "외환·파생 컴플라이언스"
+            }
+          ]
+        },
+        "03010603": {
+          "name_20260427": "인수업무",
+          "occupation_definition": "인수업무는 기업의 자금을 조달하기 위하여 자본시장에서 금융투자회사의 책임으로 증권을 발행하고 투자자를 모집하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301060301_14v1",
+              "name": "자금조달 제안"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301060303_14v1",
+              "name": "유동화증권 기초자산 검토"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301060304_15v2",
+              "name": "증권신고서 작성 제출"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301060305_15v2",
+              "name": "유동화증권신고서 작성 제출"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301060306_14v1",
+              "name": "주식 가격 결정"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301060307_14v1",
+              "name": "채권 가격 결정"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301060308_14v1",
+              "name": "주식연계증권 가격 결정"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301060309_15v2",
+              "name": "증권발행"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301060310_15v2",
+              "name": "유동화증권 투자자 모집"
+            },
+            {
+              "code": "11",
+              "classification_number": "0301060311_16v2",
+              "name": "인수대상회사 사전 실사"
+            },
+            {
+              "code": "12",
+              "classification_number": "0301060312_16v2",
+              "name": "인수대상회사 본 실사"
+            }
+          ]
+        },
+        "03010604": {
+          "name_20260427": "증권상장업무",
+          "occupation_definition": "증권상장업무는 상장요건을 충족한 기업이 발행한 주권을 증권시장에서 거래될 수 있도록 상장대상 기업을 발굴하여 상장을 위한 전략을 수립하고 한국거래소 심사를 받아 공모를 수행하여 기업을 상장시키는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301060401_14v1",
+              "name": "상장대상기업 발굴"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301060402_14v1",
+              "name": "상장전략 수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301060404_14v1",
+              "name": "상장심사"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301060405_14v1",
+              "name": "증권신고서 작성 제출"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301060406_16v3",
+              "name": "수요예측(Book Building)"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301060407_15v2",
+              "name": "공모상장"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301060408_15v2",
+              "name": "SPAC상장"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301060409_15v2",
+              "name": "코넥스상장"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301060410_14v1",
+              "name": "상장폐지"
+            },
+            {
+              "code": "11",
+              "classification_number": "0301060411_16v3",
+              "name": "기업가치평가 사전분석"
+            },
+            {
+              "code": "12",
+              "classification_number": "0301060412_16v3",
+              "name": "공모예정가격 산출"
+            }
+          ]
+        },
+        "03010605": {
+          "name_20260427": "외화조달·외화대출업무",
+          "occupation_definition": "외화조달·외화대출업무는 기업 및 금융기관의 외화수요를 충족시키기 위하여 다양한 조달시장과 수단을 발굴하고 조달 인프라를 구축하여 투자자를 관리하며 시장 상황 분석을 통해 주로 해외로부터 외화를 조달하여 공급하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301060501_15v2",
+              "name": "조달 전략 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301060502_14v1",
+              "name": "조달 프로그램 관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301060503_14v1",
+              "name": "투자자 관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301060504_14v1",
+              "name": "채권 발행"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301060505_14v1",
+              "name": "신디케이트론 차입"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301060506_15v2",
+              "name": "단기유동성 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301060507_14v1",
+              "name": "조달 사후관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301060508_14v1",
+              "name": "여신준비"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301060509_14v1",
+              "name": "여신심사약정"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301060510_14v1",
+              "name": "여신실행 사후관리"
+            }
+          ]
+        },
+        "03010606": {
+          "name_20260427": "무역금융업무",
+          "occupation_definition": "무역금융업무는 기업의 원활한 수출입업무 지원을 위하여 무역거래의 진행단계에 따라 필요한 자금 및 서비스를 제공하고 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0301060601_14v1",
+              "name": "수출신용장 통지"
+            },
+            {
+              "code": "02",
+              "classification_number": "0301060602_14v1",
+              "name": "수출신용장 양도"
+            },
+            {
+              "code": "03",
+              "classification_number": "0301060603_15v2",
+              "name": "신용장방식 수출환어음 매입추심"
+            },
+            {
+              "code": "04",
+              "classification_number": "0301060604_15v2",
+              "name": "무신용장방식 수출환어음 매입추심"
+            },
+            {
+              "code": "05",
+              "classification_number": "0301060605_15v2",
+              "name": "수출대금 사후관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0301060606_15v2",
+              "name": "수입신용장 개설"
+            },
+            {
+              "code": "07",
+              "classification_number": "0301060607_15v2",
+              "name": "수입선적서류 인수결제"
+            },
+            {
+              "code": "08",
+              "classification_number": "0301060608_14v1",
+              "name": "외화지급보증 개설"
+            },
+            {
+              "code": "09",
+              "classification_number": "0301060609_14v1",
+              "name": "외화지급보증 지급관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0301060610_14v1",
+              "name": "한국은행 무역금융 취급"
+            }
+          ]
+        }
+      }
+    },
+    "0302": {
+      "030201": {
+        "03020101": {
+          "name_20260427": "보험동향분석",
+          "occupation_definition": "보험동향분석은 보험 상품 시장의 과거, 현재 상태를 진단하고, 미래를 예측하여 보험 상품 개발의 방향을 제시하기 위해 상품시장 수요 분석, 거시 경제 분석, 국내외 사례조사, 예상 시장 분석 등의 활동을 통해 소비자들의 수요에 부합되는 구체 상품 시안을 도출하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0302010101_14v1",
+              "name": "거시 경제 분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "0302010102_14v1",
+              "name": "금융 산업 현황 분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "0302010103_14v1",
+              "name": "보험 소비자 수요 분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "0302010104_14v1",
+              "name": "국내외 보험 시장 현황 분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "0302010105_14v1",
+              "name": "보험 상품 시장성 분석"
+            },
+            {
+              "code": "06",
+              "classification_number": "0302010106_14v1",
+              "name": "상품 개발 전 리스크 분석"
+            },
+            {
+              "code": "07",
+              "classification_number": "0302010107_14v1",
+              "name": "재보험 활용 전략 수립"
+            },
+            {
+              "code": "08",
+              "classification_number": "0302010108_14v1",
+              "name": "보험 상품 마케팅 전략 수립"
+            },
+            {
+              "code": "09",
+              "classification_number": "0302010109_14v1",
+              "name": "보험 상품 개발 제안서 작성"
+            },
+            {
+              "code": "10",
+              "classification_number": "0302010110_14v1",
+              "name": "상품관련 보험회사의 사회적 책임 전략 수립"
+            }
+          ]
+        },
+        "03020102": {
+          "name_20260427": "보험상품개발",
+          "occupation_definition": "보험상품개발은 고객 니즈와 회사의 전략적 목표 달성을 위하여 새로운 상품을 기획, 개발, 모니터링 하는 일련의 업무이다.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0302010201_14v1",
+              "name": "보험상품개발 전략 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0302010202_14v1",
+              "name": "시장 니즈 분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "0302010203_14v1",
+              "name": "보험 상품 디자인"
+            },
+            {
+              "code": "04",
+              "classification_number": "0302010204_14v1",
+              "name": "보험 위험률 개발"
+            },
+            {
+              "code": "05",
+              "classification_number": "0302010205_14v1",
+              "name": "상품 개발안 설정"
+            },
+            {
+              "code": "06",
+              "classification_number": "0302010206_14v1",
+              "name": "보험 상품 인가"
+            },
+            {
+              "code": "07",
+              "classification_number": "0302010207_14v1",
+              "name": "보험 판매 준비"
+            },
+            {
+              "code": "08",
+              "classification_number": "0302010208_14v1",
+              "name": "상품 모니터링"
+            }
+          ]
+        },
+        "03020103": {
+          "name_20260427": "보험계리",
+          "occupation_definition": "보험계리는 주주 등 이해관계자들의 의사결정에 필요한 정보를 제공하기 위하여, 보험과 연금에서 발생 가능한 재무적 영향을 분석하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0302010301_14v1",
+              "name": "보험통계관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "0302010302_14v1",
+              "name": "최적가정 결정"
+            },
+            {
+              "code": "03",
+              "classification_number": "0302010303_14v1",
+              "name": "보험 계약 부채 평가"
+            },
+            {
+              "code": "04",
+              "classification_number": "0302010304_14v1",
+              "name": "손익분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "0302010305_14v1",
+              "name": "회사가치 평가"
+            },
+            {
+              "code": "06",
+              "classification_number": "0302010306_14v1",
+              "name": "지급여력 적정성 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0302010307_14v1",
+              "name": "리스크 관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0302010308_14v1",
+              "name": "계약자배당관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0302010309_14v1",
+              "name": "계리 경영 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0302010310_14v1",
+              "name": "퇴직연금 계리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0302010311_14v1",
+              "name": "재보험 기획 관리"
+            }
+          ]
+        }
+      },
+      "030202": {
+        "03020201": {
+          "name_20260427": "보험모집",
+          "occupation_definition": "고객과 보험회사의 상호이익 달성을 위하여 요구되는 판매전략 수립과 고객상담 지원을 활용하여 보험계약을 체결하는 일련의 업무이다.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0302020101_14v1",
+              "name": "판매전략 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0302020102_14v1",
+              "name": "영업지원 툴(Tool) 개발"
+            },
+            {
+              "code": "03",
+              "classification_number": "0302020103_16v2",
+              "name": "교육 기획"
+            },
+            {
+              "code": "04",
+              "classification_number": "0302020104_14v1",
+              "name": "판매기법 교육"
+            },
+            {
+              "code": "05",
+              "classification_number": "0302020105_14v1",
+              "name": "고객 상담 준비"
+            },
+            {
+              "code": "06",
+              "classification_number": "0302020106_16v2",
+              "name": "고객 상담"
+            },
+            {
+              "code": "08",
+              "classification_number": "0302020108_14v1",
+              "name": "판매 후 사후관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0302020109_16v2",
+              "name": "모집활동 지원"
+            },
+            {
+              "code": "10",
+              "classification_number": "0302020110_16v2",
+              "name": "청약업무 지원"
+            }
+          ]
+        },
+        "03020202": {
+          "name_20260427": "보험계약심사",
+          "occupation_definition": "보험계약심사(언더라이팅)는 보험가입자의 공평성과 보험경영의 안정성에 준하는 최적의 보험계약 인수를 위해 보험대상 의 위험을 선택하여 적절한 위험집단으로 분류하고 이를 통해 보험료 및 가입조건을 결정하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "0302020202_14v1",
+              "name": "신체적 인수위험평가"
+            },
+            {
+              "code": "03",
+              "classification_number": "0302020203_16v2",
+              "name": "환경적 인수위험평가"
+            },
+            {
+              "code": "04",
+              "classification_number": "0302020204_16v2",
+              "name": "재정·도덕적 인수위험평가"
+            },
+            {
+              "code": "05",
+              "classification_number": "0302020205_14v1",
+              "name": "손해보험 인수위험평가"
+            },
+            {
+              "code": "06",
+              "classification_number": "0302020206_16v2",
+              "name": "손해보험 인수조건결정"
+            },
+            {
+              "code": "07",
+              "classification_number": "0302020207_16v2",
+              "name": "심사업무관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0302020208_16v2",
+              "name": "심사업무지원"
+            },
+            {
+              "code": "09",
+              "classification_number": "0302020209_16v2",
+              "name": "재보험 운영관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0302020210_14v1",
+              "name": "역선택 방지"
+            },
+            {
+              "code": "11",
+              "classification_number": "0302020211_16v2",
+              "name": "인보험 인수기준 수립"
+            },
+            {
+              "code": "12",
+              "classification_number": "0302020212_16v2",
+              "name": "재물보험 인수기준 수립"
+            }
+          ]
+        },
+        "03020203": {
+          "name_20260427": "보험계약·보전",
+          "occupation_definition": "보험계약이 체결되어 소멸될 때까지 양질의 보험서비스를 제공하기 위하여 계약의 유지, 변경, 지급 등의 업무를 효율적으로 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0302020301_14v1",
+              "name": "계약보전 전략수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "0302020303_14v1",
+              "name": "계속보험료 입금관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "0302020304_14v1",
+              "name": "계약내용 변경"
+            },
+            {
+              "code": "05",
+              "classification_number": "0302020305_14v1",
+              "name": "계약유지 안내장 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0302020306_16v2",
+              "name": "보유고객 정보관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0302020307_16v2",
+              "name": "통계관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0302020308_14v1",
+              "name": "세금관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0302020309_16v2",
+              "name": "보험계약 채권관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0302020310_16v2",
+              "name": "지급금 기준 수립"
+            },
+            {
+              "code": "11",
+              "classification_number": "0302020311_16v2",
+              "name": "지급금 관리"
+            }
+          ]
+        },
+        "03020204": {
+          "name_20260427": "위험관리",
+          "occupation_definition": "위험관리는 보험회사의 지속경영과 이해관계자의 권익증진을 위하여 발생 가능한 위험을 예측하고 체계화된 시스템으로 관리하는 업무에 종사. (단, 2014년은 보험 모집단계에서 지급단계까지 한정해서 개발한다)",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0302020401_14v1",
+              "name": "위험관리 전략수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "0302020402_16v2",
+              "name": "불완전판매예방"
+            },
+            {
+              "code": "03",
+              "classification_number": "0302020403_14v1",
+              "name": "정보보호"
+            },
+            {
+              "code": "05",
+              "classification_number": "0302020405_16v2",
+              "name": "위험처리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0302020406_16v2",
+              "name": "금융사고관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0302020407_14v1",
+              "name": "평가기준 개선"
+            },
+            {
+              "code": "08",
+              "classification_number": "0302020408_14v1",
+              "name": "위험관리 교육"
+            },
+            {
+              "code": "09",
+              "classification_number": "0302020409_16v2",
+              "name": "재물보험 위험분석"
+            },
+            {
+              "code": "10",
+              "classification_number": "0302020410_16v2",
+              "name": "인보험 위험분석"
+            }
+          ]
+        }
+      },
+      "030203": {
+        "03020301": {
+          "name_20260427": "재물손해사정",
+          "occupation_definition": "재물손해사정( 1. 화재·특종 2. 배상책임 3. 해상·항공보험)은 공정하고 투명한 손해액산정과 보험금지급을 위하여 재산과 물건 손해에 대한 보험관련 법규와 약관을 근거로 전문적인 능력과 지식을 활용하여 보험사고의 조사∙평가∙조정하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0302030101_16v2",
+              "name": "사고접수"
+            },
+            {
+              "code": "02",
+              "classification_number": "0302030102_16v2",
+              "name": "계약내용 확인"
+            },
+            {
+              "code": "03",
+              "classification_number": "0302030103_14v1",
+              "name": "현장조사"
+            },
+            {
+              "code": "05",
+              "classification_number": "0302030105_14v1",
+              "name": "보험금 사정"
+            },
+            {
+              "code": "06",
+              "classification_number": "0302030106_16v2",
+              "name": "민원처리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0302030107_16v2",
+              "name": "보험자대위"
+            },
+            {
+              "code": "08",
+              "classification_number": "0302030108_14v1",
+              "name": "재보험"
+            },
+            {
+              "code": "09",
+              "classification_number": "0302030109_14v1",
+              "name": "소송 처리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0302030110_16v2",
+              "name": "재물손해사정 기획관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0302030111_16v2",
+              "name": "적하·항공보험 손해액 산정"
+            },
+            {
+              "code": "12",
+              "classification_number": "0302030112_16v2",
+              "name": "선박보험 손해액 산정"
+            },
+            {
+              "code": "13",
+              "classification_number": "0302030113_16v2",
+              "name": "특종보험 손해액 산정"
+            },
+            {
+              "code": "14",
+              "classification_number": "0302030114_16v2",
+              "name": "화재보험 손해액 산정"
+            }
+          ]
+        },
+        "03020302": {
+          "name_20260427": "차량손해사정",
+          "occupation_definition": "차량손해사정은 자동차보험 사고로 발생된 자기차량 및 배상책임 피해물의 손해액 산출을 위해 요구되는 전문 지식을 활용하여 공정한 손해사정 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0302030201_14v1",
+              "name": "사고접수"
+            },
+            {
+              "code": "02",
+              "classification_number": "0302030202_14v1",
+              "name": "계약내용 확인"
+            },
+            {
+              "code": "04",
+              "classification_number": "0302030204_16v2",
+              "name": "피해물 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "0302030206_16v2",
+              "name": "고객안내 서비스"
+            },
+            {
+              "code": "07",
+              "classification_number": "0302030207_16v2",
+              "name": "민원처리"
+            },
+            {
+              "code": "08",
+              "classification_number": "0302030208_16v2",
+              "name": "구상처리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0302030209_16v2",
+              "name": "차량손해사정 기획 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0302030210_16v2",
+              "name": "차량사고 현장조사"
+            },
+            {
+              "code": "11",
+              "classification_number": "0302030211_16v2",
+              "name": "기타 피해물 현장조사"
+            },
+            {
+              "code": "12",
+              "classification_number": "0302030212_16v2",
+              "name": "차량손해액 산정"
+            },
+            {
+              "code": "13",
+              "classification_number": "0302030213_16v2",
+              "name": "특수차량 손해액 산정"
+            },
+            {
+              "code": "14",
+              "classification_number": "0302030214_16v2",
+              "name": "기타피해물 손해액 산정"
+            }
+          ]
+        },
+        "03020303": {
+          "name_20260427": "신체손해사정",
+          "occupation_definition": "신체손해사정은 사람의 생명과 신체에 관한 보험에 대하여 보험사고와 관련된 안내, 접수, 보험약관 및 관계법규적용의 적정성 판단, 손해 및 보험금의 사정과 관련된 직무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "0302030301_14v1",
+              "name": "보험사고 접수"
+            },
+            {
+              "code": "03",
+              "classification_number": "0302030303_14v1",
+              "name": "메디칼 심사"
+            },
+            {
+              "code": "06",
+              "classification_number": "0302030306_14v1",
+              "name": "민원처리"
+            },
+            {
+              "code": "07",
+              "classification_number": "0302030307_14v1",
+              "name": "재보험"
+            },
+            {
+              "code": "08",
+              "classification_number": "0302030308_16v2",
+              "name": "소송처리"
+            },
+            {
+              "code": "09",
+              "classification_number": "0302030309_16v2",
+              "name": "구상처리"
+            },
+            {
+              "code": "10",
+              "classification_number": "0302030310_16v2",
+              "name": "신체손해사정 기획관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "0302030311_16v2",
+              "name": "인보험 현장조사"
+            },
+            {
+              "code": "12",
+              "classification_number": "0302030312_16v2",
+              "name": "배상책임 현장조사"
+            },
+            {
+              "code": "13",
+              "classification_number": "0302030313_16v2",
+              "name": "보험금 심사"
+            },
+            {
+              "code": "14",
+              "classification_number": "0302030314_16v2",
+              "name": "보험금 산출"
+            },
+            {
+              "code": "15",
+              "classification_number": "0302030315_16v2",
+              "name": "합의금 산출요소 파악"
+            },
+            {
+              "code": "16",
+              "classification_number": "0302030316_16v2",
+              "name": "합의금 산출 후 지급"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

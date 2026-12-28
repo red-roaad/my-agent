@@ -1,0 +1,4267 @@
+{
+  "24": {
+    "2401": {
+      "240101": {
+        "24010101": {
+          "name_20260427": "수도작재배",
+          "occupation_definition": "수도작재배는 모내기, 직파 및 친환경 등 재배유형과 기술을 선택하고 이에 따라 소비자 기호, 시장 구조 및 경영여건에 맞는 벼 품종을 선택하여 파종 육묘 또는 직파 파종 후 시비관리, 잡초방제, 병해충관리, 재해관리, 논 물 관리 등을 통해 벼를 재배하고 적정 시기에 수확하여 수확물을 건조, 저장하며, 수도작 농가 운영을 위한 경영관리의 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2401010101_22v3",
+              "name": "수도작 재배계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2401010102_22v3",
+              "name": "수도작 경운 정지"
+            },
+            {
+              "code": "04",
+              "classification_number": "2401010104_22v4",
+              "name": "수도작 모내기 시비관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2401010105_22v3",
+              "name": "수도작 잡초방제"
+            },
+            {
+              "code": "06",
+              "classification_number": "2401010106_22v4",
+              "name": "수도작 병해충관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2401010107_22v3",
+              "name": "수도작 재해관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2401010108_22v4",
+              "name": "수도작 논 물 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2401010109_22v3",
+              "name": "수도작 수확 후 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2401010110_22v4",
+              "name": "수도작 경영관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2401010113_22v4",
+              "name": "수도작 인증관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2401010114_22v4",
+              "name": "수도작 파종 준비"
+            },
+            {
+              "code": "15",
+              "classification_number": "2401010115_22v4",
+              "name": "수도작 파종 관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2401010116_22v4",
+              "name": "수도작 직파 품종선택"
+            },
+            {
+              "code": "17",
+              "classification_number": "2401010117_22v4",
+              "name": "수도작 직파 파종 후 관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "2401010118_22v4",
+              "name": "친환경 수도작 시비 잡초 관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "2401010119_22v4",
+              "name": "친환경 수도작 농자재 이용"
+            }
+          ]
+        },
+        "24010102": {
+          "name_20260427": "전특작재배",
+          "occupation_definition": "전작재배는 수요조사 분석을 토대로 재배계획을 수립하고, 우수 전작물을 생산하기 위하여 토양·파종·생육·병해충 관리를 수행하며, 재배에 필요한 시설과 농기자재 관리, 인증관리, 경영관리의 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2401010201_17v3",
+              "name": "전작물 수요조사"
+            },
+            {
+              "code": "02",
+              "classification_number": "2401010202_17v3",
+              "name": "전작 재배계획수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "2401010203_17v3",
+              "name": "전작 토양관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2401010204_17v3",
+              "name": "전작 파종육묘관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2401010205_17v3",
+              "name": "전작 생육관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2401010208_17v3",
+              "name": "전작 시설농기자재관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2401010209_17v3",
+              "name": "전작 인증관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2401010210_17v3",
+              "name": "전작 경영관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2401010211_17v1",
+              "name": "전작 종묘관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2401010212_17v1",
+              "name": "전작 잡초관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2401010213_17v3",
+              "name": "전작 병해관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2401010214_17v3",
+              "name": "전작 충해관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2401010215_17v3",
+              "name": "전작 수확관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2401010216_17v3",
+              "name": "전작 생산물관리"
+            }
+          ]
+        },
+        "24010103": {
+          "name_20260427": "채소재배",
+          "occupation_definition": "채소재배는 채소 품목별 재배 계획에 따라 육묘, 재배포장관리, 재배관리, 재배시설관리, 수경재배, 생리장해 및 병해충관리를 실시하여 품질 좋은 채소 작물을 수확하여 출하하며, 그 과정에서 필요한 채소재배 장비자재 관리와 재배농장의 효율적 운영을 위한 경영관리를 실시하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "2401010302_22v4",
+              "name": "채소재배포장 준비"
+            },
+            {
+              "code": "06",
+              "classification_number": "2401010306_22v4",
+              "name": "채소생리장해관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2401010308_14v2",
+              "name": "채소수확관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2401010309_14v2",
+              "name": "채소재배장비자재관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2401010311_16v3",
+              "name": "채소육묘 준비"
+            },
+            {
+              "code": "12",
+              "classification_number": "2401010312_16v3",
+              "name": "채소육묘"
+            },
+            {
+              "code": "13",
+              "classification_number": "2401010313_22v4",
+              "name": "채소 정식 포장관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2401010314_22v4",
+              "name": "채소재배관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2401010316_16v3",
+              "name": "채소 재배시설 설치"
+            },
+            {
+              "code": "17",
+              "classification_number": "2401010317_22v4",
+              "name": "채소 재배시설 관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "2401010318_16v3",
+              "name": "채소 수경재배 준비"
+            },
+            {
+              "code": "19",
+              "classification_number": "2401010319_16v3",
+              "name": "채소 수경재배 관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "2401010320_22v4",
+              "name": "채소 병해 관리"
+            },
+            {
+              "code": "21",
+              "classification_number": "2401010321_16v3",
+              "name": "채소 충해 관리"
+            },
+            {
+              "code": "22",
+              "classification_number": "2401010322_16v3",
+              "name": "채소 경영관리"
+            },
+            {
+              "code": "23",
+              "classification_number": "2401010323_16v3",
+              "name": "채소 인증관리"
+            }
+          ]
+        },
+        "24010104": {
+          "name_20260427": "과수재배",
+          "occupation_definition": "과수재배는 적지에 과원을 조성하여 기상재해를 최소화하고, 과종별 생육단계에 따라 영양번식, 토양관리, 정지전정, 결실관리, 생리장해관리 및 병해충잡초관리를 통해 고품질의 생산성 높은 과일을 생산하며, 수확후관리, 안전성관리를 통해 과원을 안정적으로 운영하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2401010401_20v3",
+              "name": "과원 조성"
+            },
+            {
+              "code": "02",
+              "classification_number": "2401010402_20v3",
+              "name": "과수 기상재해관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2401010403_20v3",
+              "name": "과수 영양번식"
+            },
+            {
+              "code": "04",
+              "classification_number": "2401010404_14v2",
+              "name": "과수 토양관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2401010405_14v2",
+              "name": "과수 정지전정"
+            },
+            {
+              "code": "06",
+              "classification_number": "2401010406_20v3",
+              "name": "과수 결실관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2401010407_20v3",
+              "name": "과수 생리장해관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2401010408_20v3",
+              "name": "과수 병해충잡초관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2401010409_14v2",
+              "name": "과수 수확후관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2401010410_14v2",
+              "name": "과수 유통관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2401010411_20v3",
+              "name": "과수 안전성관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2401010412_20v1",
+              "name": "과수 스마트팜 운영"
+            }
+          ]
+        },
+        "24010105": {
+          "name_20260427": "화훼재배",
+          "occupation_definition": "화훼재배는 기호도에 민감한 작물이므로 소비 시장과 재배 환경을 분석하여 재배 작물에 적합한 토양, 시설을 확보하고, 재배계획을 수립하여 우수한 화훼 작물을 수확하기 위해 환경관리, 개화조절, 병해충 관리를 통해 수확하며, 유통과 효과적인 이용을 통해 경쟁력 있는 화훼 농가를 운영하고, 경영 결과를 평가하는 등의 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2401010501_14v2",
+              "name": "화훼 재배계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2401010502_20v3",
+              "name": "화훼 번식"
+            },
+            {
+              "code": "03",
+              "classification_number": "2401010503_20v3",
+              "name": "화훼 토양관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2401010504_20v3",
+              "name": "화훼 재배관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2401010505_14v2",
+              "name": "화훼 병해충관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2401010507_20v3",
+              "name": "화훼 개화조절"
+            },
+            {
+              "code": "09",
+              "classification_number": "2401010509_20v3",
+              "name": "화훼 수확 후 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2401010510_20v3",
+              "name": "화훼 이용"
+            },
+            {
+              "code": "11",
+              "classification_number": "2401010511_20v3",
+              "name": "화훼 판매관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2401010512_20v3",
+              "name": "화훼 경영관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2401010513_20v3",
+              "name": "화훼재배 환경관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2401010514_20v1",
+              "name": "화훼 생리장해관리"
+            }
+          ]
+        },
+        "24010106": {
+          "name_20260427": "버섯재배",
+          "occupation_definition": "버섯재배는 자실체를 형성하는 균류를 인공적으로 생산하는 것으로 버섯의 종류 및 재배방식에 따라 종균관리, 배지조제, 배지살균, 종균접종, 배양관리 및 생육환경관리를 통해 버섯을 생산하며, 안전적인 생산과 출하를 위해 수확후관리, 병해충관리 및 재배시설장비관리를 실시하고, 품질관리를 위해 각종 인증관리를 실시하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "2401010602_22v3",
+              "name": "버섯배지조제"
+            },
+            {
+              "code": "03",
+              "classification_number": "2401010603_16v2",
+              "name": "버섯배지살균"
+            },
+            {
+              "code": "04",
+              "classification_number": "2401010604_16v2",
+              "name": "버섯종균접종"
+            },
+            {
+              "code": "05",
+              "classification_number": "2401010605_22v3",
+              "name": "버섯균배양관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2401010607_22v3",
+              "name": "버섯 수확후 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2401010609_22v3",
+              "name": "버섯재배시설장비관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2401010611_22v3",
+              "name": "버섯 균주 관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2401010612_22v3",
+              "name": "버섯 종균 관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2401010613_16v2",
+              "name": "버섯 품종 육종"
+            },
+            {
+              "code": "14",
+              "classification_number": "2401010614_22v3",
+              "name": "버섯 생육환경 관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2401010615_22v3",
+              "name": "버섯 수확후배지 관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2401010616_22v3",
+              "name": "버섯 병해충 관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2401010617_16v2",
+              "name": "버섯 생리장해 관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "2401010618_22v3",
+              "name": "버섯 인증관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "2401010619_16v2",
+              "name": "버섯 경영관리"
+            }
+          ]
+        },
+        "24010107": {
+          "name_20260427": "특용작물재배",
+          "occupation_definition": "특용작물재배란 약용작물, 유지작물, 기호작물, 향신료작물, 산업원료작물 등의 생육환경과 시장에 대한 분석결과를 토대로 재배계획을 수립하고 파종, 육묘, 정식, 생육, 병충해와 재해관리를 수행하며, 재배생산에 필요한 농자재관리, 인증관리, 경영관리의 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2401010701_17v1",
+              "name": "특용작물 시장조사"
+            },
+            {
+              "code": "02",
+              "classification_number": "2401010702_17v1",
+              "name": "특용작물 재배계획수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "2401010703_17v1",
+              "name": "특용작물 토양관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2401010704_17v1",
+              "name": "특용작물 시비관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2401010705_17v1",
+              "name": "특용작물 파종관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2401010706_17v1",
+              "name": "특용작물 육묘정식관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2401010707_17v1",
+              "name": "특용작물 생육관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2401010708_17v1",
+              "name": "특용작물 잡초관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2401010709_17v1",
+              "name": "특용작물 병해충관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2401010710_17v1",
+              "name": "특용작물 재해관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2401010711_17v1",
+              "name": "특용작물 수확관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2401010712_17v1",
+              "name": "특용작물 시설관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2401010713_17v1",
+              "name": "특용작물 농기자재관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2401010714_17v1",
+              "name": "특용작물 품질관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2401010715_17v1",
+              "name": "특용작물 인증관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2401010716_17v1",
+              "name": "특용작물 경영관리"
+            }
+          ]
+        },
+        "24010108": {
+          "name_20260427": "시설원예",
+          "occupation_definition": "'시설원예'는 시설을 통해 재배하는 원예작물에 대한 이해를 바탕으로 적합한 시설을 설치하고 시설 내 생육환경을 제어 및 관리하는 작업을 수행하는 업무에 종사",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2401010801_23v2",
+              "name": "시설원예 영농계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2401010802_23v2",
+              "name": "시설원예 시설계획수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "2401010803_17v1",
+              "name": "시설원예 시설설치"
+            },
+            {
+              "code": "04",
+              "classification_number": "2401010804_23v2",
+              "name": "시설원예 시설관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2401010805_17v1",
+              "name": "시설원예 복합환경관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2401010806_17v1",
+              "name": "시설원예 수경재배관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2401010807_23v2",
+              "name": "시설원예 병해충관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2401010808_17v1",
+              "name": "시설원예 생리장해관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2401010809_17v1",
+              "name": "시설원예 공정육묘관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2401010810_23v2",
+              "name": "시설원예 스마트팜운영"
+            }
+          ]
+        },
+        "24010109": {
+          "name_20260427": "유기재배",
+          "occupation_definition": "‘유기재배’는 유기농업의 환경분석, 생산계획 수립 등을 통해 유기재배를 준비하고, 토양 관리를 기초로 종자 종묘관리, 생육 관리, 병해충 관리, 수확 관리, 경영·인증관리 등을 하여 유기농산물을 생산하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2401010901_22v2",
+              "name": "유기재배 준비"
+            },
+            {
+              "code": "02",
+              "classification_number": "2401010902_22v2",
+              "name": "유기재배 토양관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2401010903_17v1",
+              "name": "유기재배 종자 종묘관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2401010904_22v2",
+              "name": "유기재배 생육관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2401010905_17v1",
+              "name": "유기재배 잡초관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2401010906_22v2",
+              "name": "유기재배 병해관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2401010907_22v2",
+              "name": "유기재배 충해관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2401010908_22v2",
+              "name": "유기재배 수확관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2401010909_22v2",
+              "name": "유기재배 농자재 제조"
+            },
+            {
+              "code": "10",
+              "classification_number": "2401010910_22v2",
+              "name": "유기재배 경영관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2401010911_22v2",
+              "name": "유기재배 인증관리"
+            }
+          ]
+        }
+      },
+      "240102": {
+        "24010201": {
+          "name_20260427": "종자계획",
+          "occupation_definition": "종자계획은 작물 및 종자산업 현황분석을 통하여 파악한 종자산업 전반에 관한 기초자료와 관련기술, 법령정보 및 종자수요 예측을 바탕으로 기업 또는 국가차원의 종자산업을 계획하고 경영하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2401020101_20v3",
+              "name": "작물생산현황분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "2401020102_20v3",
+              "name": "종자산업구조분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "2401020103_20v3",
+              "name": "종자산업현황분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "2401020104_20v3",
+              "name": "종자수출입현황분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "2401020105_20v3",
+              "name": "종자수요예측"
+            },
+            {
+              "code": "06",
+              "classification_number": "2401020106_20v3",
+              "name": "종자기술분석"
+            },
+            {
+              "code": "07",
+              "classification_number": "2401020107_20v3",
+              "name": "종자법령제도검토"
+            },
+            {
+              "code": "08",
+              "classification_number": "2401020108_20v3",
+              "name": "종자산업설비분석"
+            },
+            {
+              "code": "09",
+              "classification_number": "2401020109_20v3",
+              "name": "종자산업경영분석"
+            }
+          ]
+        },
+        "24010202": {
+          "name_20260427": "육종",
+          "occupation_definition": "육종은 인류가 경제적 이용의 목적으로 다양한 식물 유전자원을 확보관리하고 여러가지 유전육종 방법을 이용하여 새로운 품종을 육성하고 증식, 보급하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2401020201_24v5",
+              "name": "육종계획수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "2401020203_24v5",
+              "name": "도입육종실행관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2401020211_24v5",
+              "name": "품종등록 유지관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2401020212_24v5",
+              "name": "유전자원수집평가관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2401020213_18v4",
+              "name": "유전자원재배보존관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2401020214_24v5",
+              "name": "인공교배실행관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2401020215_18v4",
+              "name": "교배육종실행관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2401020216_18v4",
+              "name": "원연교배육종실행관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2401020217_18v4",
+              "name": "영양번식작물육종실행관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "2401020218_18v4",
+              "name": "자식성잡종강세육종실행관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "2401020219_18v4",
+              "name": "타식성잡종강세육종실행관리"
+            },
+            {
+              "code": "21",
+              "classification_number": "2401020221_18v4",
+              "name": "돌연변이육종 실행관리"
+            },
+            {
+              "code": "22",
+              "classification_number": "2401020222_18v4",
+              "name": "반수체육종실행관리"
+            },
+            {
+              "code": "23",
+              "classification_number": "2401020223_18v4",
+              "name": "배수체육종 실행관리"
+            },
+            {
+              "code": "25",
+              "classification_number": "2401020225_24v5",
+              "name": "분자표지육종 실행관리"
+            },
+            {
+              "code": "27",
+              "classification_number": "2401020227_24v5",
+              "name": "형질전환육종 실행관리"
+            },
+            {
+              "code": "28",
+              "classification_number": "2401020228_24v5",
+              "name": "육성계통 특성검정"
+            },
+            {
+              "code": "29",
+              "classification_number": "2401020229_18v4",
+              "name": "선발계통 성능검정"
+            },
+            {
+              "code": "30",
+              "classification_number": "2401020230_24v2",
+              "name": "육종재료 보존관리"
+            },
+            {
+              "code": "31",
+              "classification_number": "2401020231_18v1",
+              "name": "육종포장 재배관리"
+            },
+            {
+              "code": "32",
+              "classification_number": "2401020232_24v2",
+              "name": "생명공학육종준비관리"
+            }
+          ]
+        },
+        "24010203": {
+          "name_20260427": "종자생산",
+          "occupation_definition": "종자생산이란 증식용 또는 재배용으로 쓰이는 씨앗, 묘목 또는 잎, 줄기, 뿌리 등의 영양체를 사용자가 필요로 하는 제품으로 만들어 내기 위하여 채종포장을 선정하고 적절한 기술을 적용하여 증식한 수확물을 조제 · 검사 · 개선 · 저장하고 품질요건을 갖추어 출하하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2401020301_20v5",
+              "name": "종자생산계획"
+            },
+            {
+              "code": "02",
+              "classification_number": "2401020302_20v5",
+              "name": "씨앗생산포장 선정"
+            },
+            {
+              "code": "05",
+              "classification_number": "2401020305_20v5",
+              "name": "씨앗생산포장 검사"
+            },
+            {
+              "code": "08",
+              "classification_number": "2401020308_20v5",
+              "name": "씨앗 부가가치 제고"
+            },
+            {
+              "code": "14",
+              "classification_number": "2401020314_18v4",
+              "name": "씨앗 생산 재배계획 및 모본육묘"
+            },
+            {
+              "code": "15",
+              "classification_number": "2401020315_18v4",
+              "name": "씨앗생산포장 재배관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2401020316_20v5",
+              "name": "씨앗생산포장 결실관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2401020317_18v4",
+              "name": "씨앗 유전순도 확보"
+            },
+            {
+              "code": "18",
+              "classification_number": "2401020318_18v4",
+              "name": "씨앗 수확"
+            },
+            {
+              "code": "19",
+              "classification_number": "2401020319_20v5",
+              "name": "씨앗 현장조제"
+            },
+            {
+              "code": "20",
+              "classification_number": "2401020320_20v5",
+              "name": "씨앗 수납정선"
+            },
+            {
+              "code": "21",
+              "classification_number": "2401020321_20v5",
+              "name": "씨앗 저장·포장·출하관리"
+            },
+            {
+              "code": "22",
+              "classification_number": "2401020322_18v4",
+              "name": "씨앗 생리적 특성 검사"
+            },
+            {
+              "code": "23",
+              "classification_number": "2401020323_20v5",
+              "name": "씨앗 순도 및 건전도 검사"
+            },
+            {
+              "code": "28",
+              "classification_number": "2401020328_20v2",
+              "name": "조직배양묘 생산"
+            },
+            {
+              "code": "29",
+              "classification_number": "2401020329_20v2",
+              "name": "묘목 모본포장 조성관리"
+            },
+            {
+              "code": "30",
+              "classification_number": "2401020330_20v5",
+              "name": "묘목 생산"
+            },
+            {
+              "code": "31",
+              "classification_number": "2401020331_20v5",
+              "name": "묘목 수확-저장-출하"
+            },
+            {
+              "code": "32",
+              "classification_number": "2401020332_20v2",
+              "name": "영양체묘 모본 확보 유지관리"
+            },
+            {
+              "code": "33",
+              "classification_number": "2401020333_20v2",
+              "name": "영양체묘 생산"
+            },
+            {
+              "code": "34",
+              "classification_number": "2401020334_20v2",
+              "name": "영양체묘 수확저장출하"
+            }
+          ]
+        },
+        "24010204": {
+          "name_20260427": "종자유통보급",
+          "occupation_definition": "종자유통보급은 종자(씨앗, 묘목, 영양체 등)를 소비자에게 공급하기 위해 국내외 시장 조사, 종자시장개발, 품종 홍보, 종자 판매, 종자수출 및 판매후 종자관리 등에 관련된 제반 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2401020401_22v3",
+              "name": "종자유통사업계획수립"
+            },
+            {
+              "code": "11",
+              "classification_number": "2401020411_22v4",
+              "name": "품종적응성 관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2401020412_16v3",
+              "name": "시장개발 유통전략 수립"
+            },
+            {
+              "code": "13",
+              "classification_number": "2401020413_16v3",
+              "name": "종자홍보물 활용"
+            },
+            {
+              "code": "14",
+              "classification_number": "2401020414_16v3",
+              "name": "재배매뉴얼 작성"
+            },
+            {
+              "code": "15",
+              "classification_number": "2401020415_16v3",
+              "name": "종자판매 관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2401020416_22v4",
+              "name": "공공기관 보급종자 관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "2401020419_16v3",
+              "name": "종자민원 관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "2401020420_16v3",
+              "name": "판매 후 재배환경 대응관리"
+            },
+            {
+              "code": "23",
+              "classification_number": "2401020423_22v4",
+              "name": "종자유통 현황조사"
+            },
+            {
+              "code": "24",
+              "classification_number": "2401020424_22v4",
+              "name": "종자수출 업무관리"
+            },
+            {
+              "code": "25",
+              "classification_number": "2401020425_22v4",
+              "name": "종자유통 법규업무 관리"
+            }
+          ]
+        }
+      },
+      "240103": {
+        "24010301": {
+          "name_20260427": "농촌체험상품개발",
+          "occupation_definition": "농촌체험상품개발은 농촌주민이 체험객들을 대상으로 농촌자원을 활용하여 농업농촌의 다원적 가치를 창출하기 위해서 자원발굴조사, 시장분석, 기획, 개발전략 수립, 사업성분석, 마케팅, 실행전략 수립, 공간 및 시설 개발, 평가개선의 전체 과정을 통해 유무형의 농촌체험상품 및 프로그램을 개발하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2401030101_14v1",
+              "name": "농촌 공동체 소통"
+            },
+            {
+              "code": "02",
+              "classification_number": "2401030102_14v1",
+              "name": "농촌체험상품 시장분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "2401030103_14v1",
+              "name": "농촌체험상품 자원발굴조사"
+            },
+            {
+              "code": "04",
+              "classification_number": "2401030104_14v1",
+              "name": "농촌체험상품 기획"
+            },
+            {
+              "code": "05",
+              "classification_number": "2401030105_14v1",
+              "name": "농촌체험상품 개발전략 수립"
+            },
+            {
+              "code": "06",
+              "classification_number": "2401030106_14v1",
+              "name": "농촌체험상품 사업성분석"
+            },
+            {
+              "code": "07",
+              "classification_number": "2401030107_14v1",
+              "name": "농촌체험상품 마케팅"
+            },
+            {
+              "code": "08",
+              "classification_number": "2401030108_14v1",
+              "name": "농촌체험상품 실행전략 수립"
+            },
+            {
+              "code": "09",
+              "classification_number": "2401030109_14v1",
+              "name": "농촌체험 공간 시설 개발"
+            },
+            {
+              "code": "10",
+              "classification_number": "2401030110_14v1",
+              "name": "농촌체험상품 평가개선"
+            }
+          ]
+        },
+        "24010302": {
+          "name_20260427": "농촌체험시설운영",
+          "occupation_definition": "농촌체험시설운영은 농촌체험 프로그램을 운영하는 농가, 마을, 법인, 기타 농촌조직이 농촌체험시설을 효율적으로 운영하기 위한 계획을 수립하고, 각종 농촌체험 프로그램의 운영, 시설 및 환경관리, 안전관리, 인력관리, 홍보, 고객관리, 재무회계관리, 서비스 품질 관리, 성과관리 등의 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2401030201_14v1",
+              "name": "농촌체험시설운영계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2401030202_14v1",
+              "name": "농촌체험시설환경관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2401030203_14v1",
+              "name": "농촌체험프로그램운영관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2401030204_14v1",
+              "name": "농촌체험시설안전관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2401030205_14v1",
+              "name": "농촌체험시설인력관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2401030206_14v1",
+              "name": "농촌체험시설홍보고객관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2401030207_14v1",
+              "name": "농촌체험시설재무회계관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2401030208_14v1",
+              "name": "농촌체험시설서비스품질관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2401030209_14v1",
+              "name": "농촌체험시설행정업무관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2401030210_14v1",
+              "name": "농촌체험시설성과관리"
+            }
+          ]
+        },
+        "24010303": {
+          "name_20260427": "농업환경개선",
+          "occupation_definition": "농업환경개선은 농업 생산성을 높이고, 이와 관련된 농업의 공익적 기능을 증진시키고, 지속가능한 작물생산환경을 유지 개선하기 위하여 토양, 물, 기상 등 농업환경기본요소를 효율적으로 활용하고, 농업자재 이용 및 작물재배관리기술을 환경친화적 방법으로 개선하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2401030301_20v3",
+              "name": "농업환경요소 정보수집 분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "2401030302_20v3",
+              "name": "영농기술 환경영향 분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "2401030303_14v2",
+              "name": "농업자재 특성 분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "2401030304_20v3",
+              "name": "농업환경 관리계획 수립"
+            },
+            {
+              "code": "05",
+              "classification_number": "2401030305_14v2",
+              "name": "농경지 토양환경 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2401030306_14v2",
+              "name": "농경지 물 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2401030307_14v2",
+              "name": "작물영양장애 발생 대응관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2401030308_14v2",
+              "name": "작물병해충 발생 대응관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2401030309_20v3",
+              "name": "기상재해 대응관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2401030310_14v2",
+              "name": "친환경농산물 생산 환경관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2401030311_14v2",
+              "name": "농업환경 보전관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2401030312_20v3",
+              "name": "농축산 부산물 관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2401030313_14v2",
+              "name": "농업환경 개선효과 분석 평가"
+            }
+          ]
+        },
+        "24010304": {
+          "name_20260427": "농산물품질관리",
+          "occupation_definition": "농산물품질관리란 농산물의 품질 향상과 유통 효율화를 위하여 농산물 출하, 유통, 판매 과정에서 수확후 처리, 저장, 선별, 포장, 표준규격 출하, 상품관리 등의 농산물 품질을 관리하는 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2401030401_16v1",
+              "name": "농산물 생산 수확 관리 지원"
+            },
+            {
+              "code": "02",
+              "classification_number": "2401030402_16v1",
+              "name": "농산물 확보체계 구축"
+            },
+            {
+              "code": "03",
+              "classification_number": "2401030403_22v2",
+              "name": "농산물 수확 후 처리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2401030404_16v1",
+              "name": "농산물 저장"
+            },
+            {
+              "code": "05",
+              "classification_number": "2401030405_16v1",
+              "name": "농산물 선별"
+            },
+            {
+              "code": "06",
+              "classification_number": "2401030406_16v1",
+              "name": "신선편이 농산물 가공"
+            },
+            {
+              "code": "07",
+              "classification_number": "2401030407_16v1",
+              "name": "농산물 포장"
+            },
+            {
+              "code": "08",
+              "classification_number": "2401030408_22v2",
+              "name": "농산물 표시"
+            },
+            {
+              "code": "09",
+              "classification_number": "2401030409_22v2",
+              "name": "농산물 안전성 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2401030410_16v1",
+              "name": "농산물 출하"
+            },
+            {
+              "code": "11",
+              "classification_number": "2401030411_16v1",
+              "name": "농산물 수송관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2401030412_16v1",
+              "name": "농산물 품질평가"
+            },
+            {
+              "code": "13",
+              "classification_number": "2401030413_16v1",
+              "name": "소비지 상품 관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2401030414_16v1",
+              "name": "작업장 위생관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2401030415_22v2",
+              "name": "농산물 품질유지 시설장비 운용"
+            },
+            {
+              "code": "16",
+              "classification_number": "2401030416_16v1",
+              "name": "농산물 인증관리"
+            }
+          ]
+        }
+      },
+      "240104": {
+        "24010401": {
+          "name_20260427": "단위화훼장식",
+          "occupation_definition": "단위화훼장식은 화훼류를 주 재료로 하여 고객의 요구에 맞게 화훼장식물을 기획, 제작, 디자인, 판매, 유지 및 관리하여 미적가치와 경제적 효용가치를 창출하는 업무에 종사.",
+          "units": [
+            {
+              "code": "07",
+              "classification_number": "2401040107_19v3",
+              "name": "화훼장식 배송유통 관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2401040108_14v1",
+              "name": "화훼장식 매장 운영 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2401040109_19v2",
+              "name": "화훼장식 신상품개발"
+            },
+            {
+              "code": "11",
+              "classification_number": "2401040111_19v3",
+              "name": "화훼장식 기초조사"
+            },
+            {
+              "code": "12",
+              "classification_number": "2401040112_19v3",
+              "name": "화훼장식 상품기획"
+            },
+            {
+              "code": "13",
+              "classification_number": "2401040113_19v3",
+              "name": "화훼장식 절화상품 재료 구매"
+            },
+            {
+              "code": "14",
+              "classification_number": "2401040114_19v3",
+              "name": "화훼장식 절화 기본상품 제작"
+            },
+            {
+              "code": "15",
+              "classification_number": "2401040115_19v3",
+              "name": "화훼장식 절화 응용상품 제작"
+            },
+            {
+              "code": "16",
+              "classification_number": "2401040116_19v4",
+              "name": "화훼장식 절화상품 포장"
+            },
+            {
+              "code": "17",
+              "classification_number": "2401040117_19v3",
+              "name": "화훼장식 분화상품 재료 구매"
+            },
+            {
+              "code": "18",
+              "classification_number": "2401040118_19v3",
+              "name": "화훼장식 식물 관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "2401040119_19v3",
+              "name": "화훼장식 분화상품 제작"
+            },
+            {
+              "code": "20",
+              "classification_number": "2401040120_19v4",
+              "name": "화훼장식 분화상품 포장"
+            },
+            {
+              "code": "21",
+              "classification_number": "2401040121_19v3",
+              "name": "화훼장식 가공화상품 재료 구매"
+            },
+            {
+              "code": "22",
+              "classification_number": "2401040122_19v3",
+              "name": "화훼장식 가공화 기본상품 제작"
+            },
+            {
+              "code": "23",
+              "classification_number": "2401040123_19v3",
+              "name": "화훼장식 가공화 응용상품 제작"
+            },
+            {
+              "code": "24",
+              "classification_number": "2401040124_19v4",
+              "name": "화훼장식 가공화 상품 포장"
+            },
+            {
+              "code": "25",
+              "classification_number": "2401040125_19v3",
+              "name": "화훼장식 상품 전시·홍보"
+            },
+            {
+              "code": "26",
+              "classification_number": "2401040126_19v3",
+              "name": "화훼장식 상품 광고"
+            },
+            {
+              "code": "27",
+              "classification_number": "2401040127_19v4",
+              "name": "화훼장식 매장 디스플레이"
+            },
+            {
+              "code": "28",
+              "classification_number": "2401040128_19v3",
+              "name": "화훼장식 상품 판매"
+            },
+            {
+              "code": "29",
+              "classification_number": "2401040129_19v3",
+              "name": "화훼장식 상품 관리"
+            },
+            {
+              "code": "31",
+              "classification_number": "2401040131_19v4",
+              "name": "화훼장식 한국형 디자인"
+            },
+            {
+              "code": "32",
+              "classification_number": "2401040132_19v4",
+              "name": "화훼장식 서양형 디자인"
+            }
+          ]
+        },
+        "24010402": {
+          "name_20260427": "공간화훼장식",
+          "occupation_definition": "공간화훼장식은 화훼류를 주 재료로 자연적, 인공적 재료를 활용하여 실내외 공간을 고객의 요구와 트렌드에 적합하게 기획, 디자인, 시공, 유지관리를 수행하여 미적, 기능적, 생태적, 경제적 가치를 창출하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2401040201_24v2",
+              "name": "공간화훼장식 기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "2401040202_24v2",
+              "name": "공간화훼장식 현황조사"
+            },
+            {
+              "code": "03",
+              "classification_number": "2401040203_24v2",
+              "name": "공간화훼장식 표현"
+            },
+            {
+              "code": "04",
+              "classification_number": "2401040204_24v2",
+              "name": "공간화훼장식 기본구상"
+            },
+            {
+              "code": "05",
+              "classification_number": "2401040205_24v2",
+              "name": "공간화훼장식 계획"
+            },
+            {
+              "code": "06",
+              "classification_number": "2401040206_24v2",
+              "name": "공간화훼장식 설계"
+            },
+            {
+              "code": "07",
+              "classification_number": "2401040207_24v2",
+              "name": "공간화훼장식 조성"
+            },
+            {
+              "code": "08",
+              "classification_number": "2401040208_24v2",
+              "name": "공간화훼장식 평가"
+            },
+            {
+              "code": "09",
+              "classification_number": "2401040209_17v1",
+              "name": "공간화훼장식 유지관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2401040210_17v1",
+              "name": "결혼공간 화훼장식"
+            },
+            {
+              "code": "11",
+              "classification_number": "2401040211_24v2",
+              "name": "장례공간 화훼장식"
+            },
+            {
+              "code": "12",
+              "classification_number": "2401040212_24v2",
+              "name": "파티이벤트공간 화훼장식"
+            },
+            {
+              "code": "13",
+              "classification_number": "2401040213_17v1",
+              "name": "전시박람회공간 화훼장식"
+            },
+            {
+              "code": "14",
+              "classification_number": "2401040214_17v1",
+              "name": "종교공간 화훼장식"
+            },
+            {
+              "code": "15",
+              "classification_number": "2401040215_17v1",
+              "name": "상업공간 화훼장식"
+            },
+            {
+              "code": "16",
+              "classification_number": "2401040216_17v1",
+              "name": "실내정원 화훼장식"
+            },
+            {
+              "code": "17",
+              "classification_number": "2401040217_17v1",
+              "name": "주제정원 화훼장식"
+            },
+            {
+              "code": "18",
+              "classification_number": "2401040218_24v2",
+              "name": "인공지반정원 화훼장식"
+            }
+          ]
+        }
+      }
+    },
+    "2402": {
+      "240201": {
+        "24020101": {
+          "name_20260427": "사료생산",
+          "occupation_definition": "사료생산은 양축 농가의 요구를 파악하여 제조할 사료를 계획하고, 사료 생산 계획에 따라 원료를 구매·검수·입고하여 사료를 제조한 후, 사료의 품질을 확인하여 포장하며, 원재료, 사료 및 시설·장비의 위생 및 상태를 관리하고, 적정 판매처를 확보·관리하여 사료를 판매하는 업무에 종사.",
+          "units": [
+            {
+              "code": "03",
+              "classification_number": "2402010103_16v2",
+              "name": "사료 원부재료 구매"
+            },
+            {
+              "code": "06",
+              "classification_number": "2402010106_13v1",
+              "name": "사료 마케팅"
+            },
+            {
+              "code": "08",
+              "classification_number": "2402010108_13v1",
+              "name": "사료 영업관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2402010109_13v1",
+              "name": "사료 물류관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2402010111_16v2",
+              "name": "사료 경영전략수립"
+            },
+            {
+              "code": "12",
+              "classification_number": "2402010112_16v2",
+              "name": "사료 경영관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2402010113_16v2",
+              "name": "사료배합기술 정보분석"
+            },
+            {
+              "code": "14",
+              "classification_number": "2402010114_16v2",
+              "name": "사료 연구개발"
+            },
+            {
+              "code": "15",
+              "classification_number": "2402010115_16v2",
+              "name": "사료 시설관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2402010116_16v2",
+              "name": "일반 사료 제조"
+            },
+            {
+              "code": "17",
+              "classification_number": "2402010117_16v2",
+              "name": "특수 사료 제조"
+            },
+            {
+              "code": "18",
+              "classification_number": "2402010118_16v2",
+              "name": "사료 생산 환경 안전 관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "2402010119_16v2",
+              "name": "사료 원료관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "2402010120_16v2",
+              "name": "사료 제품 품질관리"
+            },
+            {
+              "code": "21",
+              "classification_number": "2402010121_16v2",
+              "name": "사료 판매관리"
+            },
+            {
+              "code": "22",
+              "classification_number": "2402010122_16v2",
+              "name": "사료 판매"
+            },
+            {
+              "code": "23",
+              "classification_number": "2402010123_16v2",
+              "name": "사료 고객지원"
+            }
+          ]
+        },
+        "24020102": {
+          "name_20260427": "종축",
+          "occupation_definition": "종축은 우수한 후대 종축을 생산, 관리, 경영하기 위하여 개체 출생시 등록하고 계획에 따른 번식, 검정평가를 통한 종축 선발, 종축의 사양관리 및 질병관리, 경영관리를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "06",
+              "classification_number": "2402010206_21v2",
+              "name": "종축 사양관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2402010208_21v2",
+              "name": "종축 시설환경관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2402010210_21v3",
+              "name": "종축 혈통 기록관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2402010211_21v3",
+              "name": "종축 혈통 등록관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2402010212_21v3",
+              "name": "종축 번식 대상축 심사"
+            },
+            {
+              "code": "13",
+              "classification_number": "2402010213_21v3",
+              "name": "종축 교배계획수립"
+            },
+            {
+              "code": "14",
+              "classification_number": "2402010214_21v3",
+              "name": "종축 자연교배"
+            },
+            {
+              "code": "15",
+              "classification_number": "2402010215_21v3",
+              "name": "종축 인공수정"
+            },
+            {
+              "code": "16",
+              "classification_number": "2402010216_21v3",
+              "name": "종축 수정란이식"
+            },
+            {
+              "code": "17",
+              "classification_number": "2402010217_21v3",
+              "name": "종축 가금부화"
+            },
+            {
+              "code": "18",
+              "classification_number": "2402010218_21v3",
+              "name": "종축 능력 검정"
+            },
+            {
+              "code": "19",
+              "classification_number": "2402010219_21v3",
+              "name": "종축 검정평가"
+            },
+            {
+              "code": "20",
+              "classification_number": "2402010220_21v3",
+              "name": "종축 선발기준 설정"
+            },
+            {
+              "code": "21",
+              "classification_number": "2402010221_21v3",
+              "name": "종축 선발"
+            },
+            {
+              "code": "22",
+              "classification_number": "2402010222_21v3",
+              "name": "종축 질병예방"
+            },
+            {
+              "code": "23",
+              "classification_number": "2402010223_21v3",
+              "name": "종축 질병관리"
+            },
+            {
+              "code": "24",
+              "classification_number": "2402010224_21v3",
+              "name": "종축 생산 판매관리"
+            },
+            {
+              "code": "25",
+              "classification_number": "2402010225_21v3",
+              "name": "종축 경영관리"
+            }
+          ]
+        },
+        "24020103": {
+          "name_20260427": "동물용의약품제조",
+          "occupation_definition": "동물용의약품제조는 동물의 건강과 생산성 향상을 위하여 생물학적제제, 화학제제 등의 제품을 개발하고, 유효성 평가와 안전성 평가, 인허가 등록 및 유지 관련 업무를 수행하며, 원·부자재를 이용하여 제품을 생산하고, 생산된 제품에 대하여 품질 관리 및 사후서비스를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2402010301_17v2",
+              "name": "동물용의약품 제품 개발"
+            },
+            {
+              "code": "03",
+              "classification_number": "2402010303_17v2",
+              "name": "동물용의약품 인허가관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2402010304_17v2",
+              "name": "동물용의약품 생산 공급 계획"
+            },
+            {
+              "code": "08",
+              "classification_number": "2402010308_17v2",
+              "name": "동물용의약품 품질관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2402010309_17v2",
+              "name": "동물용의약품 KVGMP 운용"
+            },
+            {
+              "code": "10",
+              "classification_number": "2402010310_17v2",
+              "name": "동물용의약품 사후관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2402010311_17v2",
+              "name": "동물용의약품 유효성 안전성 평가 설계"
+            },
+            {
+              "code": "12",
+              "classification_number": "2402010312_17v2",
+              "name": "동물용의약품 유효성 안전성 시험"
+            },
+            {
+              "code": "13",
+              "classification_number": "2402010313_17v2",
+              "name": "동물용의약품 유효성 안전성 평가 분석"
+            },
+            {
+              "code": "14",
+              "classification_number": "2402010314_17v2",
+              "name": "동물용의약품 원부자재 관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2402010315_17v2",
+              "name": "동물용의약품 화학제제 생산"
+            },
+            {
+              "code": "16",
+              "classification_number": "2402010316_17v2",
+              "name": "동물용의약품 생물학적제제 생산"
+            }
+          ]
+        },
+        "24020104": {
+          "name_20260427": "수의서비스",
+          "occupation_definition": "수의서비스는 동물생명 존중을 바탕으로 동물을 치료하는 업무와 더불어 국민의 안전을 위한 검역·방역 관리, 축산식품안전관리와 같은 동물과 국민의 건강한 삶과 동물 자원 보호를 위한 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2402010401_19v2",
+              "name": "질병진단"
+            },
+            {
+              "code": "02",
+              "classification_number": "2402010402_19v2",
+              "name": "처방 처치"
+            },
+            {
+              "code": "03",
+              "classification_number": "2402010403_19v2",
+              "name": "동물수술"
+            },
+            {
+              "code": "04",
+              "classification_number": "2402010404_19v2",
+              "name": "방역관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2402010405_19v2",
+              "name": "축산경영컨설팅"
+            },
+            {
+              "code": "06",
+              "classification_number": "2402010406_19v2",
+              "name": "수의병성감정"
+            },
+            {
+              "code": "07",
+              "classification_number": "2402010407_19v2",
+              "name": "검역검사"
+            },
+            {
+              "code": "08",
+              "classification_number": "2402010408_19v2",
+              "name": "축산식품안전관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2402010409_19v2",
+              "name": "수의연구"
+            },
+            {
+              "code": "10",
+              "classification_number": "2402010410_19v2",
+              "name": "야생동물관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2402010411_19v1",
+              "name": "동물복지관리"
+            }
+          ]
+        },
+        "24020105": {
+          "name_20260427": "동물보건",
+          "occupation_definition": "수의보조는 공중보건과 동물복지 증진을 위해 동물병원이나 관련기관에서 진료, 검사, 연구를 보조하며, 수의간호 및 재활, 보호자 교육, 동물구조 등의 제반 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2402010501_23v2",
+              "name": "동물병원 원무행정 관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "2402010502_23v2",
+              "name": "외래동물간호"
+            },
+            {
+              "code": "03",
+              "classification_number": "2402010503_23v2",
+              "name": "응급동물간호"
+            },
+            {
+              "code": "04",
+              "classification_number": "2402010504_23v2",
+              "name": "입원동물간호"
+            },
+            {
+              "code": "05",
+              "classification_number": "2402010505_23v2",
+              "name": "수술동물간호"
+            },
+            {
+              "code": "06",
+              "classification_number": "2402010506_23v2",
+              "name": "동물영상검사 지원"
+            },
+            {
+              "code": "07",
+              "classification_number": "2402010507_23v2",
+              "name": "동물임상병리진단 지원"
+            },
+            {
+              "code": "08",
+              "classification_number": "2402010508_23v2",
+              "name": "동물보호자 교육"
+            },
+            {
+              "code": "09",
+              "classification_number": "2402010509_23v2",
+              "name": "수의연구 지원"
+            },
+            {
+              "code": "10",
+              "classification_number": "2402010510_23v2",
+              "name": "동물구조 재활훈련"
+            },
+            {
+              "code": "11",
+              "classification_number": "2402010511_23v1",
+              "name": "동물병원 의약품 관리"
+            }
+          ]
+        },
+        "24020106": {
+          "name_20260427": "애완동물미용",
+          "occupation_definition": "애완동물 미용은 인간과 더불어 사는 동물의 위생과 아름다움을 위하여 고객의 요구와 개체별 특성에 맞는 미용 방법으로 일상적인 관리, 스타일 작업을 하고, 고객 및 기자재 관리업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2402010601_15v1",
+              "name": "애완동물미용 안전 · 위생관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "2402010602_15v1",
+              "name": "애완동물미용 기자재관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2402010603_15v1",
+              "name": "애완동물미용 고객 상담"
+            },
+            {
+              "code": "04",
+              "classification_number": "2402010604_15v1",
+              "name": "애완동물 목욕"
+            },
+            {
+              "code": "05",
+              "classification_number": "2402010605_15v1",
+              "name": "애완동물 기본미용"
+            },
+            {
+              "code": "06",
+              "classification_number": "2402010606_15v1",
+              "name": "애완동물 일반미용"
+            },
+            {
+              "code": "07",
+              "classification_number": "2402010607_15v1",
+              "name": "애완동물 응용미용"
+            },
+            {
+              "code": "08",
+              "classification_number": "2402010608_15v1",
+              "name": "애완동물 염색"
+            },
+            {
+              "code": "09",
+              "classification_number": "2402010609_15v1",
+              "name": "애완동물 장모관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2402010610_15v1",
+              "name": "애완동물 쇼 미용"
+            }
+          ]
+        },
+        "24020107": {
+          "name_20260427": "말이용",
+          "occupation_definition": "'말이용이란 말을 용도에 맞게 조련하고 말의 능력을 향상시키는 업무, 승마 강습을 실시하고 다양한 승마기술을 지도함으로써 승마자의 기량 향상을 도모하는 업무, 말을 이용하여 신체적·정신적 장애를 치유하도록 지도하는 업무, 말발굽 깍기·편자를 제작하여 장제하는 업무, 말을 활용하여 마차를 운영하는 업무 등을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2402010701_17v1",
+              "name": "기초 말 조련"
+            },
+            {
+              "code": "02",
+              "classification_number": "2402010702_17v1",
+              "name": "마장마술 조련"
+            },
+            {
+              "code": "03",
+              "classification_number": "2402010703_17v1",
+              "name": "장애물 비월 조련"
+            },
+            {
+              "code": "04",
+              "classification_number": "2402010704_17v1",
+              "name": "승용마 응용조련"
+            },
+            {
+              "code": "05",
+              "classification_number": "2402010705_17v1",
+              "name": "경주마 조련"
+            },
+            {
+              "code": "06",
+              "classification_number": "2402010706_17v1",
+              "name": "승마지도 준비"
+            },
+            {
+              "code": "07",
+              "classification_number": "2402010707_17v1",
+              "name": "기본승마 지도"
+            },
+            {
+              "code": "08",
+              "classification_number": "2402010708_17v1",
+              "name": "마장마술 지도"
+            },
+            {
+              "code": "09",
+              "classification_number": "2402010709_17v1",
+              "name": "장애물 비월 지도"
+            },
+            {
+              "code": "10",
+              "classification_number": "2402010710_17v1",
+              "name": "재활승마 운영준비"
+            },
+            {
+              "code": "11",
+              "classification_number": "2402010711_17v1",
+              "name": "재활승마 대상자 관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2402010712_17v1",
+              "name": "재활승마 강습 관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2402010713_17v1",
+              "name": "재활승마용 말 관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2402010714_17v1",
+              "name": "장제 준비"
+            },
+            {
+              "code": "15",
+              "classification_number": "2402010715_17v1",
+              "name": "장제 실행"
+            },
+            {
+              "code": "16",
+              "classification_number": "2402010716_17v1",
+              "name": "장제 후 관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2402010717_17v1",
+              "name": "마차 운영"
+            },
+            {
+              "code": "18",
+              "classification_number": "2402010718_17v1",
+              "name": "말활용 체험 운영"
+            },
+            {
+              "code": "19",
+              "classification_number": "2402010719_17v1",
+              "name": "말 관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "2402010720_17v1",
+              "name": "말이용 시설 장비 관리"
+            },
+            {
+              "code": "21",
+              "classification_number": "2402010721_17v1",
+              "name": "말이용 경영관리"
+            }
+          ]
+        },
+        "24020108": {
+          "name_20260427": "반려동물행동교정",
+          "occupation_definition": "반려동물행동교정이란 반려견이 인간과 더불어 살 수 있도록 반려견의 행동, 습성, 의사표현 등에 대한 전문지식을 활용하여 사회화 훈련, 문제행동, 예방, 문제행동교정 등을 상담, 교육, 훈련하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2402010801_18v1",
+              "name": "반려견 행동분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "2402010802_18v1",
+              "name": "반려견 교육방향 설계"
+            },
+            {
+              "code": "03",
+              "classification_number": "2402010803_18v1",
+              "name": "반려견보호자교육"
+            },
+            {
+              "code": "04",
+              "classification_number": "2402010804_18v1",
+              "name": "문제행동교정"
+            },
+            {
+              "code": "05",
+              "classification_number": "2402010805_18v1",
+              "name": "반려견 문제행동 예방교육"
+            },
+            {
+              "code": "06",
+              "classification_number": "2402010806_18v1",
+              "name": "반려견 예절교육"
+            },
+            {
+              "code": "07",
+              "classification_number": "2402010807_18v1",
+              "name": "보조견훈련"
+            },
+            {
+              "code": "08",
+              "classification_number": "2402010808_18v1",
+              "name": "반려견스포츠"
+            },
+            {
+              "code": "09",
+              "classification_number": "2402010809_18v1",
+              "name": "반려견 생활관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2402010810_18v1",
+              "name": "반려견 고객서비스 제공"
+            }
+          ]
+        }
+      },
+      "240202": {
+        "24020201": {
+          "name_20260427": "젖소사육",
+          "occupation_definition": "젖소사육은 젖소의 육종, 번식, 사양, 착유, 사료 및 질병을 관리하고, 방역 및 분뇨 처리를 통해 가축의 위생을 유지하며, 목장의 운영을 위한 시설 및 경영을 관리하는 한편, 낙농식품 안전 및 소비자 신뢰 확보를 고려하여 각종 인증을 획득하는 업무에 종사.",
+          "units": [
+            {
+              "code": "06",
+              "classification_number": "2402020106_20v2",
+              "name": "젖소 방역관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2402020107_20v2",
+              "name": "젖소 분뇨처리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2402020108_20v2",
+              "name": "젖소사육 시설장비관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2402020110_13v1",
+              "name": "젖소사육 인증관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2402020111_20v3",
+              "name": "젖소 번식계획"
+            },
+            {
+              "code": "12",
+              "classification_number": "2402020112_20v3",
+              "name": "젖소 번식관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2402020113_16v2",
+              "name": "젖소육성우 사양관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2402020114_20v3",
+              "name": "젖소경산우 사양관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2402020115_16v2",
+              "name": "젖소조사료 생산관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2402020116_16v2",
+              "name": "젖소사료 급여관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2402020117_16v2",
+              "name": "젖소 착유전 관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "2402020118_20v3",
+              "name": "젖소 착유관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "2402020119_20v3",
+              "name": "젖소 질병관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "2402020120_20v3",
+              "name": "젖소 복지위생관리"
+            },
+            {
+              "code": "21",
+              "classification_number": "2402020121_20v3",
+              "name": "젖소사육 생산물관리"
+            },
+            {
+              "code": "22",
+              "classification_number": "2402020122_16v2",
+              "name": "젖소사육 경영관리"
+            },
+            {
+              "code": "23",
+              "classification_number": "2402020123_20v1",
+              "name": "젖소 초지조성관리"
+            }
+          ]
+        },
+        "24020202": {
+          "name_20260427": "돼지사육",
+          "occupation_definition": "돼지사육은 후보돈을 관리하여 돼지의 번식, 급여, 생육환경, 질병을 관리하고, 방역 및 분뇨처리를 통해 위생을 유지하며, 농가의 효율적인 운영을 위한 시설, 경영관리 및 각종 인증을 획득하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2402020201_16v2",
+              "name": "후보돈관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2402020203_13v1",
+              "name": "이유자돈관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2402020204_13v1",
+              "name": "비육돈관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2402020206_13v1",
+              "name": "돼지 방역위생관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2402020207_16v2",
+              "name": "돼지 분뇨처리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2402020208_13v1",
+              "name": "돼지사육 시설장비관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2402020210_13v1",
+              "name": "돼지사육 인증관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2402020211_16v2",
+              "name": "돼지 교배전 관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2402020212_16v2",
+              "name": "돼지 교배관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2402020213_16v2",
+              "name": "돼지 교배후 관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2402020214_16v2",
+              "name": "돼지 질병예방"
+            },
+            {
+              "code": "15",
+              "classification_number": "2402020215_16v2",
+              "name": "돼지 질병치료"
+            },
+            {
+              "code": "16",
+              "classification_number": "2402020216_16v2",
+              "name": "돼지생산요소 관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2402020217_16v2",
+              "name": "돼지 경영분석관리"
+            }
+          ]
+        },
+        "24020203": {
+          "name_20260427": "가금사육",
+          "occupation_definition": "가금사육은 입추환경을 조성하고, 육추기, 육성기, 산란기의 가금 성장 및 생산단계별로 사양관리를 통해 기르며, 사료, 축사, 질병, 방역위생, 분뇨, 시설장비 등을 효과적으로 관리하며, 농장의 효율적인 운영을 위한 경영 및 인증관리를 실시하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2402020301_20v3",
+              "name": "가금 입추전관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2402020303_13v1",
+              "name": "가금 사료관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2402020304_20v3",
+              "name": "가금 축사내부 환경관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2402020307_20v2",
+              "name": "가금 분뇨처리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2402020308_16v2",
+              "name": "가금사육 시설장비관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2402020310_13v1",
+              "name": "가금사육 인증관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2402020311_16v2",
+              "name": "육용가금 사양관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2402020312_16v2",
+              "name": "산란가금 사양관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2402020313_16v2",
+              "name": "가금 질병진단"
+            },
+            {
+              "code": "14",
+              "classification_number": "2402020314_16v2",
+              "name": "가금 질병치료"
+            },
+            {
+              "code": "15",
+              "classification_number": "2402020315_20v3",
+              "name": "가금 방역관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2402020316_16v2",
+              "name": "가금 위생관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2402020317_20v3",
+              "name": "가금사육 생산관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "2402020318_16v2",
+              "name": "가금농장 경영관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "2402020319_20v1",
+              "name": "가금 부화관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "2402020320_20v1",
+              "name": "가금종축 사양관리"
+            }
+          ]
+        },
+        "24020204": {
+          "name_20260427": "한우사육",
+          "occupation_definition": "한우사육은 한우를 입식하여 개량, 번식, 육성, 비육, 사료 및 질병을 관리하고, 방역 및 분뇨 처리를 통해 가축의 위생을 유지하며, 농장의 운영을 위한 경영 및 시설을 관리하고, 소비자 신뢰확보 및 축산 식품 안전을 고려하여 각종 인증을 획득하고 적기에 출하하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2402020401_13v1",
+              "name": "한우 입식관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "2402020402_20v2",
+              "name": "한우 번식관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2402020404_20v3",
+              "name": "한우 사료관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2402020405_13v1",
+              "name": "한우 질병관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2402020406_20v2",
+              "name": "한우 방역위생관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2402020407_20v2",
+              "name": "한우 분뇨처리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2402020408_13v1",
+              "name": "한우사육 시설장비관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2402020410_20v2",
+              "name": "한우사육 인증관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2402020411_20v2",
+              "name": "한우 개량관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2402020412_17v2",
+              "name": "한우 육성관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2402020413_17v2",
+              "name": "한우 비육관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2402020414_17v2",
+              "name": "한우 출하관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2402020415_20v3",
+              "name": "한우사육 경영관리"
+            }
+          ]
+        },
+        "24020205": {
+          "name_20260427": "말사육",
+          "occupation_definition": "말사육은 말의 용도에 따라 번식, 자마, 육성마 등의 단계별로 사양관리를 통해 기르고, 운동, 질병, 방역위생, 초지, 마장·마사, 말 장구 등을 효과적으로 관리하며, 농장의 효율적 운영을 위한 경영관리를 실시하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "2402020502_13v1",
+              "name": "자마관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2402020504_13v1",
+              "name": "말 질병관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2402020505_13v1",
+              "name": "말 방역위생관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2402020506_13v1",
+              "name": "말 초지관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2402020508_13v1",
+              "name": "말 장구관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2402020511_16v2",
+              "name": "말 임신전 관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2402020512_16v2",
+              "name": "말 임신후 관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2402020513_16v2",
+              "name": "전기 육성마관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2402020514_16v2",
+              "name": "후기 육성마관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2402020515_16v2",
+              "name": "마장마사 시설관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2402020516_16v2",
+              "name": "마장마사 환경관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2402020517_16v2",
+              "name": "말 기승 운동관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "2402020518_16v2",
+              "name": "말 비기승 운동관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "2402020519_16v2",
+              "name": "말사육 운영관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "2402020520_16v2",
+              "name": "말사육 경영관리"
+            }
+          ]
+        },
+        "24020206": {
+          "name_20260427": "곤충사육",
+          "occupation_definition": "‘곤충사육’은 산업에 활용하는 곤충의 특성에 따라 종자, 생육환경, 병해충을 관리하여 산물을 생산관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2402020601_23v2",
+              "name": "곤충사육계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2402020602_23v2",
+              "name": "곤충 종충 관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2402020603_23v2",
+              "name": "곤충 성장단계별 사육관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2402020604_23v2",
+              "name": "곤충 먹이관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2402020605_23v2",
+              "name": "곤충사육 환경관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2402020606_23v2",
+              "name": "곤충 병해충관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2402020607_23v2",
+              "name": "곤충 생산물 품질관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2402020608_23v2",
+              "name": "곤충사육 시설장비관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2402020609_17v1",
+              "name": "꿀벌 계절별관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2402020610_17v1",
+              "name": "꿀벌 보호관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2402020611_17v1",
+              "name": "꿀벌 밀원식물관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2402020612_17v1",
+              "name": "꿀벌 생산물관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2402020613_17v1",
+              "name": "여왕벌 수벌 관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2402020614_17v1",
+              "name": "뽕나무 관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2402020615_17v1",
+              "name": "누에치기 관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2402020616_17v1",
+              "name": "양잠 산물관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2402020617_23v1",
+              "name": "곤충 채란부화관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "2402020618_23v1",
+              "name": "곤충 HACCP관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "2402020619_23v1",
+              "name": "곤충사육 시설안전관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "2402020620_23v1",
+              "name": "곤충사업 준비"
+            },
+            {
+              "code": "21",
+              "classification_number": "2402020621_23v1",
+              "name": "곤충 전시체험관리"
+            }
+          ]
+        }
+      }
+    },
+    "2403": {
+      "240301": {
+        "24030101": {
+          "name_20260427": "임업종묘",
+          "occupation_definition": "임업종묘란 산림조성에 필요한 우량 종묘를 생산하기 위하여 종자생산관리, 묘목생산, 신품종개발과 산림버섯종균생산을 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "2403010102_20v3",
+              "name": "종자관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2403010103_24v4",
+              "name": "종자검사"
+            },
+            {
+              "code": "06",
+              "classification_number": "2403010106_20v2",
+              "name": "묘목생산 후 관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2403010108_24v3",
+              "name": "신품종개발"
+            },
+            {
+              "code": "09",
+              "classification_number": "2403010109_24v4",
+              "name": "산림버섯종균생산"
+            },
+            {
+              "code": "10",
+              "classification_number": "2403010110_20v3",
+              "name": "종자채취"
+            },
+            {
+              "code": "11",
+              "classification_number": "2403010111_24v4",
+              "name": "종자공급원 조성관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2403010113_20v3",
+              "name": "영양번식"
+            },
+            {
+              "code": "14",
+              "classification_number": "2403010114_20v3",
+              "name": "묘목생산 실행"
+            },
+            {
+              "code": "15",
+              "classification_number": "2403010115_20v3",
+              "name": "용기묘 생산준비"
+            },
+            {
+              "code": "16",
+              "classification_number": "2403010116_20v3",
+              "name": "용기묘 생산관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2403010117_20v3",
+              "name": "용기묘 생산 후 관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "2403010118_20v1",
+              "name": "묘목생산 준비"
+            }
+          ]
+        },
+        "24030102": {
+          "name_20260427": "산림조성",
+          "occupation_definition": "산림조성은 지속가능한 산림경영을 위하여 산림조사, 산림경영계획을 바탕으로 조림, 천연갱신, 풀베기, 덩굴제거, 어린나무 가꾸기 및 솎아베기 실행과 효율적인 작업 실행을 위한 설계, 감리 및 안전관리 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "07",
+              "classification_number": "2403010207_20v3",
+              "name": "어린나무가꾸기"
+            },
+            {
+              "code": "08",
+              "classification_number": "2403010208_20v3",
+              "name": "솎아베기"
+            },
+            {
+              "code": "09",
+              "classification_number": "2403010209_20v3",
+              "name": "천연림 가꾸기"
+            },
+            {
+              "code": "10",
+              "classification_number": "2403010210_20v2",
+              "name": "산림조성사업 설계"
+            },
+            {
+              "code": "11",
+              "classification_number": "2403010211_20v3",
+              "name": "산림조성사업 감리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2403010212_20v2",
+              "name": "산림조성사업 안전관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2403010213_20v3",
+              "name": "지황조사"
+            },
+            {
+              "code": "14",
+              "classification_number": "2403010214_20v3",
+              "name": "임황조사"
+            },
+            {
+              "code": "15",
+              "classification_number": "2403010215_20v3",
+              "name": "산림조사지원"
+            },
+            {
+              "code": "16",
+              "classification_number": "2403010216_20v3",
+              "name": "산림경영계획"
+            },
+            {
+              "code": "17",
+              "classification_number": "2403010217_20v3",
+              "name": "산림경영계획사전조사"
+            },
+            {
+              "code": "22",
+              "classification_number": "2403010222_20v2",
+              "name": "목재수확 작업계획 수립"
+            },
+            {
+              "code": "23",
+              "classification_number": "2403010223_20v3",
+              "name": "식재"
+            },
+            {
+              "code": "24",
+              "classification_number": "2403010224_20v2",
+              "name": "식재·육림작업 장비 운용"
+            },
+            {
+              "code": "25",
+              "classification_number": "2403010225_20v2",
+              "name": "임목수확작업 장비 운용"
+            },
+            {
+              "code": "26",
+              "classification_number": "2403010226_20v2",
+              "name": "일관작업 장비 운용"
+            },
+            {
+              "code": "27",
+              "classification_number": "2403010227_20v1",
+              "name": "산림갱신"
+            },
+            {
+              "code": "28",
+              "classification_number": "2403010228_20v1",
+              "name": "식재지 관리"
+            },
+            {
+              "code": "29",
+              "classification_number": "2403010229_20v1",
+              "name": "산림조성사업 실행준비"
+            },
+            {
+              "code": "30",
+              "classification_number": "2403010230_20v1",
+              "name": "가지치기"
+            }
+          ]
+        }
+      },
+      "240302": {
+        "24030201": {
+          "name_20260427": "산림개발",
+          "occupation_definition": "산림개발은 산림의 경영기반을 조성하고 훼손되거나 황폐화된 산림을 복구하기 위하여 산림에 대한 기본적 이해를 바탕으로 산림공학적 지식과 기술을 활용하여 임도, 사방, 산지복구·복원사업과 감리, 유지관리, 수리수문 분석, 토양토질조사의 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2403020101_20v3",
+              "name": "임도 계획"
+            },
+            {
+              "code": "02",
+              "classification_number": "2403020102_20v2",
+              "name": "임도 조사 측량"
+            },
+            {
+              "code": "06",
+              "classification_number": "2403020106_20v3",
+              "name": "사방 계획"
+            },
+            {
+              "code": "07",
+              "classification_number": "2403020107_20v3",
+              "name": "사방지 조사 측량"
+            },
+            {
+              "code": "08",
+              "classification_number": "2403020108_20v3",
+              "name": "사방지 설계도서 작성"
+            },
+            {
+              "code": "11",
+              "classification_number": "2403020111_20v2",
+              "name": "산림토목사업지 유지관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2403020112_20v3",
+              "name": "산림유역 수리수문 분석"
+            },
+            {
+              "code": "13",
+              "classification_number": "2403020113_20v2",
+              "name": "산지 토양토질조사"
+            },
+            {
+              "code": "14",
+              "classification_number": "2403020114_20v3",
+              "name": "산림토목감리준비"
+            },
+            {
+              "code": "15",
+              "classification_number": "2403020115_20v3",
+              "name": "산림토목감리실행"
+            },
+            {
+              "code": "16",
+              "classification_number": "2403020116_20v3",
+              "name": "사방지시공준비"
+            },
+            {
+              "code": "17",
+              "classification_number": "2403020117_20v3",
+              "name": "사방지시공"
+            },
+            {
+              "code": "18",
+              "classification_number": "2403020118_20v3",
+              "name": "산지 복구·복원 사전준비"
+            },
+            {
+              "code": "19",
+              "classification_number": "2403020119_20v3",
+              "name": "산지 복구·복원 시공"
+            },
+            {
+              "code": "20",
+              "classification_number": "2403020120_20v3",
+              "name": "임도 설계도 작성"
+            },
+            {
+              "code": "21",
+              "classification_number": "2403020121_20v3",
+              "name": "임도 설계설명서 작성"
+            },
+            {
+              "code": "22",
+              "classification_number": "2403020122_20v3",
+              "name": "임도 설계 자료 작성"
+            },
+            {
+              "code": "23",
+              "classification_number": "2403020123_20v2",
+              "name": "임도 시공 준비"
+            },
+            {
+              "code": "24",
+              "classification_number": "2403020124_20v2",
+              "name": "임도 토공사"
+            },
+            {
+              "code": "25",
+              "classification_number": "2403020125_20v2",
+              "name": "임도 구조물 공사"
+            }
+          ]
+        },
+        "24030202": {
+          "name_20260427": "산림보호",
+          "occupation_definition": "산림보호는 산림과 생활권 수목에서 발생하는 병해충, 야생동물, 비생물적 요인 및 산불 등의 피해에 대한 예찰, 진단, 계획, 설계, 치료, 시공, 감리, 평가, 예방 및 피해 저감 대책을 통하여 산림 생산성 향상과 수목의 건강성을 유지하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2403020201_20v2",
+              "name": "산림병해충 예찰"
+            },
+            {
+              "code": "02",
+              "classification_number": "2403020202_20v3",
+              "name": "산림병해충 방제 설계"
+            },
+            {
+              "code": "04",
+              "classification_number": "2403020204_20v3",
+              "name": "산림병해충 방제 평가"
+            },
+            {
+              "code": "05",
+              "classification_number": "2403020205_20v2",
+              "name": "야생동물에 의한 수목 피해방지"
+            },
+            {
+              "code": "08",
+              "classification_number": "2403020208_20v3",
+              "name": "생활권 수목피해 진단"
+            },
+            {
+              "code": "10",
+              "classification_number": "2403020210_20v2",
+              "name": "산불예방"
+            },
+            {
+              "code": "11",
+              "classification_number": "2403020211_20v2",
+              "name": "산불진화"
+            },
+            {
+              "code": "12",
+              "classification_number": "2403020212_20v3",
+              "name": "산림병해충 방제시공"
+            },
+            {
+              "code": "13",
+              "classification_number": "2403020213_20v3",
+              "name": "산림병해충 방제작업관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2403020214_20v3",
+              "name": "환경장애피해진단"
+            },
+            {
+              "code": "15",
+              "classification_number": "2403020215_20v3",
+              "name": "인위적피해진단"
+            },
+            {
+              "code": "16",
+              "classification_number": "2403020216_20v2",
+              "name": "비생물적 수목피해 예방"
+            },
+            {
+              "code": "17",
+              "classification_number": "2403020217_20v2",
+              "name": "비생물적 수목피해 환경 개선"
+            },
+            {
+              "code": "18",
+              "classification_number": "2403020218_20v2",
+              "name": "생활권 수목피해 관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "2403020219_20v2",
+              "name": "생활권 수목피해 치료"
+            },
+            {
+              "code": "20",
+              "classification_number": "2403020220_20v1",
+              "name": "산불피해지 복원"
+            }
+          ]
+        }
+      },
+      "240303": {
+        "24030301": {
+          "name_20260427": "임산물생산",
+          "occupation_definition": "임산물생산은 재배기술을 활용하여 산림에서 임산물을 생산하고, 임산물의 가공·유통을 통해 농산촌민의 소득을 창출하는 업무에 종사.",
+          "units": [
+            {
+              "code": "11",
+              "classification_number": "2403030111_22v3",
+              "name": "임산물 판매"
+            },
+            {
+              "code": "12",
+              "classification_number": "2403030112_22v3",
+              "name": "임산물 품질관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2403030113_22v3",
+              "name": "임산물 유통관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "2403030119_22v3",
+              "name": "조경수 유통관리"
+            },
+            {
+              "code": "23",
+              "classification_number": "2403030123_22v3",
+              "name": "임산버섯 생산관리"
+            },
+            {
+              "code": "25",
+              "classification_number": "2403030125_22v3",
+              "name": "자연 산림버섯 생산 관리"
+            },
+            {
+              "code": "32",
+              "classification_number": "2403030132_22v2",
+              "name": "대나무 생산"
+            },
+            {
+              "code": "33",
+              "classification_number": "2403030133_22v2",
+              "name": "약초류 생산"
+            },
+            {
+              "code": "48",
+              "classification_number": "2403030148_22v3",
+              "name": "조경수 생산관리"
+            },
+            {
+              "code": "49",
+              "classification_number": "2403030149_22v3",
+              "name": "임산버섯 종균 생산"
+            },
+            {
+              "code": "50",
+              "classification_number": "2403030150_22v3",
+              "name": "산나물 생산"
+            },
+            {
+              "code": "51",
+              "classification_number": "2403030151_22v3",
+              "name": "수실류 생산"
+            },
+            {
+              "code": "52",
+              "classification_number": "2403030152_22v3",
+              "name": "약용류 생산"
+            },
+            {
+              "code": "53",
+              "classification_number": "2403030153_22v3",
+              "name": "산양삼 생산"
+            },
+            {
+              "code": "54",
+              "classification_number": "2403030154_22v3",
+              "name": "수액 생산"
+            },
+            {
+              "code": "55",
+              "classification_number": "2403030155_22v1",
+              "name": "임산물생산 경영계획 수립"
+            }
+          ]
+        },
+        "24030302": {
+          "name_20260427": "목재가공",
+          "occupation_definition": "목재가공은 원목 또는 목질계 원료를 이용하여 원료조성, 제재, 건조, 절삭, 분쇄, 집성, 성형, 접합 등의 물리적 기계가공 또는 접착, 도장, 탄화, 화학처리등의 개질가공으로 다양한 용도의 목질재료 및 목제품을 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "11",
+              "classification_number": "2403030211_16v2",
+              "name": "목제품 생산계획 수립"
+            },
+            {
+              "code": "12",
+              "classification_number": "2403030212_18v3",
+              "name": "목제품 수출입작업 실무"
+            },
+            {
+              "code": "13",
+              "classification_number": "2403030213_16v2",
+              "name": "목제품수출입계획관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2403030214_16v2",
+              "name": "목재이용정책제도활용실무"
+            },
+            {
+              "code": "15",
+              "classification_number": "2403030215_20v4",
+              "name": "목재산업 안전관리 실무"
+            },
+            {
+              "code": "16",
+              "classification_number": "2403030216_16v2",
+              "name": "목재산업시설환경관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2403030217_16v2",
+              "name": "목재산업공장관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "2403030218_16v2",
+              "name": "목제품재고관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "2403030219_16v2",
+              "name": "목질자재구매관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "2403030220_18v3",
+              "name": "원목검사"
+            },
+            {
+              "code": "21",
+              "classification_number": "2403030221_18v3",
+              "name": "목제품 규격운용 관리"
+            },
+            {
+              "code": "22",
+              "classification_number": "2403030222_16v2",
+              "name": "제재 가공"
+            },
+            {
+              "code": "23",
+              "classification_number": "2403030223_16v2",
+              "name": "단판제조가공"
+            },
+            {
+              "code": "24",
+              "classification_number": "2403030224_18v3",
+              "name": "목재건조계획관리"
+            },
+            {
+              "code": "25",
+              "classification_number": "2403030225_16v2",
+              "name": "목재건조작업"
+            },
+            {
+              "code": "26",
+              "classification_number": "2403030226_16v2",
+              "name": "목재열처리가공"
+            },
+            {
+              "code": "27",
+              "classification_number": "2403030227_16v2",
+              "name": "목재 절삭가공"
+            },
+            {
+              "code": "28",
+              "classification_number": "2403030228_16v2",
+              "name": "목재 성형가공"
+            },
+            {
+              "code": "29",
+              "classification_number": "2403030229_18v3",
+              "name": "프리컷 작업"
+            },
+            {
+              "code": "30",
+              "classification_number": "2403030230_16v2",
+              "name": "목재접착제가공"
+            },
+            {
+              "code": "31",
+              "classification_number": "2403030231_16v2",
+              "name": "목질보드가공"
+            },
+            {
+              "code": "33",
+              "classification_number": "2403030233_16v2",
+              "name": "목탄제조가공"
+            },
+            {
+              "code": "34",
+              "classification_number": "2403030234_16v2",
+              "name": "고형에너지가공"
+            },
+            {
+              "code": "35",
+              "classification_number": "2403030235_16v1",
+              "name": "목질삭편제조가공"
+            },
+            {
+              "code": "36",
+              "classification_number": "2403030236_18v3",
+              "name": "목재보존가공 실무"
+            },
+            {
+              "code": "37",
+              "classification_number": "2403030237_18v3",
+              "name": "목재보존가공 계획관리"
+            },
+            {
+              "code": "38",
+              "classification_number": "2403030238_18v3",
+              "name": "목질재료 도장 가공"
+            },
+            {
+              "code": "39",
+              "classification_number": "2403030239_16v2",
+              "name": "목질재료오버레이가공"
+            },
+            {
+              "code": "40",
+              "classification_number": "2403030240_16v2",
+              "name": "목제품 품질관리"
+            },
+            {
+              "code": "41",
+              "classification_number": "2403030241_16v2",
+              "name": "목제품성능평가실무"
+            },
+            {
+              "code": "44",
+              "classification_number": "2403030244_18v2",
+              "name": "단판 적층 가공"
+            },
+            {
+              "code": "45",
+              "classification_number": "2403030245_16v1",
+              "name": "목제품 개발운영"
+            },
+            {
+              "code": "47",
+              "classification_number": "2403030247_18v3",
+              "name": "목재집성가공 실무"
+            },
+            {
+              "code": "48",
+              "classification_number": "2403030248_18v3",
+              "name": "목재집성가공 계획관리"
+            }
+          ]
+        },
+        "24030303": {
+          "name_20260427": "펄프·종이제조",
+          "occupation_definition": "펄프·종이 제조는 문화, 위생, 산업용도로 쓰이는 종이제품 등을 생산하기 위하여 목질, 비목질, 폐지 등의 섬유원료로 펄프를 얻은 다음 이를 성형하여 용도에 적합한 품질의 종이를 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "09",
+              "classification_number": "2403030309_16v2",
+              "name": "펄프·종이 제조 품질관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2403030312_16v2",
+              "name": "펄프·종이 생산 계획"
+            },
+            {
+              "code": "13",
+              "classification_number": "2403030313_16v2",
+              "name": "펄프·종이 생산 원가 관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2403030314_16v2",
+              "name": "펄프·종이 생산 자재 관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2403030315_16v2",
+              "name": "펄프·종이 생산 제품 관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2403030316_16v2",
+              "name": "펄프·종이 생산 안전 관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2403030317_16v2",
+              "name": "펄프 용재 처리"
+            },
+            {
+              "code": "18",
+              "classification_number": "2403030318_16v2",
+              "name": "펄핑"
+            },
+            {
+              "code": "19",
+              "classification_number": "2403030319_16v2",
+              "name": "펄프 정선"
+            },
+            {
+              "code": "20",
+              "classification_number": "2403030320_16v2",
+              "name": "펄프 표백"
+            },
+            {
+              "code": "21",
+              "classification_number": "2403030321_16v2",
+              "name": "펄프 증해 약품 회수"
+            },
+            {
+              "code": "22",
+              "classification_number": "2403030322_16v2",
+              "name": "폐지 해리"
+            },
+            {
+              "code": "23",
+              "classification_number": "2403030323_16v2",
+              "name": "탈묵"
+            },
+            {
+              "code": "24",
+              "classification_number": "2403030324_16v2",
+              "name": "분급 개질"
+            },
+            {
+              "code": "25",
+              "classification_number": "2403030325_16v2",
+              "name": "고해"
+            },
+            {
+              "code": "26",
+              "classification_number": "2403030326_16v2",
+              "name": "충전"
+            },
+            {
+              "code": "27",
+              "classification_number": "2403030327_16v2",
+              "name": "첨가제 투입"
+            },
+            {
+              "code": "28",
+              "classification_number": "2403030328_16v2",
+              "name": "계량혼합"
+            },
+            {
+              "code": "29",
+              "classification_number": "2403030329_16v2",
+              "name": "지료 도입"
+            },
+            {
+              "code": "30",
+              "classification_number": "2403030330_16v2",
+              "name": "지필 성형"
+            },
+            {
+              "code": "31",
+              "classification_number": "2403030331_16v2",
+              "name": "지필 압착 탈수"
+            },
+            {
+              "code": "32",
+              "classification_number": "2403030332_16v2",
+              "name": "지필 건조"
+            },
+            {
+              "code": "33",
+              "classification_number": "2403030333_16v2",
+              "name": "지필 완정"
+            },
+            {
+              "code": "34",
+              "classification_number": "2403030334_16v2",
+              "name": "종이 도공"
+            },
+            {
+              "code": "35",
+              "classification_number": "2403030335_16v2",
+              "name": "적층 가공"
+            },
+            {
+              "code": "36",
+              "classification_number": "2403030336_16v2",
+              "name": "함침 가공"
+            },
+            {
+              "code": "37",
+              "classification_number": "2403030337_16v2",
+              "name": "증착 가공"
+            },
+            {
+              "code": "38",
+              "classification_number": "2403030338_16v2",
+              "name": "골판지 설계"
+            },
+            {
+              "code": "39",
+              "classification_number": "2403030339_16v2",
+              "name": "골 성형"
+            },
+            {
+              "code": "40",
+              "classification_number": "2403030340_16v2",
+              "name": "골판지 접착"
+            },
+            {
+              "code": "41",
+              "classification_number": "2403030341_16v2",
+              "name": "골판지 재단"
+            },
+            {
+              "code": "42",
+              "classification_number": "2403030342_16v2",
+              "name": "골판지 상자 설계"
+            },
+            {
+              "code": "43",
+              "classification_number": "2403030343_16v2",
+              "name": "골판지 인쇄"
+            },
+            {
+              "code": "44",
+              "classification_number": "2403030344_16v2",
+              "name": "골판지 다이커팅"
+            },
+            {
+              "code": "45",
+              "classification_number": "2403030345_16v2",
+              "name": "골판지 상자 접합"
+            },
+            {
+              "code": "46",
+              "classification_number": "2403030346_16v2",
+              "name": "펄프·종이 제조 에너지 분석"
+            },
+            {
+              "code": "47",
+              "classification_number": "2403030347_16v2",
+              "name": "펄프·종이 제조 에너지 설비운전"
+            },
+            {
+              "code": "48",
+              "classification_number": "2403030348_16v2",
+              "name": "펄프·종이 수질 관리"
+            },
+            {
+              "code": "49",
+              "classification_number": "2403030349_20v3",
+              "name": "펄프·종이 위해 폐기물 관리"
+            },
+            {
+              "code": "50",
+              "classification_number": "2403030350_16v1",
+              "name": "펄프·종이 제품 검사"
+            }
+          ]
+        }
+      }
+    },
+    "2404": {
+      "240401": {
+        "24040101": {
+          "name_20260427": "원양어업",
+          "occupation_definition": "원양어업이란 국제규범에 따라 조업계획, 출항준비를 마치고, 해외수역에서 어선 및 어구를 안전하게 사용하여 수산생물을 효과적으로 포획하고, 어획물의 경제적 가치를 제고하기 위하여 처리·보관·양륙하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2404010101_17v2",
+              "name": "선박정비"
+            },
+            {
+              "code": "02",
+              "classification_number": "2404010102_17v2",
+              "name": "어구준비"
+            },
+            {
+              "code": "03",
+              "classification_number": "2404010103_17v2",
+              "name": "출·입항준비"
+            },
+            {
+              "code": "04",
+              "classification_number": "2404010104_17v2",
+              "name": "어선운항"
+            },
+            {
+              "code": "05",
+              "classification_number": "2404010105_17v2",
+              "name": "어로준비"
+            },
+            {
+              "code": "06",
+              "classification_number": "2404010106_17v2",
+              "name": "어로작업"
+            },
+            {
+              "code": "07",
+              "classification_number": "2404010107_23v3",
+              "name": "어획물처리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2404010108_17v2",
+              "name": "적재·하역"
+            },
+            {
+              "code": "09",
+              "classification_number": "2404010109_23v3",
+              "name": "어구관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2404010110_23v3",
+              "name": "선원관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2404010111_23v2",
+              "name": "국제규범준수"
+            },
+            {
+              "code": "12",
+              "classification_number": "2404010112_23v2",
+              "name": "안전관리"
+            }
+          ]
+        },
+        "24040102": {
+          "name_20260427": "근해어업",
+          "occupation_definition": "근해어업이란 근해에서 관련규정에 따라 수산물을 생산하기 위하여 필요한 어선의 관리와 운용, 어구, 기타 장비를 사용하여 안전하게 수산생물을 포획·채취하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2404010201_17v2",
+              "name": "선박정비"
+            },
+            {
+              "code": "02",
+              "classification_number": "2404010202_17v2",
+              "name": "어구준비"
+            },
+            {
+              "code": "03",
+              "classification_number": "2404010203_13v1",
+              "name": "출어준비"
+            },
+            {
+              "code": "04",
+              "classification_number": "2404010204_17v2",
+              "name": "어선운항"
+            },
+            {
+              "code": "05",
+              "classification_number": "2404010205_17v2",
+              "name": "어로준비"
+            },
+            {
+              "code": "06",
+              "classification_number": "2404010206_17v2",
+              "name": "어로작업"
+            },
+            {
+              "code": "07",
+              "classification_number": "2404010207_17v2",
+              "name": "어획물처리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2404010208_13v1",
+              "name": "어획물보관"
+            },
+            {
+              "code": "09",
+              "classification_number": "2404010209_17v2",
+              "name": "어구관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2404010210_17v2",
+              "name": "어획물양륙"
+            },
+            {
+              "code": "11",
+              "classification_number": "2404010211_17v2",
+              "name": "선원관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2404010212_17v1",
+              "name": "안전관리"
+            }
+          ]
+        },
+        "24040103": {
+          "name_20260427": "연안어업",
+          "occupation_definition": "연안어업이란 조업계획, 어선정비, 출어준비 후 연안수역에서 안전하게 어로장비를 운용하여 수산생물을 포획하고 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2404010301_17v2",
+              "name": "조업계획"
+            },
+            {
+              "code": "02",
+              "classification_number": "2404010302_17v2",
+              "name": "어선정비"
+            },
+            {
+              "code": "03",
+              "classification_number": "2404010303_17v2",
+              "name": "어구준비"
+            },
+            {
+              "code": "04",
+              "classification_number": "2404010304_17v2",
+              "name": "출어준비"
+            },
+            {
+              "code": "05",
+              "classification_number": "2404010305_17v2",
+              "name": "어선운항"
+            },
+            {
+              "code": "06",
+              "classification_number": "2404010306_17v2",
+              "name": "어로장비운용"
+            },
+            {
+              "code": "07",
+              "classification_number": "2404010307_17v2",
+              "name": "어로작업"
+            },
+            {
+              "code": "08",
+              "classification_number": "2404010308_17v2",
+              "name": "어획물관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2404010309_17v2",
+              "name": "어구관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2404010311_17v1",
+              "name": "안전관리"
+            }
+          ]
+        },
+        "24040104": {
+          "name_20260427": "내수면어업",
+          "occupation_definition": "내수면어업이란 내수면에서 수산자원을 조성 · 관리하고 포획하기 위한 계획을 수립하여 안전하게 어선, 어구, 장비 등을 운용하여 어획물을 조업하고 유지 · 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2404010401_17v2",
+              "name": "조업계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2404010402_17v2",
+              "name": "어장 환경 관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2404010403_17v2",
+              "name": "수산종자 방류 · 관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2404010404_17v2",
+              "name": "어선관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2404010405_17v2",
+              "name": "어로준비"
+            },
+            {
+              "code": "06",
+              "classification_number": "2404010406_17v2",
+              "name": "어로작업"
+            },
+            {
+              "code": "10",
+              "classification_number": "2404010410_17v2",
+              "name": "어구 · 장비 유지 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2404010411_17v2",
+              "name": "어획물 분류 · 운반"
+            },
+            {
+              "code": "12",
+              "classification_number": "2404010412_17v2",
+              "name": "어획물 위생관리 · 처리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2404010413_17v1",
+              "name": "안전관리"
+            }
+          ]
+        }
+      },
+      "240402": {
+        "24040201": {
+          "name_20260427": "해면양식",
+          "occupation_definition": "해면양식이란 바다를 입체적으로 이용하여 수하식, 가두리, 육상수조식, 바닥식 등의 양식방법에 의해 양식생물을 인위적으로 길러서 수확하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2404020101_17v2",
+              "name": "사업계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2404020102_17v2",
+              "name": "사료관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2404020103_17v2",
+              "name": "수하식 양식"
+            },
+            {
+              "code": "04",
+              "classification_number": "2404020104_17v2",
+              "name": "가두리 양식"
+            },
+            {
+              "code": "05",
+              "classification_number": "2404020105_17v2",
+              "name": "육상수조식 양식"
+            },
+            {
+              "code": "06",
+              "classification_number": "2404020106_17v2",
+              "name": "바닥식 양식"
+            },
+            {
+              "code": "07",
+              "classification_number": "2404020107_17v2",
+              "name": "축제식 양식"
+            },
+            {
+              "code": "08",
+              "classification_number": "2404020108_17v2",
+              "name": "혼합 양식"
+            },
+            {
+              "code": "09",
+              "classification_number": "2404020109_17v2",
+              "name": "시설·환경관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2404020110_17v2",
+              "name": "우량품종개발"
+            },
+            {
+              "code": "11",
+              "classification_number": "2404020111_17v2",
+              "name": "경영관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2404020112_17v2",
+              "name": "평가·대책수립"
+            },
+            {
+              "code": "13",
+              "classification_number": "2404020113_17v1",
+              "name": "양식생물 건강관리"
+            }
+          ]
+        },
+        "24040202": {
+          "name_20260427": "수산종묘생산",
+          "occupation_definition": "수산종묘생산은 자연에서 채묘기질을 투입하여 종자를 확보하거나 인위적 관리하에서 어미로부터 채란·부화·유생사육 과 중간육성 등 일련의 과정을 거쳐 양식용 또는 방류용 종자를 생산하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2404020201_17v2",
+              "name": "사업계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2404020202_17v2",
+              "name": "대상종 선정"
+            },
+            {
+              "code": "03",
+              "classification_number": "2404020203_17v2",
+              "name": "시설설치"
+            },
+            {
+              "code": "04",
+              "classification_number": "2404020204_17v2",
+              "name": "먹이 관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2404020205_17v2",
+              "name": "어류 종자생산"
+            },
+            {
+              "code": "06",
+              "classification_number": "2404020206_17v2",
+              "name": "패류 종자생산"
+            },
+            {
+              "code": "07",
+              "classification_number": "2404020207_17v2",
+              "name": "갑각류 종자생산"
+            },
+            {
+              "code": "08",
+              "classification_number": "2404020208_17v2",
+              "name": "해조류 종자생산"
+            },
+            {
+              "code": "09",
+              "classification_number": "2404020209_17v2",
+              "name": "기타 수산생물 종자생산"
+            },
+            {
+              "code": "11",
+              "classification_number": "2404020211_17v2",
+              "name": "경영관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2404020212_17v2",
+              "name": "평가·대책수립"
+            },
+            {
+              "code": "13",
+              "classification_number": "2404020213_17v1",
+              "name": "수산종자 건강관리"
+            }
+          ]
+        },
+        "24040203": {
+          "name_20260427": "내수면양식",
+          "occupation_definition": "내수면양식은 내수면에서 유용한 수산동식물을 양식할 목적으로 사업계획 부터 생산에 이르는 제반 과정을 효율적으로 관리하여 목적하는 대상생물을 인위적으로 사육하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2404020301_17v2",
+              "name": "사업계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2404020302_17v2",
+              "name": "양식장 시설 설계·관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2404020304_17v2",
+              "name": "사료관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2404020305_17v2",
+              "name": "종묘 생산·양성"
+            },
+            {
+              "code": "06",
+              "classification_number": "2404020306_17v2",
+              "name": "양식장 환경관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2404020307_17v2",
+              "name": "양식 장비 설치·관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2404020308_17v2",
+              "name": "출하·품질관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2404020309_17v2",
+              "name": "경영관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2404020311_17v1",
+              "name": "양식생물 건강관리"
+            }
+          ]
+        },
+        "24040204": {
+          "name_20260427": "스마트양식",
+          "occupation_definition": "스마트양식이란 양식산업에 정보통신기술, 사물인터넷기술, 빅데이터, 인공지능 활용기술 등을 기반으로 각종 관리 솔루션의 개발을 통하여 통제 가능한 사육환경 내에서 시장이 요구하는 양식생물을 안정적·효율적·체계적으로 생산하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2404020401_24v2",
+              "name": "스마트양식 사업계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2404020402_24v2",
+              "name": "스마트양식 시스템 설계"
+            },
+            {
+              "code": "03",
+              "classification_number": "2404020403_24v2",
+              "name": "스마트양식장 운용관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2404020404_24v2",
+              "name": "스마트 양성관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2404020405_24v2",
+              "name": "친환경 양식 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2404020407_24v2",
+              "name": "스마트양식 유통관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2404020408_24v2",
+              "name": "스마트양식 경영평가"
+            }
+          ]
+        }
+      },
+      "240403": {
+        "24040301": {
+          "name_20260427": "수산자원조성",
+          "occupation_definition": "수산자원조성은 수산자원의 조성을 위하여 자원조성의 기초 및 기반 조사, 적지선정, 모니터링 및 성과분석을 통해 그 결과를 조치하고 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2404030101_17v2",
+              "name": "수산자원조성 기초실무"
+            },
+            {
+              "code": "02",
+              "classification_number": "2404030102_17v2",
+              "name": "사업기획"
+            },
+            {
+              "code": "03",
+              "classification_number": "2404030103_17v2",
+              "name": "수산자원조성 기반조사"
+            },
+            {
+              "code": "04",
+              "classification_number": "2404030104_17v2",
+              "name": "수산자원조성 적지선정"
+            },
+            {
+              "code": "05",
+              "classification_number": "2404030105_17v2",
+              "name": "수산자원조성 기반 설계·시공"
+            },
+            {
+              "code": "06",
+              "classification_number": "2404030106_17v2",
+              "name": "수산자원조성 모니터링"
+            },
+            {
+              "code": "07",
+              "classification_number": "2404030107_17v2",
+              "name": "수산자원조성 성과분석"
+            },
+            {
+              "code": "08",
+              "classification_number": "2404030108_17v2",
+              "name": "사후관리전략"
+            }
+          ]
+        },
+        "24040302": {
+          "name_20260427": "수산질병관리",
+          "occupation_definition": "수산질병관리는 수산생물의 안정적인 생산·공급과 수서생태계의 보호와 및 국민건강의 향상에 이바지하기 위하여 수산생물에 발생할 수 있는 질병을 예방·진단·치료하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2404030201_19v2",
+              "name": "수산생물 검역"
+            },
+            {
+              "code": "02",
+              "classification_number": "2404030202_19v2",
+              "name": "수산생물 방역"
+            },
+            {
+              "code": "03",
+              "classification_number": "2404030203_19v2",
+              "name": "수산생물 안전성관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2404030204_19v2",
+              "name": "수산생물 질병 진료"
+            },
+            {
+              "code": "05",
+              "classification_number": "2404030205_19v2",
+              "name": "방류 수산생물 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2404030206_19v2",
+              "name": "수서생태계 질병관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2404030207_19v2",
+              "name": "관상생물 질병관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2404030208_19v2",
+              "name": "수서 환경 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2404030209_19v2",
+              "name": "수산생물 사육시설관리"
+            }
+          ]
+        },
+        "24040303": {
+          "name_20260427": "염생산",
+          "occupation_definition": "염생산이란 염전에 바닷물을 끌어들여 햇볕과 바람을 이용하여 자연 증발시켜 소금(결정체)을 만들어 채취하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2404030301_19v2",
+              "name": "생산계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2404030302_13v1",
+              "name": "동계작업"
+            },
+            {
+              "code": "03",
+              "classification_number": "2404030303_13v1",
+              "name": "해수유입"
+            },
+            {
+              "code": "04",
+              "classification_number": "2404030304_13v1",
+              "name": "함수제조"
+            },
+            {
+              "code": "05",
+              "classification_number": "2404030305_13v1",
+              "name": "해주관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2404030306_13v1",
+              "name": "소금결정화과정"
+            },
+            {
+              "code": "07",
+              "classification_number": "2404030307_13v1",
+              "name": "채렴작업"
+            },
+            {
+              "code": "08",
+              "classification_number": "2404030308_19v2",
+              "name": "결정지 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2404030309_13v1",
+              "name": "창고관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2404030310_19v2",
+              "name": "제품관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2404030311_19v1",
+              "name": "염생산 위생관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2404030312_19v1",
+              "name": "염생산 안전관리"
+            }
+          ]
+        }
+      },
+      "240404": {
+        "24040401": {
+          "name_20260427": "어촌체험상품개발",
+          "occupation_definition": "어촌체험상품개발은 어촌의 체험상품을 체계적으로 개발하는데 필요한 조사·분석, 기획, 상품개발, 운영 및 평가와 관련한 전체 과정에 관한 지식을 갖추고 지속가능한 어촌체험관광 상품을 개발하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2404040101_13v1",
+              "name": "어촌ㆍ어업의 다원적 기능 파악"
+            },
+            {
+              "code": "02",
+              "classification_number": "2404040102_13v1",
+              "name": "체험자원 조사ㆍ분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "2404040103_13v1",
+              "name": "체험상품 개발기획"
+            },
+            {
+              "code": "04",
+              "classification_number": "2404040104_13v1",
+              "name": "체험상품 개발전략"
+            },
+            {
+              "code": "05",
+              "classification_number": "2404040105_13v1",
+              "name": "체험상품 개발 네트워킹"
+            },
+            {
+              "code": "06",
+              "classification_number": "2404040106_13v1",
+              "name": "체험상품 홍보ㆍ마케팅"
+            },
+            {
+              "code": "07",
+              "classification_number": "2404040107_13v1",
+              "name": "체험상품 운영ㆍ지원"
+            },
+            {
+              "code": "08",
+              "classification_number": "2404040108_13v1",
+              "name": "체험고객 안전사고 예방"
+            },
+            {
+              "code": "09",
+              "classification_number": "2404040109_13v1",
+              "name": "체험상품 평가ㆍ개선"
+            },
+            {
+              "code": "10",
+              "classification_number": "2404040110_17v1",
+              "name": "어촌체험마을 해설"
+            }
+          ]
+        },
+        "24040402": {
+          "name_20260427": "어촌체험시설운영",
+          "occupation_definition": "어촌체험시설운영은 어촌의 다양한 자원을 이용하여 체험·휴양 관광 사업에 필요한 기반시설, 편의시설, 체험활동시설을 운영·관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "2404040202_19v2",
+              "name": "어촌체험시설 운영계획 수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "2404040204_19v2",
+              "name": "어촌체험 기반시설물 운영 관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2404040205_19v2",
+              "name": "어촌체험 활동시설ㆍ장비 운영 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2404040206_19v2",
+              "name": "어촌체험시설 안전ㆍ위생 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2404040209_19v2",
+              "name": "어촌체험시설 운영 점검"
+            },
+            {
+              "code": "10",
+              "classification_number": "2404040210_19v2",
+              "name": "어촌체험시설 편의시설 운영 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2404040211_19v2",
+              "name": "어촌체험시설 서비스 품질 관리"
+            }
+          ]
+        },
+        "24040403": {
+          "name_20260427": "어업환경개선",
+          "occupation_definition": "어업환경개선은 지속 가능한 어업 활동이 이루어질 수 있도록 환경개선 기준 및 방법을 통해 어장과 어항의 해양폐기물을 수거, 처리하여 개선하고 예방활동을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2404040301_13v1",
+              "name": "어업환경개선의 파악"
+            },
+            {
+              "code": "02",
+              "classification_number": "2404040302_13v1",
+              "name": "사업기획"
+            },
+            {
+              "code": "03",
+              "classification_number": "2404040303_13v1",
+              "name": "예비조사"
+            },
+            {
+              "code": "04",
+              "classification_number": "2404040304_13v1",
+              "name": "설계도서 작성"
+            },
+            {
+              "code": "05",
+              "classification_number": "2404040305_13v1",
+              "name": "사업실행준비"
+            },
+            {
+              "code": "06",
+              "classification_number": "2404040306_13v1",
+              "name": "공정관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2404040307_17v2",
+              "name": "해양폐기물 처리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2404040308_13v1",
+              "name": "사업결과 보고"
+            },
+            {
+              "code": "09",
+              "classification_number": "2404040309_17v1",
+              "name": "어장개선"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

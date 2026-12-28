@@ -1,0 +1,4147 @@
+{
+  "23": {
+    "2301": {
+      "230101": {
+        "23010101": {
+          "name_20260427": "수질오염분석",
+          "occupation_definition": "수질오염분석은 하천·호소, 지하수, 상수, 하·폐수 등의 수질 오염도를 측정·분석하여 수자원의 평가와 안전성을 확보하기 위한 각종 실험 및 연구 활동을 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2301010101_22v4",
+              "name": "수질오염분석 계획ㆍ평가"
+            },
+            {
+              "code": "03",
+              "classification_number": "2301010103_22v4",
+              "name": "일반 항목 분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "2301010104_22v4",
+              "name": "유기물질 (기기)분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "2301010105_22v4",
+              "name": "무기물질 (기기)분석"
+            },
+            {
+              "code": "08",
+              "classification_number": "2301010108_22v3",
+              "name": "안전 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2301010111_22v2",
+              "name": "미생물·생태독성 분석"
+            }
+          ]
+        },
+        "23010102": {
+          "name_20260427": "수질공정관리",
+          "occupation_definition": "수질공정관리는 상수원수, 생활하수, 폐수, 축산폐수, 분뇨, 침출수를 대상으로 다양한 처리공정을 제어·감시하고, 운영·보수·유지관리하는 활동을 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "03",
+              "classification_number": "2301010203_24v3",
+              "name": "단위공정별 수질특성 분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "2301010204_24v3",
+              "name": "단위공정별 성능 진단"
+            },
+            {
+              "code": "07",
+              "classification_number": "2301010207_18v3",
+              "name": "슬러지 처리공정 운전"
+            },
+            {
+              "code": "09",
+              "classification_number": "2301010209_24v3",
+              "name": "시설 정보 관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2301010213_18v3",
+              "name": "생물학적 처리공정 운전"
+            },
+            {
+              "code": "15",
+              "classification_number": "2301010215_18v1",
+              "name": "물리적 처리공정 운전"
+            },
+            {
+              "code": "16",
+              "classification_number": "2301010216_24v2",
+              "name": "화학적 처리공정 관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2301010217_24v3",
+              "name": "생물학적 고도처리공정 관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "2301010219_24v3",
+              "name": "수질공정관리 계획 수립"
+            },
+            {
+              "code": "90",
+              "classification_number": "2301010290_23v1",
+              "name": "하수처리 기계설비 관리"
+            },
+            {
+              "code": "91",
+              "classification_number": "2301010291_23v1",
+              "name": "하수처리 전기설비 관리"
+            },
+            {
+              "code": "92",
+              "classification_number": "2301010292_23v1",
+              "name": "하수처리 계측제어설비 관리"
+            },
+            {
+              "code": "93",
+              "classification_number": "2301010293_23v1",
+              "name": "하수처리시설 안전·재해 관리"
+            }
+          ]
+        },
+        "23010103": {
+          "name_20260427": "수질환경관리",
+          "occupation_definition": "수질환경관리란 수질오염으로 인한 인간건강 및 환경상의 위해를 예방하기 위해서 하천·호소 등의 수질환경계획, 관리 및 예측을 통해 물환경을 적정하게 관리하고 보전하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2301010301_24v3",
+              "name": "수질환경관리 계획 수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "2301010303_24v3",
+              "name": "수질환경예측"
+            },
+            {
+              "code": "04",
+              "classification_number": "2301010304_24v3",
+              "name": "하천·호소 수질관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2301010305_24v3",
+              "name": "점오염원 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2301010306_24v3",
+              "name": "비점오염원 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2301010307_24v3",
+              "name": "수질 오염총량 관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2301010308_24v3",
+              "name": "생태하천복원"
+            },
+            {
+              "code": "09",
+              "classification_number": "2301010309_24v3",
+              "name": "수질오염 방제"
+            },
+            {
+              "code": "10",
+              "classification_number": "2301010310_24v2",
+              "name": "물환경 조사"
+            },
+            {
+              "code": "11",
+              "classification_number": "2301010311_24v2",
+              "name": "수생태계 조사"
+            }
+          ]
+        },
+        "23010104": {
+          "name_20260427": "정수시설운영관리",
+          "occupation_definition": "정수시설운영관리는 정수장에서 안전한 수돗물을 생산·공급하기 위해 원수를 취수하고 정수처리공정을 적정하게 운영·관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2301010401_21v3",
+              "name": "정수시설 관리계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2301010402_21v3",
+              "name": "표준정수처리 공정관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2301010403_21v3",
+              "name": "정수장 수질관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2301010404_21v3",
+              "name": "배출수처리시설 관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2301010405_21v3",
+              "name": "안전·위기대응 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2301010406_21v3",
+              "name": "시료 측정분석"
+            },
+            {
+              "code": "07",
+              "classification_number": "2301010407_21v3",
+              "name": "정수공정 운영실험"
+            },
+            {
+              "code": "08",
+              "classification_number": "2301010408_21v3",
+              "name": "기계설비 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2301010409_21v3",
+              "name": "전기설비 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2301010410_21v3",
+              "name": "계측제어설비 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2301010411_21v2",
+              "name": "고도정수처리 공정관리"
+            }
+          ]
+        },
+        "23010105": {
+          "name_20260427": "상수관로시설운영관리",
+          "occupation_definition": "상수관로시설운영관리는 정수장에서 생산된 수돗물을 안전하고 안정적으로 수용가까지 공급하기 위하여 상수관로를 비롯한 관련 시설물을 조사·진단하여 계획·운영·유지관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2301010501_19v1",
+              "name": "상수도관로 운영·관리 계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2301010502_19v1",
+              "name": "상수도관로 시설·운영정보 구축"
+            },
+            {
+              "code": "03",
+              "classification_number": "2301010503_19v1",
+              "name": "상수도관로시설 조사·탐사"
+            },
+            {
+              "code": "04",
+              "classification_number": "2301010504_19v1",
+              "name": "상수도관로 블록시스템 구축"
+            },
+            {
+              "code": "05",
+              "classification_number": "2301010505_19v1",
+              "name": "상수도관로 송배급수시설 운영관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2301010506_19v1",
+              "name": "상수도관로 누수관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2301010507_19v1",
+              "name": "상수도관로 수질관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2301010508_19v1",
+              "name": "상수도관로 기계·전기 설비 유지관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2301010509_19v1",
+              "name": "상수도관로 계측제어 설비 유지관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2301010510_19v1",
+              "name": "상수도관로 시설진단"
+            },
+            {
+              "code": "11",
+              "classification_number": "2301010511_19v1",
+              "name": "상수도관로 개량"
+            },
+            {
+              "code": "12",
+              "classification_number": "2301010512_19v1",
+              "name": "상수도관로 세척"
+            },
+            {
+              "code": "13",
+              "classification_number": "2301010513_19v1",
+              "name": "상수도관로 비상시 대응"
+            },
+            {
+              "code": "14",
+              "classification_number": "2301010514_19v1",
+              "name": "상수도관로 단수·수계전환"
+            }
+          ]
+        },
+        "23010106": {
+          "name_20260427": "하수관로시설운영관리",
+          "occupation_definition": "하수관로시설운영관리는 하수를 처리시설로 수집·이송하거나 하천, 바다 그 밖의 공유수면으로 유출시키기 위하여 운영하는 관로와 부속시설을 조사·진단하여 계획·운영·유지관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2301010601_19v1",
+              "name": "하수관로 운영·관리 계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2301010602_19v1",
+              "name": "하수관로 점검·조사"
+            },
+            {
+              "code": "03",
+              "classification_number": "2301010603_19v1",
+              "name": "하수관로 기술진단"
+            },
+            {
+              "code": "04",
+              "classification_number": "2301010604_19v1",
+              "name": "하수관로 정보관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2301010605_19v1",
+              "name": "하수관로 운영관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2301010606_19v1",
+              "name": "하수관로 유지관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2301010607_19v1",
+              "name": "펌프장 운영유지관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2301010608_19v1",
+              "name": "하수관로 부속시설 유지관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2301010609_19v1",
+              "name": "하수관로 개·보수"
+            },
+            {
+              "code": "10",
+              "classification_number": "2301010610_19v1",
+              "name": "하수관로 안전관리"
+            }
+          ]
+        },
+        "23010107": {
+          "name_20260427": "하수처리시설운영관리",
+          "occupation_definition": "",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2301010701_23v1",
+              "name": "하수처리시설운영관리 계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2301010702_23v1",
+              "name": "하수처리공정 운영관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2301010703_23v1",
+              "name": "수처리 단위공정시설 관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2301010704_23v1",
+              "name": "하수찌꺼기 단위공정시설 관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2301010705_23v1",
+              "name": "하수처리 기계설비 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2301010706_23v1",
+              "name": "하수처리 전기설비 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2301010707_23v1",
+              "name": "하수처리 계측제어설비 관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2301010708_23v1",
+              "name": "하수처리시설 안전·재해 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2301010709_23v1",
+              "name": "하수처리 이상수질 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2301010710_23v1",
+              "name": "하수처리시설 운영정보 관리"
+            }
+          ]
+        }
+      },
+      "230102": {
+        "23010201": {
+          "name_20260427": "대기환경관리",
+          "occupation_definition": "대기환경관리란 대기오염에 대한 대응과 대기환경기준의 준수를 위하여, 대기오염 상태를 파악하고 대기환경관리의 계획 및 대기오염방지시설을 운영·관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2301020101_21v3",
+              "name": "대기환경관리 대관업무"
+            },
+            {
+              "code": "02",
+              "classification_number": "2301020102_21v3",
+              "name": "대기환경관리 계획수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "2301020103_21v4",
+              "name": "대기오염물질 측정분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "2301020104_21v4",
+              "name": "대기모델링과 영향평가"
+            },
+            {
+              "code": "05",
+              "classification_number": "2301020105_21v4",
+              "name": "방지시설 설치"
+            },
+            {
+              "code": "06",
+              "classification_number": "2301020106_21v3",
+              "name": "방지시설 운전 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2301020107_21v3",
+              "name": "악취관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2301020108_21v3",
+              "name": "실내 공기질 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2301020109_21v4",
+              "name": "이동오염원 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2301020110_21v3",
+              "name": "미세먼지 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2301020111_21v1",
+              "name": "대기오염물질 총량관리"
+            }
+          ]
+        },
+        "23010202": {
+          "name_20260427": "온실가스관리",
+          "occupation_definition": "온실가스관리는 기후변화 현상·정책에 대한 이해를 토대로 온실가스 배출원 파악, 배출량 산정, 배출량보고서 작성 및 온실가스 감축을 위한 활동과 관련되는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2301020201_24v3",
+              "name": "기후변화 정책분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "2301020202_24v3",
+              "name": "배출권 거래 및 온실가스 목표관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2301020206_24v2",
+              "name": "품질관리ㆍ보증"
+            },
+            {
+              "code": "07",
+              "classification_number": "2301020207_24v3",
+              "name": "온실가스 배출량 및 에너지 사용량 명세서 작성"
+            },
+            {
+              "code": "08",
+              "classification_number": "2301020208_24v3",
+              "name": "배출량 평가ㆍ검증"
+            },
+            {
+              "code": "09",
+              "classification_number": "2301020209_24v3",
+              "name": "온실가스 감축"
+            },
+            {
+              "code": "10",
+              "classification_number": "2301020210_24v3",
+              "name": "배출원 파악 및 배출량 산정"
+            },
+            {
+              "code": "11",
+              "classification_number": "2301020211_24v1",
+              "name": "배출량 산정계획서 및 이행계획서 작성"
+            }
+          ]
+        },
+        "23010203": {
+          "name_20260427": "기상기술관리",
+          "occupation_definition": "기상기술관리의 직무는 지진·지진해일을 포함한 기상관측과 기상예보를 말한다. 기상관측은 기상관측장비를 관리 운영하여 기상 데이터를 산출하며, 기상예보는 수집된 기상 데이터를 변환시켜 모델에 입력하거나 수치해석 과정을 거쳐 목적에 맞는 예보를 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2301020301_14v1",
+              "name": "기상현상 파악"
+            },
+            {
+              "code": "02",
+              "classification_number": "2301020302_20v2",
+              "name": "기상과학 파악"
+            },
+            {
+              "code": "03",
+              "classification_number": "2301020303_14v1",
+              "name": "지상관측장비 관리·운영"
+            },
+            {
+              "code": "04",
+              "classification_number": "2301020304_20v2",
+              "name": "위성관측장비 관리·운영"
+            },
+            {
+              "code": "05",
+              "classification_number": "2301020305_20v2",
+              "name": "기상레이더 관리·운영"
+            },
+            {
+              "code": "06",
+              "classification_number": "2301020306_20v2",
+              "name": "고층·항공기상관측장비 관리·운영"
+            },
+            {
+              "code": "07",
+              "classification_number": "2301020307_20v2",
+              "name": "종관예보"
+            },
+            {
+              "code": "08",
+              "classification_number": "2301020308_20v2",
+              "name": "수치예보"
+            },
+            {
+              "code": "09",
+              "classification_number": "2301020309_20v2",
+              "name": "지진·지진해일 감시"
+            },
+            {
+              "code": "10",
+              "classification_number": "2301020310_20v2",
+              "name": "기상서비스"
+            }
+          ]
+        },
+        "23010204": {
+          "name_20260427": "기후변화적응",
+          "occupation_definition": "기후변화적응은 기후변화의 영향을 예측하고 리스크를 평가하여 기후변화로 인한 피해를 최소화하고 신사업 개발 등 기회식별을 통한 산업체의 기후변화 적응 역량을 강화하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2301020401_20v2",
+              "name": "기후변화 현상 파악"
+            },
+            {
+              "code": "02",
+              "classification_number": "2301020402_20v2",
+              "name": "기후변화 정책 조사"
+            },
+            {
+              "code": "03",
+              "classification_number": "2301020403_20v2",
+              "name": "기후변화 리스크 평가"
+            },
+            {
+              "code": "04",
+              "classification_number": "2301020404_20v2",
+              "name": "기후변화적응 계획 수립"
+            },
+            {
+              "code": "05",
+              "classification_number": "2301020405_20v2",
+              "name": "기후변화적응 계획 집행"
+            },
+            {
+              "code": "06",
+              "classification_number": "2301020406_20v2",
+              "name": "기후변화적응 성과 평가"
+            },
+            {
+              "code": "07",
+              "classification_number": "2301020407_20v2",
+              "name": "기후변화적응 모델링"
+            },
+            {
+              "code": "08",
+              "classification_number": "2301020408_20v2",
+              "name": "기후변화 적응 산업 파악"
+            },
+            {
+              "code": "09",
+              "classification_number": "2301020409_20v2",
+              "name": "기후변화 사고관리"
+            }
+          ]
+        }
+      },
+      "230103": {
+        "23010301": {
+          "name_20260427": "폐기물처리시설설계·시공",
+          "occupation_definition": "폐기물처리시설 설계·시공은 생활 및 산업활동으로 인해 발생되는 폐기물의 효율적인 관리를 위해, 적정 폐기물처리시설의 설치 계획을 수립하고, 설계 및 시공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2301030101_25v2",
+              "name": "폐기물처리시설 설치 계획"
+            },
+            {
+              "code": "02",
+              "classification_number": "2301030102_25v2",
+              "name": "매립시설 설치"
+            },
+            {
+              "code": "03",
+              "classification_number": "2301030103_25v2",
+              "name": "열적처리시설 설치"
+            },
+            {
+              "code": "04",
+              "classification_number": "2301030104_25v2",
+              "name": "바이오가스화시설 설치"
+            },
+            {
+              "code": "05",
+              "classification_number": "2301030105_25v2",
+              "name": "퇴비화·사료화시설 설치"
+            },
+            {
+              "code": "08",
+              "classification_number": "2301030108_25v2",
+              "name": "폐유, 폐산·폐알칼리 처리시설 설치"
+            },
+            {
+              "code": "09",
+              "classification_number": "2301030109_25v2",
+              "name": "건설폐기물 처리시설 설치"
+            },
+            {
+              "code": "10",
+              "classification_number": "2301030110_25v2",
+              "name": "금속회수시설 설치"
+            },
+            {
+              "code": "11",
+              "classification_number": "2301030111_25v2",
+              "name": "시공안전관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2301030112_25v2",
+              "name": "고형연료 생산시설 설치"
+            }
+          ]
+        },
+        "23010302": {
+          "name_20260427": "폐기물관리",
+          "occupation_definition": "폐기물 관리는 환경 보전, 국민건강 보호 및 자원순환 효율성을 높이기 위하여 폐기물 관리 및 처리계획을 수립하고, 설치된 처리시설을 안정적으로 운영·관리 및 모니터링하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "2301030202_25v4",
+              "name": "수집ㆍ운반"
+            },
+            {
+              "code": "04",
+              "classification_number": "2301030204_25v4",
+              "name": "기계적 전처리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2301030205_25v4",
+              "name": "자원화"
+            },
+            {
+              "code": "06",
+              "classification_number": "2301030206_25v4",
+              "name": "열적처리시설 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2301030207_25v4",
+              "name": "최종처분"
+            },
+            {
+              "code": "08",
+              "classification_number": "2301030208_25v4",
+              "name": "유해 폐기물 안전관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2301030210_25v4",
+              "name": "시설유지관리·평가"
+            },
+            {
+              "code": "11",
+              "classification_number": "2301030211_25v4",
+              "name": "환경재난 대응"
+            },
+            {
+              "code": "13",
+              "classification_number": "2301030213_25v4",
+              "name": "폐기물관리 계획 수립"
+            },
+            {
+              "code": "14",
+              "classification_number": "2301030214_25v4",
+              "name": "폐기물관리 행정 업무"
+            },
+            {
+              "code": "15",
+              "classification_number": "2301030215_25v2",
+              "name": "폐기물 조사분석"
+            }
+          ]
+        }
+      },
+      "230104": {
+        "23010401": {
+          "name_20260427": "소음진동방지",
+          "occupation_definition": "소음진동관리는 발생원, 전파경로 및 수음(진)점 등의 현황을 조사, 측정, 분석, 예측, 평가하여 최적의 소음·진동 저감대책을 마련하기 위한 소음·진동방지시설의 설계, 제작, 시공과 그 효과를 시험·검사하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "2301040102_23v4",
+              "name": "소음·진동 측정"
+            },
+            {
+              "code": "04",
+              "classification_number": "2301040104_23v5",
+              "name": "소음·진동 예측평가"
+            },
+            {
+              "code": "05",
+              "classification_number": "2301040105_23v5",
+              "name": "소음·진동방지시설 설계"
+            },
+            {
+              "code": "06",
+              "classification_number": "2301040106_23v5",
+              "name": "소음·진동방지시설 제작"
+            },
+            {
+              "code": "07",
+              "classification_number": "2301040107_23v5",
+              "name": "소음·진동방지시설 시공"
+            },
+            {
+              "code": "08",
+              "classification_number": "2301040108_23v4",
+              "name": "소음·진동방지시설 시험검사"
+            },
+            {
+              "code": "09",
+              "classification_number": "2301040109_23v5",
+              "name": "현황조사 기초 모니터링"
+            },
+            {
+              "code": "10",
+              "classification_number": "2301040110_23v5",
+              "name": "현황조사 모니터링"
+            },
+            {
+              "code": "11",
+              "classification_number": "2301040111_23v5",
+              "name": "소음·진동 예비조사 심화분석"
+            },
+            {
+              "code": "12",
+              "classification_number": "2301040112_23v5",
+              "name": "소음·진동 예비조사 심화평가"
+            },
+            {
+              "code": "13",
+              "classification_number": "2301040113_23v3",
+              "name": "소음 기초측정계획"
+            },
+            {
+              "code": "14",
+              "classification_number": "2301040114_23v3",
+              "name": "진동 기초측정계획"
+            },
+            {
+              "code": "15",
+              "classification_number": "2301040115_23v3",
+              "name": "소음·진동 기초예비조사분석"
+            },
+            {
+              "code": "16",
+              "classification_number": "2301040116_23v3",
+              "name": "소음·진동 기초예비조사평가"
+            },
+            {
+              "code": "17",
+              "classification_number": "2301040117_23v3",
+              "name": "소음·진동 진단"
+            }
+          ]
+        },
+        "23010402": {
+          "name_20260427": "소음진동측정·분석평가",
+          "occupation_definition": "소음 진동 측정·분석 평가는 정온한 생활환경과 자연환경을 위하여, 소음진동 관리계획을 수립하고 측정·분석·평가하여 보고서를 작성하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2301040201_22v3",
+              "name": "소음 진동 측정 계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2301040202_22v3",
+              "name": "소음 측정"
+            },
+            {
+              "code": "05",
+              "classification_number": "2301040205_22v3",
+              "name": "진동 측정"
+            },
+            {
+              "code": "08",
+              "classification_number": "2301040208_14v1",
+              "name": "보고서 작성"
+            },
+            {
+              "code": "09",
+              "classification_number": "2301040209_22v3",
+              "name": "소음 분석"
+            },
+            {
+              "code": "10",
+              "classification_number": "2301040210_22v3",
+              "name": "소음 정밀분석"
+            },
+            {
+              "code": "11",
+              "classification_number": "2301040211_22v3",
+              "name": "소음 모니터링 평가"
+            },
+            {
+              "code": "12",
+              "classification_number": "2301040212_22v3",
+              "name": "소음 정밀평가"
+            },
+            {
+              "code": "13",
+              "classification_number": "2301040213_22v3",
+              "name": "진동 분석"
+            },
+            {
+              "code": "14",
+              "classification_number": "2301040214_22v3",
+              "name": "진동 정밀분석"
+            },
+            {
+              "code": "15",
+              "classification_number": "2301040215_22v3",
+              "name": "진동 모니터링 평가"
+            },
+            {
+              "code": "16",
+              "classification_number": "2301040216_22v3",
+              "name": "진동 정밀평가"
+            }
+          ]
+        }
+      },
+      "230105": {
+        "23010501": {
+          "name_20260427": "지하수관리",
+          "occupation_definition": "지하수 관리는 공공복리증진과 지속가능한 지하수 환경보전을 위해 지하수 수자원의 효율적인 관리와 적절한 개발 및 이용을 도모하고, 지하수 오염을 조사·평가·정화하는 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2301050101_16v2",
+              "name": "지하수 영향조사"
+            },
+            {
+              "code": "02",
+              "classification_number": "2301050102_13v1",
+              "name": "지하수 이용시설 설계ㆍ시공"
+            },
+            {
+              "code": "03",
+              "classification_number": "2301050103_13v1",
+              "name": "지열 이용 지중 시설의 개발"
+            },
+            {
+              "code": "04",
+              "classification_number": "2301050104_16v2",
+              "name": "토양지하수 측정망 운영"
+            },
+            {
+              "code": "05",
+              "classification_number": "2301050105_16v2",
+              "name": "지하수 수질분석"
+            },
+            {
+              "code": "06",
+              "classification_number": "2301050106_16v2",
+              "name": "토양지하수오염 평가"
+            },
+            {
+              "code": "09",
+              "classification_number": "2301050109_16v2",
+              "name": "토양지하수 모델링"
+            },
+            {
+              "code": "10",
+              "classification_number": "2301050110_13v1",
+              "name": "지하수 부존특성ㆍ개발가능량 평가"
+            },
+            {
+              "code": "11",
+              "classification_number": "2301050111_16v2",
+              "name": "오염지하수정화설비 방안수립"
+            },
+            {
+              "code": "12",
+              "classification_number": "2301050112_16v2",
+              "name": "오염지하수정화설비 설치운영"
+            },
+            {
+              "code": "13",
+              "classification_number": "2301050113_16v2",
+              "name": "수리지질 현장조사"
+            },
+            {
+              "code": "14",
+              "classification_number": "2301050114_16v2",
+              "name": "수리지질 종합평가"
+            }
+          ]
+        },
+        "23010502": {
+          "name_20260427": "토양관리",
+          "occupation_definition": "토양관리는 건전한 토양환경 보전 및 토지 자산 보호를 위하여 토양의 조사·평가 및 오염된 토양의 정화와 보전에 대한 기술적, 법·제도적인 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2301050201_13v1",
+              "name": "토양자원 보전"
+            },
+            {
+              "code": "03",
+              "classification_number": "2301050203_16v2",
+              "name": "토양 분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "2301050204_16v2",
+              "name": "오염 평가"
+            },
+            {
+              "code": "05",
+              "classification_number": "2301050205_16v2",
+              "name": "정화 설계"
+            },
+            {
+              "code": "06",
+              "classification_number": "2301050206_16v2",
+              "name": "정화시설 시공"
+            },
+            {
+              "code": "07",
+              "classification_number": "2301050207_16v2",
+              "name": "정화시설 운영"
+            },
+            {
+              "code": "08",
+              "classification_number": "2301050208_13v1",
+              "name": "위해성 평가"
+            },
+            {
+              "code": "09",
+              "classification_number": "2301050209_16v2",
+              "name": "정화 검증"
+            },
+            {
+              "code": "10",
+              "classification_number": "2301050210_16v2",
+              "name": "정화 사후관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2301050211_16v2",
+              "name": "현장기초조사"
+            },
+            {
+              "code": "12",
+              "classification_number": "2301050212_16v2",
+              "name": "현장조사"
+            }
+          ]
+        }
+      }
+    },
+    "2302": {
+      "230201": {
+        "23020101": {
+          "name_20260427": "산업환경보건",
+          "occupation_definition": "산업환경보건은 산업현장을 포함한 각종 오염원으로부터 환경유해인자가 주변지역으로 노출되고 확산되어 환경에 미치는 영향을 사전예방하거나 최소화시켜 지역주민의 건강을 유지, 증진시키는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2302010101_22v2",
+              "name": "산업환경보건 계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2302010102_22v2",
+              "name": "환경유해인자 점검"
+            },
+            {
+              "code": "03",
+              "classification_number": "2302010103_22v2",
+              "name": "환경유해인자 발생원 조사"
+            },
+            {
+              "code": "04",
+              "classification_number": "2302010104_22v3",
+              "name": "환경유해인자 노출경로 분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "2302010105_22v3",
+              "name": "환경유해인자 측정"
+            },
+            {
+              "code": "06",
+              "classification_number": "2302010106_22v3",
+              "name": "환경유해인자 분석"
+            },
+            {
+              "code": "07",
+              "classification_number": "2302010107_22v2",
+              "name": "환경역학조사 수행"
+            },
+            {
+              "code": "08",
+              "classification_number": "2302010108_22v2",
+              "name": "환경유해인자의 위해성 평가"
+            },
+            {
+              "code": "09",
+              "classification_number": "2302010109_22v2",
+              "name": "환경유해인자 누출 시 대응"
+            },
+            {
+              "code": "10",
+              "classification_number": "2302010110_22v2",
+              "name": "환경유해인자 노출방지 대책"
+            },
+            {
+              "code": "11",
+              "classification_number": "2302010111_22v2",
+              "name": "산업환경보건 종합평가"
+            },
+            {
+              "code": "12",
+              "classification_number": "2302010112_22v2",
+              "name": "환경유해정보 공유"
+            },
+            {
+              "code": "13",
+              "classification_number": "2302010113_16v1",
+              "name": "취급물질 안전관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2302010114_22v2",
+              "name": "산업환경규제 대응"
+            },
+            {
+              "code": "15",
+              "classification_number": "2302010115_22v2",
+              "name": "산업환경규제 평가"
+            }
+          ]
+        },
+        "23020102": {
+          "name_20260427": "실내공기질관리",
+          "occupation_definition": "실내공기질 관리는 인체 위해성을 최소화하고 쾌적한 실내공기질 유지를 위해 측정·분석, 평가, 관리, 개선에 관한 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2302010201_14v1",
+              "name": "측정계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2302010202_14v1",
+              "name": "현장 측정"
+            },
+            {
+              "code": "03",
+              "classification_number": "2302010203_16v2",
+              "name": "측정시료 분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "2302010204_14v1",
+              "name": "실내공기질 평가"
+            },
+            {
+              "code": "05",
+              "classification_number": "2302010205_16v2",
+              "name": "실내오염 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2302010206_16v2",
+              "name": "온열환경 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2302010207_14v1",
+              "name": "실내환기 관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2302010208_16v2",
+              "name": "공기정화장치 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2302010209_14v1",
+              "name": "유지관리 계획수립"
+            },
+            {
+              "code": "10",
+              "classification_number": "2302010210_14v1",
+              "name": "개선계획 수립"
+            },
+            {
+              "code": "11",
+              "classification_number": "2302010211_14v1",
+              "name": "실내공기질 관리 교육"
+            },
+            {
+              "code": "12",
+              "classification_number": "2302010212_16v1",
+              "name": "이용자만족도관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2302010213_16v1",
+              "name": "실내공기 질 정보관리"
+            }
+          ]
+        },
+        "23020103": {
+          "name_20260427": "위해성관리",
+          "occupation_definition": "위해성관리는 환경 및 산업적 유해인자에 노출되어 나타날 수 있는 환경 영향과 건강 위해성을 예측하고, 관리의 우선순위를 결정한 후 의사소통을 통해 예방 및 저감 대책을 수립·관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2302010301_23v3",
+              "name": "유해성 확인"
+            },
+            {
+              "code": "02",
+              "classification_number": "2302010302_23v3",
+              "name": "용량-반응 평가"
+            },
+            {
+              "code": "03",
+              "classification_number": "2302010303_23v3",
+              "name": "화학사고예방관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2302010304_23v3",
+              "name": "건강영향평가"
+            },
+            {
+              "code": "05",
+              "classification_number": "2302010305_23v3",
+              "name": "인체 노출 평가"
+            },
+            {
+              "code": "06",
+              "classification_number": "2302010306_23v3",
+              "name": "제품 노출 평가"
+            },
+            {
+              "code": "07",
+              "classification_number": "2302010307_23v3",
+              "name": "환경 노출 평가"
+            },
+            {
+              "code": "08",
+              "classification_number": "2302010308_23v3",
+              "name": "위해도 결정"
+            },
+            {
+              "code": "09",
+              "classification_number": "2302010309_23v3",
+              "name": "유해화학물질 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2302010310_23v3",
+              "name": "위해성 저감"
+            },
+            {
+              "code": "11",
+              "classification_number": "2302010311_23v3",
+              "name": "위해성 감시"
+            },
+            {
+              "code": "12",
+              "classification_number": "2302010312_23v3",
+              "name": "위해성 소통"
+            }
+          ]
+        }
+      }
+    },
+    "2303": {
+      "230301": {
+        "23030101": {
+          "name_20260427": "생태복원",
+          "occupation_definition": "생태복원은 자연환경의 지속가능한 이용과 훼손된 자연환경의 복원을 위해 생태계를 조사, 계획 및 설계, 조성하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "2303010102_24v4",
+              "name": "생태계 종합평가"
+            },
+            {
+              "code": "03",
+              "classification_number": "2303010103_24v4",
+              "name": "생태복원 구상"
+            },
+            {
+              "code": "04",
+              "classification_number": "2303010104_17v3",
+              "name": "생태기반환경복원 계획"
+            },
+            {
+              "code": "05",
+              "classification_number": "2303010105_17v3",
+              "name": "생태기반환경복원 설계"
+            },
+            {
+              "code": "07",
+              "classification_number": "2303010107_24v3",
+              "name": "서식지복원 시공"
+            },
+            {
+              "code": "09",
+              "classification_number": "2303010109_17v2",
+              "name": "생태복원사업 타당성 검토"
+            },
+            {
+              "code": "10",
+              "classification_number": "2303010110_24v4",
+              "name": "인문환경 조사"
+            },
+            {
+              "code": "11",
+              "classification_number": "2303010111_24v4",
+              "name": "생태기반환경 조사"
+            },
+            {
+              "code": "12",
+              "classification_number": "2303010112_24v2",
+              "name": "서식지복원 계획"
+            },
+            {
+              "code": "13",
+              "classification_number": "2303010113_24v2",
+              "name": "생태시설물 계획"
+            },
+            {
+              "code": "14",
+              "classification_number": "2303010114_24v2",
+              "name": "서식지복원 설계"
+            },
+            {
+              "code": "15",
+              "classification_number": "2303010115_24v2",
+              "name": "생태시설물 설계"
+            },
+            {
+              "code": "16",
+              "classification_number": "2303010116_24v2",
+              "name": "생태시설물 설치"
+            },
+            {
+              "code": "17",
+              "classification_number": "2303010117_24v2",
+              "name": "동물 조사"
+            },
+            {
+              "code": "18",
+              "classification_number": "2303010118_24v2",
+              "name": "식물 조사"
+            },
+            {
+              "code": "19",
+              "classification_number": "2303010119_24v2",
+              "name": "생태복원 설계도서 작성"
+            },
+            {
+              "code": "20",
+              "classification_number": "2303010120_24v4",
+              "name": "지형복원 시공"
+            },
+            {
+              "code": "21",
+              "classification_number": "2303010121_24v4",
+              "name": "토양환경복원 시공"
+            },
+            {
+              "code": "22",
+              "classification_number": "2303010122_24v4",
+              "name": "수환경복원 시공"
+            },
+            {
+              "code": "23",
+              "classification_number": "2303010123_24v1",
+              "name": "생태복원 시공계획 수립"
+            },
+            {
+              "code": "24",
+              "classification_number": "2303010124_24v1",
+              "name": "생태복원 인력장비 관리"
+            },
+            {
+              "code": "25",
+              "classification_number": "2303010125_24v1",
+              "name": "생태복원 현장원가 관리"
+            },
+            {
+              "code": "26",
+              "classification_number": "2303010126_24v1",
+              "name": "생태복원 생물자원 확보"
+            },
+            {
+              "code": "27",
+              "classification_number": "2303010127_24v1",
+              "name": "생태복원 시공도서 작성"
+            },
+            {
+              "code": "28",
+              "classification_number": "2303010128_24v1",
+              "name": "생태복원 감리"
+            },
+            {
+              "code": "29",
+              "classification_number": "2303010129_24v1",
+              "name": "생태하천 복원"
+            },
+            {
+              "code": "30",
+              "classification_number": "2303010130_24v1",
+              "name": "생태통로 설치"
+            }
+          ]
+        },
+        "23030102": {
+          "name_20260427": "생태관리",
+          "occupation_definition": "생태관리는 보전 또는 복원된 생태계의 구조와 기능이 지속가능하도록 체계적으로 모니터링, 평가 및 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2303010201_17v3",
+              "name": "복원 후 관리 계획"
+            },
+            {
+              "code": "02",
+              "classification_number": "2303010202_17v3",
+              "name": "모니터링 계획"
+            },
+            {
+              "code": "03",
+              "classification_number": "2303010203_17v3",
+              "name": "생태기반환경 관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2303010204_17v3",
+              "name": "서식지 관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2303010205_17v2",
+              "name": "생태프로그램 운영관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2303010206_17v3",
+              "name": "생태계관리 평가"
+            },
+            {
+              "code": "07",
+              "classification_number": "2303010207_17v2",
+              "name": "생태관리조직 운영"
+            },
+            {
+              "code": "08",
+              "classification_number": "2303010208_17v1",
+              "name": "생태기반환경 모니터링"
+            },
+            {
+              "code": "09",
+              "classification_number": "2303010209_17v1",
+              "name": "동물 모니터링"
+            },
+            {
+              "code": "10",
+              "classification_number": "2303010210_17v1",
+              "name": "식물 모니터링"
+            },
+            {
+              "code": "11",
+              "classification_number": "2303010211_17v1",
+              "name": "생태시설물 관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2303010212_17v1",
+              "name": "생태계 보전지역 관리계획"
+            },
+            {
+              "code": "13",
+              "classification_number": "2303010213_17v1",
+              "name": "이용자 모니터링"
+            }
+          ]
+        }
+      }
+    },
+    "2304": {
+      "230401": {
+        "23040101": {
+          "name_20260427": "환경컨설팅",
+          "occupation_definition": "환경컨설팅은 수요자의 이익을 도모하기 위하여 환경분야의 전문적인 조사, 분석, 진단, 상담, 정보제공, 교육, 대행서비스 등의 업무를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2304010101_20v2",
+              "name": "프로젝트 기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "2304010102_20v2",
+              "name": "프로젝트 제안"
+            },
+            {
+              "code": "03",
+              "classification_number": "2304010103_20v2",
+              "name": "프로젝트 착수"
+            },
+            {
+              "code": "04",
+              "classification_number": "2304010104_20v2",
+              "name": "외부환경분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "2304010105_20v2",
+              "name": "내부역량평가"
+            },
+            {
+              "code": "06",
+              "classification_number": "2304010106_20v2",
+              "name": "개선안 도출"
+            },
+            {
+              "code": "07",
+              "classification_number": "2304010107_20v2",
+              "name": "프로젝트 완료"
+            },
+            {
+              "code": "08",
+              "classification_number": "2304010108_20v2",
+              "name": "교육훈련"
+            },
+            {
+              "code": "11",
+              "classification_number": "2304010111_20v1",
+              "name": "개선안 시범적용"
+            },
+            {
+              "code": "12",
+              "classification_number": "2304010112_20v1",
+              "name": "프로젝트 사후관리"
+            }
+          ]
+        },
+        "23040102": {
+          "name_20260427": "환경시설운영",
+          "occupation_definition": "환경시설운영은 환경상의 위해 예방과 법적 요구사항을 만족시키기 위하여 대기오염 방지시설, 물 처리 시설, 폐기물 처리 시설을 안전하게 관리 운영하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2304010201_22v3",
+              "name": "환경시설운영 행정업무"
+            },
+            {
+              "code": "02",
+              "classification_number": "2304010202_22v3",
+              "name": "대기오염방지시설 운영"
+            },
+            {
+              "code": "03",
+              "classification_number": "2304010203_22v3",
+              "name": "정수시설 운영"
+            },
+            {
+              "code": "04",
+              "classification_number": "2304010204_22v3",
+              "name": "하수 처리시설 운영"
+            },
+            {
+              "code": "05",
+              "classification_number": "2304010205_22v3",
+              "name": "폐수 처리시설 운영"
+            },
+            {
+              "code": "06",
+              "classification_number": "2304010206_22v3",
+              "name": "물 재이용 시설 운영"
+            },
+            {
+              "code": "07",
+              "classification_number": "2304010207_22v3",
+              "name": "폐기물 소각시설 운영"
+            },
+            {
+              "code": "08",
+              "classification_number": "2304010208_22v3",
+              "name": "폐기물 매립시설 운영"
+            },
+            {
+              "code": "09",
+              "classification_number": "2304010209_22v3",
+              "name": "음식물류 폐기물 자원화 시설 운영"
+            },
+            {
+              "code": "10",
+              "classification_number": "2304010210_22v3",
+              "name": "화학물질 안전관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2304010211_22v1",
+              "name": "통합환경관리"
+            }
+          ]
+        },
+        "23040103": {
+          "name_20260427": "환경관리",
+          "occupation_definition": "환경관리는 오염원 및 오염물질을 조사·분석하여 파악하고 저감계획을 수립하며 이를 통해 오염물질의 발생과 배출을 최소화하는 업무에 종사.",
+          "units": [
+            {
+              "code": "03",
+              "classification_number": "2304010303_24v4",
+              "name": "환경관리계획 수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "2304010304_24v4",
+              "name": "환경행정 업무수행"
+            },
+            {
+              "code": "05",
+              "classification_number": "2304010305_24v4",
+              "name": "배출·방지시설 관리계획 수립"
+            },
+            {
+              "code": "06",
+              "classification_number": "2304010306_24v4",
+              "name": "배출·방지시설 운용"
+            },
+            {
+              "code": "07",
+              "classification_number": "2304010307_24v4",
+              "name": "환경 교육"
+            },
+            {
+              "code": "08",
+              "classification_number": "2304010308_24v4",
+              "name": "민원업무 수행"
+            },
+            {
+              "code": "09",
+              "classification_number": "2304010309_24v4",
+              "name": "환경성과 평가"
+            },
+            {
+              "code": "10",
+              "classification_number": "2304010310_24v4",
+              "name": "오염원 현황 파악"
+            },
+            {
+              "code": "11",
+              "classification_number": "2304010311_24v1",
+              "name": "환경시설 안전관리"
+            },
+            {
+              "code": "90",
+              "classification_number": "2304010390_22v1",
+              "name": "통합환경관리"
+            }
+          ]
+        }
+      },
+      "230402": {
+        "23040201": {
+          "name_20260427": "환경영향평가",
+          "occupation_definition": "환경영향평가는 사업시행에 따른 부정적인 환경영향을 최소화하기 위하여 사업계획과 환경조사분석 결과를 토대로 주변 환경에 미치는 영향을 예측·평가하고 목표기준에 대한 최적의 저감방안 및 사후환경관리계획을 수립하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2304020101_24v3",
+              "name": "사업계획 분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "2304020102_24v3",
+              "name": "평가계획 수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "2304020103_24v3",
+              "name": "자연생태환경 평가"
+            },
+            {
+              "code": "04",
+              "classification_number": "2304020104_24v4",
+              "name": "대기환경 평가"
+            },
+            {
+              "code": "05",
+              "classification_number": "2304020105_24v4",
+              "name": "수환경 평가"
+            },
+            {
+              "code": "06",
+              "classification_number": "2304020106_24v4",
+              "name": "토지환경 평가"
+            },
+            {
+              "code": "07",
+              "classification_number": "2304020107_24v4",
+              "name": "생활환경 평가"
+            },
+            {
+              "code": "08",
+              "classification_number": "2304020108_24v4",
+              "name": "사회경제환경 평가"
+            },
+            {
+              "code": "09",
+              "classification_number": "2304020109_24v3",
+              "name": "주민 및 관계기관 의견수렴"
+            },
+            {
+              "code": "10",
+              "classification_number": "2304020110_24v4",
+              "name": "종합평가 및 제언"
+            },
+            {
+              "code": "11",
+              "classification_number": "2304020111_24v3",
+              "name": "사후환경관리계획 수립"
+            },
+            {
+              "code": "12",
+              "classification_number": "2304020112_24v1",
+              "name": "기후변화영향평가"
+            }
+          ]
+        },
+        "23040202": {
+          "name_20260427": "환경조사분석",
+          "occupation_definition": "환경조사분석이란 환경현황을 파악하기 위하여 관계법령에 따라 환경평가 분야별 환경실태를 조사하고 그 결과를 분석·해석하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2304020201_20v3",
+              "name": "환경조사계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2304020202_20v3",
+              "name": "현지 현황조사"
+            },
+            {
+              "code": "03",
+              "classification_number": "2304020203_14v2",
+              "name": "자연생태환경 조사분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "2304020204_20v3",
+              "name": "대기환경 조사분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "2304020205_20v3",
+              "name": "수환경 조사분석"
+            },
+            {
+              "code": "06",
+              "classification_number": "2304020206_20v3",
+              "name": "토지환경 조사분석"
+            },
+            {
+              "code": "07",
+              "classification_number": "2304020207_20v3",
+              "name": "생활환경 조사분석"
+            },
+            {
+              "code": "08",
+              "classification_number": "2304020208_14v2",
+              "name": "사회경제환경 조사분석"
+            },
+            {
+              "code": "09",
+              "classification_number": "2304020209_20v3",
+              "name": "데이터 해석"
+            },
+            {
+              "code": "10",
+              "classification_number": "2304020210_20v3",
+              "name": "환경조사분석 종합"
+            }
+          ]
+        }
+      }
+    },
+    "2305": {
+      "230501": {
+        "23050101": {
+          "name_20260427": "광산지질조사",
+          "occupation_definition": "광산지질조사는 광물자원 탐사 및 개발을 목적으로 조사지역의 광물·암석·지층의 분류, 지질구조 등을 조사하여 광산지질도를 작성하고, 지질현상의 정확한 해석을 통하여 자원량과 광상의 성인 및 부존특성을 조사하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305010101_20v2",
+              "name": "광물·암석 판별"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305010102_20v2",
+              "name": "층서·구조 해석"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305010103_20v2",
+              "name": "시료 채취·분석 자료 평가"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305010104_20v2",
+              "name": "지질도 작성"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305010105_20v2",
+              "name": "변질대 조사"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305010108_20v2",
+              "name": "탐광자료 해석"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305010110_20v2",
+              "name": "광상탐사기획"
+            },
+            {
+              "code": "11",
+              "classification_number": "2305010111_20v2",
+              "name": "3차원 광체 모델링"
+            },
+            {
+              "code": "12",
+              "classification_number": "2305010112_20v1",
+              "name": "지구통계분석"
+            },
+            {
+              "code": "13",
+              "classification_number": "2305010113_20v1",
+              "name": "광산지질 예비조사"
+            }
+          ]
+        },
+        "23050102": {
+          "name_20260427": "지구물리·화학탐사",
+          "occupation_definition": "지구물리·화학탐사란 지하의 대상광체 또는 지하의 공간에 대한 물리적, 화학적 특성을 파악하여, 시추설계에 필요한 근거자료를 제공하기 위하여 지상 및 지하에서 탐사장비를 이용하여 자료를 획득, 처리, 해석하는 지구물리탐사와 지표 및 지하에서 암석, 토양, 하상퇴적물, 자연수 등의 지질시료를 채취, 분석, 해석하는 지구화학탐사를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305010201_14v1",
+              "name": "지구물리탐사 설계"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305010202_14v1",
+              "name": "지구물리탐사 장비 운용·관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305010203_14v1",
+              "name": "지구물리탐사 자료 획득"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305010204_14v1",
+              "name": "지구물리탐사 자료 처리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305010205_15v2",
+              "name": "지구물리탐사 자료 해석"
+            },
+            {
+              "code": "06",
+              "classification_number": "2305010206_14v1",
+              "name": "지구화학탐사 예비조사"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305010207_14v1",
+              "name": "지구화학탐사 시료채취"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305010208_14v1",
+              "name": "지구화학탐사 시료분석"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305010209_14v1",
+              "name": "지구화학탐사 자료처리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305010210_14v1",
+              "name": "지구화학탐사 자료해석"
+            }
+          ]
+        },
+        "23050103": {
+          "name_20260427": "석유시추",
+          "occupation_definition": "석유시추란 석유자원의 부존을 확인하고 개발 가능성을 판단하기 위하여 시추 및 평가 계획을 수립하고 시추 및 평가 장비를 사용하여 목표지점까지 굴착하여 지층 정보를 취득하고 자원량을 평가하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305010301_14v1",
+              "name": "시추 계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305010302_14v1",
+              "name": "시추공 설계"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305010303_14v1",
+              "name": "시추·평가 장비 조달"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305010304_14v1",
+              "name": "시추 공정 관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305010305_14v1",
+              "name": "시추공 제어"
+            },
+            {
+              "code": "06",
+              "classification_number": "2305010306_14v1",
+              "name": "시추 안전 환경 보건 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305010307_14v1",
+              "name": "현장 시추 정보 분석"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305010308_14v1",
+              "name": "물리검층·코어 분석"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305010309_14v1",
+              "name": "생산성 시험(DST)"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305010310_14v1",
+              "name": "시추공 문제해결"
+            }
+          ]
+        },
+        "23050104": {
+          "name_20260427": "광물시추",
+          "occupation_definition": "광물시추는 광물자원의 부존여부와 지하정보 자료를 수집하기 위하여, 시추장비를 사용하여 천공작업을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305010401_17v1",
+              "name": "광물시추계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305010402_17v1",
+              "name": "광물시추 공법·장비 선정"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305010403_17v1",
+              "name": "광물시추장비 운용"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305010404_17v1",
+              "name": "광물시추작업 준비"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305010405_17v1",
+              "name": "광물시추 시공"
+            },
+            {
+              "code": "06",
+              "classification_number": "2305010406_17v1",
+              "name": "광물시추 공정관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305010407_17v1",
+              "name": "광물시추 환경·안전관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305010408_17v1",
+              "name": "광물시추 문제해결"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305010409_17v1",
+              "name": "광물시추장비 유지·관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305010410_17v1",
+              "name": "광물시추공 측정·시험"
+            },
+            {
+              "code": "11",
+              "classification_number": "2305010411_17v1",
+              "name": "광물시추코어 관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2305010412_17v1",
+              "name": "광물시추주상도 작성"
+            }
+          ]
+        }
+      },
+      "230502": {
+        "23050201": {
+          "name_20260427": "광물자원개발·생산",
+          "occupation_definition": "광물자원개발·생산이란 자원의 부존 상태에 따라 크게 노천 채광과 지하채광으로 나눌 수 있으며, 개발단계에는 광산 설계, 인프라 및 부대설비 건설, 생산장비의 선정, 인력의 수급, 개갱작업 등을 수행하고 생산단계에는 채광법에 따라 채광, 지보, 운반, 통기, 배수, 통신, 작업장 환경제어, 생산 공정 및 장비 관리 등을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305020101_20v3",
+              "name": "광산개발계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305020102_20v3",
+              "name": "채광준비"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305020103_20v3",
+              "name": "노천채광"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305020104_20v3",
+              "name": "지하채광"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305020105_20v3",
+              "name": "채광자원 운반"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305020110_20v3",
+              "name": "광산 운영"
+            },
+            {
+              "code": "13",
+              "classification_number": "2305020113_20v3",
+              "name": "경사면 관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2305020114_20v3",
+              "name": "지하채광장 보강"
+            },
+            {
+              "code": "15",
+              "classification_number": "2305020115_20v3",
+              "name": "노천작업장 환경관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2305020116_20v3",
+              "name": "지하작업장 환경관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2305020117_20v3",
+              "name": "광산전기 관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "2305020118_20v3",
+              "name": "광산기계 관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "2305020119_20v3",
+              "name": "채광장비 운용"
+            },
+            {
+              "code": "20",
+              "classification_number": "2305020120_20v3",
+              "name": "광산운반장비 운용"
+            }
+          ]
+        },
+        "23050202": {
+          "name_20260427": "석유자원개발·생산",
+          "occupation_definition": "석유자원개발·생산은 상업성이 확인된 유가스전을 개발(시추, 생산, 프로세싱, 저장, 운반시설)하고 생산물을 판매하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305020201_14v1",
+              "name": "생산예측"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305020202_14v1",
+              "name": "개발계획수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305020203_14v1",
+              "name": "개발예산수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305020204_14v1",
+              "name": "생산시설구축"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305020205_14v1",
+              "name": "유정완결"
+            },
+            {
+              "code": "06",
+              "classification_number": "2305020206_14v1",
+              "name": "회수증진"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305020207_14v1",
+              "name": "유가스전현장HSE관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305020208_14v1",
+              "name": "매장량재평가"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305020209_14v1",
+              "name": "유가스전현장운영"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305020210_14v1",
+              "name": "생산종결·철수"
+            },
+            {
+              "code": "11",
+              "classification_number": "2305020211_15v1",
+              "name": "유가스전 관리"
+            }
+          ]
+        },
+        "23050203": {
+          "name_20260427": "자원처리",
+          "occupation_definition": "자원관리란 선광·처리란 채굴한 광석을 선별 처리하는 과정을 말함. 즉, 채광작업을 거쳐 얻어진 광석은 유용성분(광석광물, ore mineral) 뿐만 아니라 무용성분(맥석광물, gangue mineral)도 포함되어 있으므로, 이를 물리·화학적인 성질을 이용하여 처리과정에서 무용성분을 제거함으로써 광석의 가치를 높이는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305020301_20v2",
+              "name": "원료 분석평가"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305020302_20v2",
+              "name": "생산계획 수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305020303_20v2",
+              "name": "파·분쇄작업"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305020304_20v2",
+              "name": "분립작업"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305020305_20v2",
+              "name": "비중선별"
+            },
+            {
+              "code": "06",
+              "classification_number": "2305020306_20v2",
+              "name": "전자기선별"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305020307_20v2",
+              "name": "부유선별"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305020308_20v2",
+              "name": "습식제련공정 운용"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305020309_20v2",
+              "name": "선광후처리공정 운용"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305020310_20v2",
+              "name": "건식제련공정 운용"
+            },
+            {
+              "code": "11",
+              "classification_number": "2305020311_20v2",
+              "name": "합성공정 운용"
+            },
+            {
+              "code": "12",
+              "classification_number": "2305020312_20v2",
+              "name": "미립화공정 운용"
+            },
+            {
+              "code": "13",
+              "classification_number": "2305020313_20v2",
+              "name": "금속자원 재활용공정 운용"
+            },
+            {
+              "code": "14",
+              "classification_number": "2305020314_20v2",
+              "name": "생산품질관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2305020315_20v2",
+              "name": "자원처리 환경관리"
+            }
+          ]
+        }
+      },
+      "230503": {
+        "23050301": {
+          "name_20260427": "광해조사",
+          "occupation_definition": "광해조사는 광물 자원 개발로 인한 환경적 피해를 사전에 예방, 최소화하거나 이미 발생된 환경오염에 대한 광해 복원 사업을 하기 위해 지반침하, 광산배수오염, 산림훼손, 토양오염, 먼지, 소음진동, 광물 찌꺼기에 대한 조사, 분석 및 설계를 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305030101_17v2",
+              "name": "광해조사 계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305030102_17v2",
+              "name": "광해현황 조사"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305030103_17v2",
+              "name": "지반침하 조사"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305030104_17v2",
+              "name": "광산오염토양 조사"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305030105_17v2",
+              "name": "광물찌꺼기 조사"
+            },
+            {
+              "code": "06",
+              "classification_number": "2305030106_17v2",
+              "name": "광산배수 조사"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305030107_17v2",
+              "name": "광산사면 조사"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305030108_17v2",
+              "name": "광산 먼지날림·소음·진동 조사"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305030109_17v2",
+              "name": "광산환경 기본설계"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305030110_17v2",
+              "name": "광산환경 실시설계"
+            }
+          ]
+        },
+        "23050302": {
+          "name_20260427": "광해복원",
+          "occupation_definition": "광해복원은 광물자원개발로 인한 환경적 피해를 최소화, 예방 및 환경 복원을 위해 광산배수오염, 토양오염, 광물찌꺼기, 지반침하, 산림훼손, 먼지날림, 소음, 진동에 대해 복원공사, 감리 및 사후관리를 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305030201_23v3",
+              "name": "광해복원사업 사전준비"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305030202_23v3",
+              "name": "광산배수 자연정화 처리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305030203_23v3",
+              "name": "광산배수 물리화학 처리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305030204_23v3",
+              "name": "오염토양 개량·복원 처리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305030205_23v3",
+              "name": "광물찌꺼기 처리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2305030206_23v3",
+              "name": "채굴적 지반침하 복원"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305030207_23v3",
+              "name": "훼손산림·광폐석 복구"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305030208_23v3",
+              "name": "광산 먼지날림·소음·진동 방지"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305030209_23v3",
+              "name": "광해방지사업 사후관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305030210_23v3",
+              "name": "광해방지사업 감리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2305030211_23v2",
+              "name": "광해방지시설 현장안전관리"
+            }
+          ]
+        }
+      },
+      "230504": {
+        "23050401": {
+          "name_20260427": "광산보안관리",
+          "occupation_definition": "광산보안관리란 광산 근로자에 대한 위해의 방지, 재해시 구호, 지하자원의 보호와 합리적 개발, 광업시설 보전 및 광해방지를 위한 광산보안관리계획을 수립하여 광산안전관리를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305040101_16v2",
+              "name": "안전계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305040102_16v2",
+              "name": "광산 안전교육"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305040103_16v2",
+              "name": "광산 시설물 안전관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305040104_16v2",
+              "name": "작업환경 안전관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305040105_16v2",
+              "name": "지반구조 안전관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2305040106_16v2",
+              "name": "운반시설물 안전관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305040107_16v2",
+              "name": "발파 안전관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305040108_14v1",
+              "name": "광해 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305040109_14v1",
+              "name": "광산 중대 재해 방지"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305040110_14v1",
+              "name": "광산 구호"
+            }
+          ]
+        },
+        "23050402": {
+          "name_20260427": "화약류관리",
+          "occupation_definition": "화약류관리는 산업현장에서 실시하는 발파작업을 안전하고 효율적으로 수행하기 위해, 화약류 취급 및 관리, 발파 설계, 시공, 발파공해 방지대책을 수립하여 친환경적인 굴착 작업을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305040201_16v2",
+              "name": "사전조사"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305040202_14v1",
+              "name": "발파계획수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305040203_16v2",
+              "name": "시험발파"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305040204_14v1",
+              "name": "노천발파설계"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305040205_14v1",
+              "name": "지하발파설계"
+            },
+            {
+              "code": "06",
+              "classification_number": "2305040206_16v2",
+              "name": "특수발파설계"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305040207_14v1",
+              "name": "발파작업실시"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305040208_16v2",
+              "name": "발파소음진동관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305040209_16v2",
+              "name": "화약류 안전관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305040210_16v2",
+              "name": "화약류 취급관리"
+            }
+          ]
+        }
+      },
+      "230505": {
+        "23050501": {
+          "name_20260427": "태양광에너지생산",
+          "occupation_definition": "태양광에너지생산이란, 친환경 태양광 에너지 활용을 위하여 신뢰성을 바탕으로 안전한 전기에너지 변환을 위한 태양광발전시스템을 설계, 시공, 운영하는 업무에 종사.",
+          "units": [
+            {
+              "code": "07",
+              "classification_number": "2305050107_16v2",
+              "name": "태양광 발전시스템 감리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305050109_16v2",
+              "name": "태양광 발전시스템 운영"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305050110_16v2",
+              "name": "태양광 발전시스템 안전관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2305050112_16v2",
+              "name": "태양광발전사업부지 환경조사"
+            },
+            {
+              "code": "13",
+              "classification_number": "2305050113_16v2",
+              "name": "태양광발전 설비용량 조사"
+            },
+            {
+              "code": "14",
+              "classification_number": "2305050114_16v2",
+              "name": "태양광발전사업 경제성 분석"
+            },
+            {
+              "code": "15",
+              "classification_number": "2305050115_16v2",
+              "name": "태양광발전사업 환경분석"
+            },
+            {
+              "code": "16",
+              "classification_number": "2305050116_16v2",
+              "name": "태양광발전사업부지 인허가 검토"
+            },
+            {
+              "code": "17",
+              "classification_number": "2305050117_16v2",
+              "name": "태양광발전사업 허가"
+            },
+            {
+              "code": "18",
+              "classification_number": "2305050118_16v2",
+              "name": "태양광발전 구조물 설계"
+            },
+            {
+              "code": "19",
+              "classification_number": "2305050119_16v2",
+              "name": "태양광발전 어레이 설계"
+            },
+            {
+              "code": "20",
+              "classification_number": "2305050120_16v2",
+              "name": "태양광발전 계통연계장치 설계"
+            },
+            {
+              "code": "21",
+              "classification_number": "2305050121_16v2",
+              "name": "태양광발전 토목 설계"
+            },
+            {
+              "code": "22",
+              "classification_number": "2305050122_16v2",
+              "name": "태양광발전 주요장치 준비"
+            },
+            {
+              "code": "23",
+              "classification_number": "2305050123_16v2",
+              "name": "태양광발전 연계장치 준비"
+            },
+            {
+              "code": "24",
+              "classification_number": "2305050124_16v2",
+              "name": "태양광발전 토목공사"
+            },
+            {
+              "code": "25",
+              "classification_number": "2305050125_16v2",
+              "name": "태양광발전 구조물 시공"
+            },
+            {
+              "code": "26",
+              "classification_number": "2305050126_16v2",
+              "name": "태양광발전 전기시설 공사"
+            },
+            {
+              "code": "27",
+              "classification_number": "2305050127_16v2",
+              "name": "태양광발전장치 사전검사"
+            },
+            {
+              "code": "28",
+              "classification_number": "2305050128_16v2",
+              "name": "태양광발전장치 준공검사"
+            },
+            {
+              "code": "29",
+              "classification_number": "2305050129_16v2",
+              "name": "태양광발전시스템 유지"
+            },
+            {
+              "code": "30",
+              "classification_number": "2305050130_16v2",
+              "name": "태양광발전시스템 보수"
+            },
+            {
+              "code": "31",
+              "classification_number": "2305050131_19v1",
+              "name": "태양광발전 기초 설계"
+            },
+            {
+              "code": "32",
+              "classification_number": "2305050132_19v1",
+              "name": "태양광발전 설비 구성요소 조사"
+            },
+            {
+              "code": "33",
+              "classification_number": "2305050133_19v1",
+              "name": "태양광발전 전기설비 시공"
+            },
+            {
+              "code": "34",
+              "classification_number": "2305050134_19v1",
+              "name": "태양광발전 설비 안전 조사"
+            },
+            {
+              "code": "35",
+              "classification_number": "2305050135_19v1",
+              "name": "태양광발전시스템 유지보수 점검"
+            }
+          ]
+        },
+        "23050502": {
+          "name_20260427": "태양열에너지생산",
+          "occupation_definition": "태양열에너지생산이란 태양열의 효율적 이용을 통해 환경 친화적인 에너지를 공급하기 위해 태양열 에너지 시스템에 대한 기획, 연구개발, 설계, 제조, 설치, 운영, 보수, 폐기하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305050201_14v1",
+              "name": "태양열시스템 기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305050202_14v1",
+              "name": "태양열시스템 기술개발"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305050203_14v1",
+              "name": "태양열시스템 제조설계"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305050204_14v1",
+              "name": "태양열시스템 구성요소 제조"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305050205_14v1",
+              "name": "태양열시스템 시공컨설팅"
+            },
+            {
+              "code": "06",
+              "classification_number": "2305050206_14v1",
+              "name": "태양열시스템 시공 설계"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305050207_14v1",
+              "name": "태양열시스템 설치"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305050208_14v1",
+              "name": "태양열시스템 감리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305050209_14v1",
+              "name": "태양열시스템 운영"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305050210_14v1",
+              "name": "태양열설비 유지보수"
+            }
+          ]
+        },
+        "23050504": {
+          "name_20260427": "바이오에너지생산",
+          "occupation_definition": "바이오에너지생산이란 재생 가능한 바이오매스를 활용하여 친환경적인 에너지 생산을 위한 시설을 설계, 설치, 운영을 통해 바이오연료 및 바이오에너지를 생산하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305050401_23v3",
+              "name": "바이오에너지생산 타당성 분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305050402_23v3",
+              "name": "바이오 원료·연료 수급"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305050403_23v3",
+              "name": "바이오연료 생산 공정 수립"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305050407_23v3",
+              "name": "바이오연료 생산 품질관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305050408_23v3",
+              "name": "열·전기에너지 생산"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305050409_23v3",
+              "name": "바이오에너지생산 환경관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305050410_23v3",
+              "name": "바이오에너지생산 안전관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2305050411_23v3",
+              "name": "바이오에너지생산 인허가"
+            },
+            {
+              "code": "12",
+              "classification_number": "2305050412_23v3",
+              "name": "기체 바이오연료 시스템 설계"
+            },
+            {
+              "code": "13",
+              "classification_number": "2305050413_23v3",
+              "name": "액체 바이오연료 시스템 설계"
+            },
+            {
+              "code": "14",
+              "classification_number": "2305050414_23v3",
+              "name": "고체 바이오연료 시스템 설계"
+            },
+            {
+              "code": "15",
+              "classification_number": "2305050415_23v3",
+              "name": "기체 바이오연료 시스템 설치운전"
+            },
+            {
+              "code": "16",
+              "classification_number": "2305050416_23v3",
+              "name": "액체 바이오연료 시스템 설치운전"
+            },
+            {
+              "code": "17",
+              "classification_number": "2305050417_23v3",
+              "name": "고체 바이오연료 시스템 설치운전"
+            },
+            {
+              "code": "18",
+              "classification_number": "2305050418_23v3",
+              "name": "바이오연료 시설 운전조건 개선"
+            },
+            {
+              "code": "19",
+              "classification_number": "2305050419_23v3",
+              "name": "기체 바이오연료 생산 설비 유지보수"
+            },
+            {
+              "code": "20",
+              "classification_number": "2305050420_17v2",
+              "name": "액체 바이오연료 생산 설비 유지보수"
+            },
+            {
+              "code": "21",
+              "classification_number": "2305050421_17v2",
+              "name": "고체 바이오연료 생산 설비 유지보수"
+            }
+          ]
+        },
+        "23050505": {
+          "name_20260427": "해양에너지생산",
+          "occupation_definition": "해양에너지생산이란 국가 에너지 공급 체계 다원화 및 온실가스 배출 저감에 기여하기 위하여 조력, 조류, 파력, 해수온도차 등의 해양에너지 발전 시설을 설계, 제작, 시공을 위해 해양환경과 안전이 확보된 발전 시스템을 구축 운영하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305050501_14v1",
+              "name": "해양에너지 부존량 평가분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305050502_14v1",
+              "name": "해양환경영향 평가"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305050503_14v1",
+              "name": "해양환경영향 저감"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305050504_14v1",
+              "name": "해양에너지 발전시스템 설계"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305050505_14v1",
+              "name": "해양에너지생산 기반시설 설계"
+            },
+            {
+              "code": "06",
+              "classification_number": "2305050506_14v1",
+              "name": "해양에너지 인증"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305050507_14v1",
+              "name": "해양에너지 생산설비 제작생산"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305050508_14v1",
+              "name": "해양에너지 생산설비 설치"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305050509_14v1",
+              "name": "해양에너지 발전 전력 송배전"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305050510_14v1",
+              "name": "해양에너지 발전시설 운영관리"
+            }
+          ]
+        },
+        "23050506": {
+          "name_20260427": "풍력에너지생산",
+          "occupation_definition": "풍력에너지생산이란 재생 가능한 풍력 에너지 생산을 위한 자원조사와 발전장치를 설계, 생산하고, 발전단지를 설계, 시공, 유지관리를 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "07",
+              "classification_number": "2305050607_17v2",
+              "name": "풍력발전에너지 공급"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305050608_17v2",
+              "name": "풍력발전단지 유지보수"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305050609_17v2",
+              "name": "풍력발전단지 운영"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305050610_17v2",
+              "name": "풍력발전시스템 안전관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2305050611_17v2",
+              "name": "풍력자원 조사 분석"
+            },
+            {
+              "code": "12",
+              "classification_number": "2305050612_17v2",
+              "name": "풍력자원 계측장비 건설 운영"
+            },
+            {
+              "code": "13",
+              "classification_number": "2305050613_17v1",
+              "name": "풍력발전사업 인허가 검토"
+            },
+            {
+              "code": "14",
+              "classification_number": "2305050614_17v2",
+              "name": "풍력발전단지 타당성 분석"
+            },
+            {
+              "code": "15",
+              "classification_number": "2305050615_17v2",
+              "name": "풍력발전시스템 설계"
+            },
+            {
+              "code": "16",
+              "classification_number": "2305050616_17v2",
+              "name": "풍력발전시스템 구성요소 설계"
+            },
+            {
+              "code": "17",
+              "classification_number": "2305050617_17v2",
+              "name": "풍력발전시스템 구성요소 생산"
+            },
+            {
+              "code": "18",
+              "classification_number": "2305050618_17v2",
+              "name": "풍력발전시스템 생산"
+            },
+            {
+              "code": "19",
+              "classification_number": "2305050619_17v2",
+              "name": "풍력발전시스템 시험"
+            },
+            {
+              "code": "20",
+              "classification_number": "2305050620_17v2",
+              "name": "풍력발전시스템 인증"
+            },
+            {
+              "code": "21",
+              "classification_number": "2305050621_17v2",
+              "name": "풍력발전단지 설계"
+            },
+            {
+              "code": "22",
+              "classification_number": "2305050622_17v2",
+              "name": "풍력발전단지 건설"
+            },
+            {
+              "code": "23",
+              "classification_number": "2305050623_17v1",
+              "name": "풍력발전단지 계통연계 분석"
+            },
+            {
+              "code": "24",
+              "classification_number": "2305050624_17v2",
+              "name": "풍력발전시스템 설치"
+            },
+            {
+              "code": "25",
+              "classification_number": "2305050625_17v2",
+              "name": "풍력발전단지 시운전"
+            }
+          ]
+        },
+        "23050507": {
+          "name_20260427": "폐자원에너지생산",
+          "occupation_definition": "폐자원에너지생산이란 폐자원을 친환경적으로 회수해서 유용하게 사용하고 환경을 개선하기 위해 폐자원에 포함되어 버려지는 에너지를 전처리, 고형연료화, 연소, 열분해, 가스화 및 재처리를 통해 활용하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305050701_20v2",
+              "name": "폐자원에너지생산 기본계획"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305050703_20v2",
+              "name": "폐자원에너지 고형연료 생산"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305050704_20v2",
+              "name": "폐자원 탈수·건조"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305050705_20v2",
+              "name": "폐자원 연소"
+            },
+            {
+              "code": "06",
+              "classification_number": "2305050706_20v2",
+              "name": "폐자원 열분해·가스화"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305050707_20v2",
+              "name": "폐자원에너지생산 배기가스 처리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305050708_20v2",
+              "name": "폐열회수설비 설치·운영"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305050709_20v2",
+              "name": "폐열발전설비 설치·운영"
+            },
+            {
+              "code": "12",
+              "classification_number": "2305050712_20v2",
+              "name": "연소재 처리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2305050713_20v1",
+              "name": "폐자원에너지생산설비 유지보수"
+            },
+            {
+              "code": "14",
+              "classification_number": "2305050714_20v1",
+              "name": "폐자원에너지생산 환경관리"
+            }
+          ]
+        },
+        "23050508": {
+          "name_20260427": "지열에너지생산·활용",
+          "occupation_definition": "지열에너지생산·활용이란 지중이나 지하수 등에 포함된 열을 생산·활용(냉난방)하여 기술적, 경제적, 관리적 행위를 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305050801_16v1",
+              "name": "지열냉난방 설치기본계획"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305050802_16v1",
+              "name": "지중열전도도 측정"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305050803_16v1",
+              "name": "지열 히트펌프 설계"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305050804_16v1",
+              "name": "지중열교환기 설계"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305050805_16v1",
+              "name": "지열시스템 설계도서 작성"
+            },
+            {
+              "code": "06",
+              "classification_number": "2305050806_16v1",
+              "name": "지열시스템 시공 계획"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305050807_16v1",
+              "name": "지열시스템 천공"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305050808_16v1",
+              "name": "지중열교환기 설치"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305050809_16v1",
+              "name": "지열시스템 설치"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305050810_16v1",
+              "name": "지열시스템 유지관리"
+            }
+          ]
+        }
+      },
+      "230506": {
+        "23050601": {
+          "name_20260427": "에너지절약서비스",
+          "occupation_definition": "에너지절약서비스는 산업시설, 건축물의 전기 및 열 에너지 사용 및 소비에 대한 진단, 설계, 시공, 검증, 사후관리 등의 활동을 통해 에너지 및 온실가스 절감을 위한 서비스를 종합적으로 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305060101_15v1",
+              "name": "사업 환경 분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305060102_15v1",
+              "name": "에너지 현황파악"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305060103_15v1",
+              "name": "에너지 분석"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305060104_15v1",
+              "name": "에너지 절감안 도출"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305060105_15v1",
+              "name": "경제성 분석"
+            },
+            {
+              "code": "06",
+              "classification_number": "2305060106_15v1",
+              "name": "제안서 작성"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305060107_15v1",
+              "name": "계약관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305060108_15v1",
+              "name": "시공관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305060109_15v1",
+              "name": "측정 검증"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305060110_15v1",
+              "name": "사후관리"
+            }
+          ]
+        },
+        "23050602": {
+          "name_20260427": "건물에너지관리시스템운영관리",
+          "occupation_definition": "건물에너지관리시스템(Building Energy Management System, 이하 “BEMS”라 한다) 운영관리란 건물의 지속적인 에너지 효율 관리를 위해 건물에너지 현황 파악부터 운영계획 및 운영, 운영데이터 분석, 성과관리를 통해 건물의 효율적인 에너지 성능개선 및 지속적인 에너지 절감 개선방향을 제시하기 위한 운영관리를 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305060201_24v2",
+              "name": "건물에너지 현황 파악"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305060202_24v2",
+              "name": "BEMS 운영 계획"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305060203_24v2",
+              "name": "BEMS 운영"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305060204_24v2",
+              "name": "BEMS 운영 데이터 분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305060205_24v2",
+              "name": "BEMS 운영 성과 관리"
+            }
+          ]
+        }
+      },
+      "230507": {
+        "23050701": {
+          "name_20260427": "연료전지에너지생산",
+          "occupation_definition": "",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305070101_17v2",
+              "name": "연료전지발전사업 타당성 분석"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305070102_17v2",
+              "name": "연료전지발전사업 계획 수립"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305070104_17v2",
+              "name": "연료전지발전설비용 인프라 설계"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305070105_17v2",
+              "name": "연료전지발전사업 인허가 검토"
+            },
+            {
+              "code": "06",
+              "classification_number": "2305070106_17v2",
+              "name": "연료전지발전소 기반 공사"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305070107_17v2",
+              "name": "연료전지발전설비 설치"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305070108_17v2",
+              "name": "연료전지발전설비 운영"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305070109_17v2",
+              "name": "연료전지발전설비 유지보수"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305070110_17v2",
+              "name": "연료전지발전설비 안전관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2305070111_17v2",
+              "name": "연료전지 연료공급계통 제작"
+            },
+            {
+              "code": "12",
+              "classification_number": "2305070112_17v2",
+              "name": "건물용 연료전지 스택 제작"
+            },
+            {
+              "code": "13",
+              "classification_number": "2305070113_17v2",
+              "name": "발전용 연료전지 스택 제작"
+            },
+            {
+              "code": "14",
+              "classification_number": "2305070114_17v2",
+              "name": "연료전지 주변장치 제작"
+            },
+            {
+              "code": "15",
+              "classification_number": "2305070115_17v2",
+              "name": "연료전지시스템 시험인증"
+            },
+            {
+              "code": "16",
+              "classification_number": "2305070116_17v1",
+              "name": "연료전지 계통연계장치 제작"
+            },
+            {
+              "code": "17",
+              "classification_number": "2305070117_17v1",
+              "name": "연료전지발전설비 감리"
+            }
+          ]
+        },
+        "23050702": {
+          "name_20260427": "수소연료전지제조",
+          "occupation_definition": "",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305070201_19v1",
+              "name": "수소연료전지 제작 기획"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305070202_19v1",
+              "name": "단위전지 설계·제작"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305070203_19v1",
+              "name": "스택 설계·제작"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305070204_19v1",
+              "name": "공기공급계 설계·제작"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305070205_19v1",
+              "name": "열관리계 설계·제작"
+            },
+            {
+              "code": "06",
+              "classification_number": "2305070206_19v1",
+              "name": "열회수장치 설계·제작"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305070207_19v1",
+              "name": "연료공급계 설계·제작"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305070208_19v1",
+              "name": "수소연료전지 제어기 설계·제작"
+            },
+            {
+              "code": "09",
+              "classification_number": "2305070209_19v1",
+              "name": "시스템 평가"
+            },
+            {
+              "code": "10",
+              "classification_number": "2305070210_19v1",
+              "name": "품질검수"
+            },
+            {
+              "code": "11",
+              "classification_number": "2305070211_21v1",
+              "name": "시스템 유지보수"
+            }
+          ]
+        },
+        "23050703": {
+          "name_20260427": "수소공급",
+          "occupation_definition": "수소 공급이란 기체 수소를 압축, 액화 또는 화학적으로 변환하기 위해 공정시스템을 운전하고 수소를 안전하게 저장·이송하여 수소 활용처에 공급하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2305070301_22v1",
+              "name": "수소압축 시스템 운영"
+            },
+            {
+              "code": "02",
+              "classification_number": "2305070302_22v1",
+              "name": "수소액화 시스템 운영"
+            },
+            {
+              "code": "03",
+              "classification_number": "2305070303_22v1",
+              "name": "액상 수소화물 반응 시스템 운영"
+            },
+            {
+              "code": "04",
+              "classification_number": "2305070304_22v1",
+              "name": "정치형 저장시스템 관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2305070305_22v1",
+              "name": "운송용 저장탱크 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2305070306_22v1",
+              "name": "수소저장이송 안전환경 관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2305070307_22v1",
+              "name": "공정·설비 위험성 평가"
+            },
+            {
+              "code": "08",
+              "classification_number": "2305070308_22v1",
+              "name": "수소 배관망 관리"
+            }
+          ]
+        }
+      }
+    },
+    "2306": {
+      "230601": {
+        "23060100": {
+          "name_20260427": "산업안전관리공통직무",
+          "occupation_definition": "산업안전관리공통직무는 전 산업에서 발생할 수 있는 재해를 방지하기 위하여, 전반적인 사업장 안전관리를 수행하고, 발생한 재해에 대한 원인분석을 통해 안전한 작업환경을 조성하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2306010001_21v1",
+              "name": "산업안전관리 계획수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2306010002_21v1",
+              "name": "산업안전 위험성평가"
+            },
+            {
+              "code": "03",
+              "classification_number": "2306010003_21v1",
+              "name": "사업장 안전점검"
+            },
+            {
+              "code": "04",
+              "classification_number": "2306010004_21v1",
+              "name": "산업안전교육"
+            },
+            {
+              "code": "05",
+              "classification_number": "2306010005_21v1",
+              "name": "협력업체 산업안전관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2306010006_21v1",
+              "name": "산업재해 대응"
+            },
+            {
+              "code": "07",
+              "classification_number": "2306010007_21v1",
+              "name": "산업안전 문서관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2306010008_21v1",
+              "name": "산업안전 보호장비관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2306010009_21v1",
+              "name": "사업장 내 교통안전관리"
+            }
+          ]
+        },
+        "23060101": {
+          "name_20260427": "기계안전관리",
+          "occupation_definition": "기계안전관리는 기계설비로 인한 재해 분석을 통하여 기계의 위험성을 도출하고 설비의 안전대책에 대한 기술 전반을 이해함으로써, 공작기계·프레스 및 전단기·운반기계와 양중기 등의 유해위험기계기구의 설계·제작·설치·사용 및 정비시 안전대책에 적용·관리하여 안전하고 쾌적한 작업환경을 조성하는 업무에 종사.",
+          "units": [
+            {
+              "code": "03",
+              "classification_number": "2306010103_21v3",
+              "name": "기계작업공정 특성 분석"
+            },
+            {
+              "code": "14",
+              "classification_number": "2306010114_21v4",
+              "name": "기계안전시설 관리"
+            },
+            {
+              "code": "23",
+              "classification_number": "2306010123_21v2",
+              "name": "기계안전점검"
+            },
+            {
+              "code": "25",
+              "classification_number": "2306010125_21v3",
+              "name": "기계 위험성평가"
+            }
+          ]
+        },
+        "23060102": {
+          "name_20260427": "전기안전관리",
+          "occupation_definition": "전기안전관리는 안전한 작업환경을 조성하기 위하여 전기재해방지에 대한 기반기술을 이해하고, 전기 에너지로 인한 전기 재해의 위험성을 분석·도출하여, 전기설비 안전관리에 적용함으로써, 전기 사고, 감전 재해, 전기 화재·폭발, 정전기 장·재해를 예방하고 대응하는 업무에 종사.",
+          "units": [
+            {
+              "code": "14",
+              "classification_number": "2306010214_21v3",
+              "name": "전기작업 안전관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "2306010218_21v2",
+              "name": "정전기 위험관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "2306010219_21v2",
+              "name": "전기 화재 위험관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "2306010220_21v2",
+              "name": "전기 방폭 관리"
+            },
+            {
+              "code": "21",
+              "classification_number": "2306010221_21v1",
+              "name": "감전 위험관리"
+            }
+          ]
+        },
+        "23060103": {
+          "name_20260427": "건설안전관리",
+          "occupation_definition": "건설안전관리는 건설재해(떨어짐, 맞음, 무너짐 등)분석을 통하여 건설물의 시공 관리상의 위험성을 도출하고 건설재해방지에 대한 기반기술을 이해함으로써, 공종별 안전대책에 적용·관리하여 안전하고 쾌적한 작업환경을 조성하는 업무에 종사.",
+          "units": [
+            {
+              "code": "03",
+              "classification_number": "2306010303_21v4",
+              "name": "건설공사 특성분석"
+            },
+            {
+              "code": "05",
+              "classification_number": "2306010305_21v5",
+              "name": "건설현장 안전시설 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2306010306_21v5",
+              "name": "건설현장 안전점검"
+            },
+            {
+              "code": "11",
+              "classification_number": "2306010311_21v5",
+              "name": "건설업 산업안전보건관리비 관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2306010315_21v3",
+              "name": "건설현장 유해·위험물질 관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2306010316_21v3",
+              "name": "건설공사 전기작업 안전관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2306010317_21v3",
+              "name": "건설기계·운송장비 안전관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "2306010320_21v3",
+              "name": "건설현장 유해·위험요인관리"
+            },
+            {
+              "code": "21",
+              "classification_number": "2306010321_21v3",
+              "name": "건설현장 안전사고 예방"
+            },
+            {
+              "code": "22",
+              "classification_number": "2306010322_21v3",
+              "name": "비계·거푸집 동바리  가설구조물 위험방지"
+            },
+            {
+              "code": "25",
+              "classification_number": "2306010325_21v5",
+              "name": "건설공사 위험성평가"
+            }
+          ]
+        },
+        "23060104": {
+          "name_20260427": "화공안전관리",
+          "occupation_definition": "화공안전관리란 유해·위험물질의 누출 또는 화재·폭발 사고로부터 손실을 방지하기 위해 유해·위험 물질의 위험성 및 안전대책에 대한 기반기술을 이해하고 유해·위험 물질의 저장·취급·사용 등에 적용·관리하여 안전하고 쾌적한 작업환경을 조성하기 위하는 업무에 종사.",
+          "units": [
+            {
+              "code": "14",
+              "classification_number": "2306010414_21v3",
+              "name": "화재·폭발·누출 사고  예방"
+            },
+            {
+              "code": "15",
+              "classification_number": "2306010415_21v4",
+              "name": "화학물질 안전관리 실행"
+            },
+            {
+              "code": "17",
+              "classification_number": "2306010417_21v3",
+              "name": "화학공정 정성적 위험성 평가"
+            },
+            {
+              "code": "18",
+              "classification_number": "2306010418_21v3",
+              "name": "화학공정 정량적 위험성 평가"
+            },
+            {
+              "code": "23",
+              "classification_number": "2306010423_21v2",
+              "name": "화공안전 법규 적용"
+            },
+            {
+              "code": "24",
+              "classification_number": "2306010424_21v2",
+              "name": "화공안전시설 관리"
+            },
+            {
+              "code": "26",
+              "classification_number": "2306010426_21v2",
+              "name": "화공안전점검"
+            },
+            {
+              "code": "29",
+              "classification_number": "2306010429_21v4",
+              "name": "화학설비 안전운전관리"
+            },
+            {
+              "code": "30",
+              "classification_number": "2306010430_21v2",
+              "name": "화공 안전설계"
+            }
+          ]
+        },
+        "23060105": {
+          "name_20260427": "가스안전관리",
+          "occupation_definition": "가스안전관리는 고압가스, 액화석유가스, 도시가스의 제조, 공급, 충전, 저장, 판매, 사용, 용기 등의 제조, 가스용품 제조 및 운반 그리고 가스설비에 대한 설계·시공, 검사, 점검과 응급조치 및 유지관리 등 제반 안전관리를 통해 가스 종사자 및 국민의 안전을 확보하는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "2306010502_21v2",
+              "name": "가스 법령 활용"
+            },
+            {
+              "code": "03",
+              "classification_number": "2306010503_21v2",
+              "name": "가스 특성 활용"
+            },
+            {
+              "code": "04",
+              "classification_number": "2306010504_21v2",
+              "name": "가스시설 설계·시공관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2306010505_21v2",
+              "name": "가스시설 안전관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2306010506_21v2",
+              "name": "부식 방지 기술"
+            },
+            {
+              "code": "07",
+              "classification_number": "2306010507_21v2",
+              "name": "전기 방폭 기술"
+            },
+            {
+              "code": "09",
+              "classification_number": "2306010509_21v2",
+              "name": "가스시설 안전성 평가"
+            }
+          ]
+        },
+        "23060106": {
+          "name_20260427": "방사선측정평가",
+          "occupation_definition": "방사선측정평가는 방사선계측 원리와 시스템 운영 절차를 이해하고, 방사선원별 요구되는 시료 전처리 과정 수행과 결과 분석 등의 실무 검증을 통하여 방사선/능을 측정·분석·평가하여 보고서를 작성하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2306010601_21v2",
+              "name": "방사선(능) 측정기기 취급"
+            },
+            {
+              "code": "02",
+              "classification_number": "2306010602_21v2",
+              "name": "핵종분석"
+            },
+            {
+              "code": "03",
+              "classification_number": "2306010603_21v2",
+              "name": "오염도 측정"
+            },
+            {
+              "code": "04",
+              "classification_number": "2306010604_21v2",
+              "name": "환경방사선(능) 측정"
+            },
+            {
+              "code": "05",
+              "classification_number": "2306010605_21v2",
+              "name": "치료방사선 측정"
+            },
+            {
+              "code": "06",
+              "classification_number": "2306010606_21v2",
+              "name": "진단방사선 측정"
+            },
+            {
+              "code": "07",
+              "classification_number": "2306010607_21v2",
+              "name": "핵의학방사능 측정"
+            },
+            {
+              "code": "08",
+              "classification_number": "2306010608_21v2",
+              "name": "중성자 측정"
+            },
+            {
+              "code": "09",
+              "classification_number": "2306010609_21v2",
+              "name": "피폭방사선량 평가"
+            },
+            {
+              "code": "10",
+              "classification_number": "2306010610_21v2",
+              "name": "방사선 안전 모니터링"
+            },
+            {
+              "code": "11",
+              "classification_number": "2306010611_21v2",
+              "name": "교정 및 시험"
+            },
+            {
+              "code": "12",
+              "classification_number": "2306010612_21v2",
+              "name": "품질경영시스템 유지"
+            },
+            {
+              "code": "13",
+              "classification_number": "2306010613_21v2",
+              "name": "결과보고서 작성"
+            }
+          ]
+        },
+        "23060107": {
+          "name_20260427": "원자력발전소해체방사성폐기물관리",
+          "occupation_definition": "“원자력발전소 해체방사성폐기물관리“란 원자력발전소 해체과정에서 발생된 방사성폐기물의 종합적이고 안전한 관리에 대한 일련의 모든 활동을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2306010701_21v2",
+              "name": "해체방사성폐기물 관리 계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2306010702_21v2",
+              "name": "해체방사성폐기물 분류"
+            },
+            {
+              "code": "03",
+              "classification_number": "2306010703_21v2",
+              "name": "해체방사성폐기물 저감화"
+            },
+            {
+              "code": "04",
+              "classification_number": "2306010704_21v2",
+              "name": "해체방사성폐기물 고정·고형화"
+            },
+            {
+              "code": "05",
+              "classification_number": "2306010705_21v2",
+              "name": "해체방사성폐기물 포장·운반"
+            },
+            {
+              "code": "06",
+              "classification_number": "2306010706_21v2",
+              "name": "해체방사성폐기물 이력관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2306010707_21v2",
+              "name": "해체방사성폐기물 품질·안전관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2306010708_21v2",
+              "name": "해체방사성폐기물 저장·보관"
+            },
+            {
+              "code": "09",
+              "classification_number": "2306010709_21v2",
+              "name": "해체방사성폐기물 자체처분"
+            },
+            {
+              "code": "10",
+              "classification_number": "2306010710_21v2",
+              "name": "해체방사성폐기물 영구처분"
+            }
+          ]
+        }
+      },
+      "230602": {
+        "23060201": {
+          "name_20260427": "산업보건관리",
+          "occupation_definition": "산업보건관리는 근로자들의 육체적·정신적·사회적 건강을 유지 증진 시키며 작업조건으로 인한 질병을 예방하고 건강에 유해한 작업환경을 개선하며 근로자를 생리적으로나 심리적으로 적합한 작업환경에 배치하여 건강하게 근무하도록 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2306020101_23v4",
+              "name": "보건관리계획 수립 평가"
+            },
+            {
+              "code": "02",
+              "classification_number": "2306020102_23v3",
+              "name": "산업보건관리체제 확립"
+            },
+            {
+              "code": "03",
+              "classification_number": "2306020103_23v3",
+              "name": "산업재해관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2306020105_23v4",
+              "name": "위험성평가(보건분야)"
+            },
+            {
+              "code": "06",
+              "classification_number": "2306020106_23v4",
+              "name": "작업환경관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2306020107_23v4",
+              "name": "작업관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2306020108_23v4",
+              "name": "건강관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2306020109_23v4",
+              "name": "응급조치"
+            },
+            {
+              "code": "10",
+              "classification_number": "2306020110_23v4",
+              "name": "사업장 건강증진"
+            },
+            {
+              "code": "11",
+              "classification_number": "2306020111_23v3",
+              "name": "사업장 산업보건교육"
+            },
+            {
+              "code": "13",
+              "classification_number": "2306020113_23v3",
+              "name": "보건관련 문서관리"
+            }
+          ]
+        },
+        "23060202": {
+          "name_20260427": "근로자작업환경관리",
+          "occupation_definition": "근로자작업환경관리는 근로자 건강에 영향을 줄 수 있는 유해·위험요인을 예측, 인지, 측정, 평가하여 쾌적한 작업환경조성을 위한 관리대책을 마련하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2306020201_23v4",
+              "name": "작업환경측정계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2306020202_23v3",
+              "name": "작업환경측정시료 채취"
+            },
+            {
+              "code": "03",
+              "classification_number": "2306020203_23v3",
+              "name": "작업환경측정시료 분석"
+            },
+            {
+              "code": "12",
+              "classification_number": "2306020212_23v4",
+              "name": "근골격계부담작업 조사"
+            },
+            {
+              "code": "13",
+              "classification_number": "2306020213_23v4",
+              "name": "작업환경측정결과 평가"
+            }
+          ]
+        }
+      },
+      "230603": {
+        "23060301": {
+          "name_20260427": "비파괴검사",
+          "occupation_definition": "비파괴검사는 물리적 현상의 원리를 이용하여 검사할 대상물을 손상시키지 아니하고 그 대상물에 존재하는 불완전성을 조사하고 판단하는 업무에 종사.",
+          "units": [
+            {
+              "code": "09",
+              "classification_number": "2306030109_20v4",
+              "name": "육안 비파괴검사"
+            },
+            {
+              "code": "16",
+              "classification_number": "2306030116_20v1",
+              "name": "고객요구사항 검토"
+            },
+            {
+              "code": "17",
+              "classification_number": "2306030117_20v1",
+              "name": "검사 비용 산정"
+            },
+            {
+              "code": "18",
+              "classification_number": "2306030118_20v1",
+              "name": "검사 계획 수립"
+            },
+            {
+              "code": "19",
+              "classification_number": "2306030119_20v1",
+              "name": "산업안전보건관리"
+            }
+          ]
+        },
+        "23060302": {
+          "name_20260427": "방사선비파괴검사",
+          "occupation_definition": "방사선 비파괴검사는 방사선 투과의 원리를 이용하여 검사할 대상물을 손상시키지 아니하고 그 대상물에 존재하는 불완전성을 조사하고 판단하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2306030201_20v1",
+              "name": "방사선 안전관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "2306030202_20v1",
+              "name": "방사선 장비 운용"
+            },
+            {
+              "code": "03",
+              "classification_number": "2306030203_20v1",
+              "name": "맞대기 용접부 방사선 촬영"
+            },
+            {
+              "code": "04",
+              "classification_number": "2306030204_20v1",
+              "name": "원둘레 용접부 방사선 촬영"
+            },
+            {
+              "code": "05",
+              "classification_number": "2306030205_20v1",
+              "name": "필릿 용접부 방사선 촬영"
+            },
+            {
+              "code": "06",
+              "classification_number": "2306030206_20v1",
+              "name": "주조품 방사선 촬영"
+            },
+            {
+              "code": "07",
+              "classification_number": "2306030207_20v1",
+              "name": "필름 현상"
+            },
+            {
+              "code": "08",
+              "classification_number": "2306030208_20v1",
+              "name": "방사선 투과사진 판독"
+            }
+          ]
+        },
+        "23060303": {
+          "name_20260427": "초음파비파괴검사",
+          "occupation_definition": "초음파 비파괴검사는 초음파의 물리적 성질을 이용하여 검사할 대상물을 손상시키지 아니하고 그 대상물에 존재하는 불완전성을 조사하고 판단하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2306030301_20v1",
+              "name": "초음파 장비점검"
+            },
+            {
+              "code": "02",
+              "classification_number": "2306030302_20v1",
+              "name": "초음파 두께측정"
+            },
+            {
+              "code": "03",
+              "classification_number": "2306030303_20v1",
+              "name": "맞대기 용접부 초음파 스캔"
+            },
+            {
+              "code": "04",
+              "classification_number": "2306030304_20v1",
+              "name": "필릿 용접부 초음파 스캔"
+            },
+            {
+              "code": "05",
+              "classification_number": "2306030305_20v1",
+              "name": "곡률 용접부 초음파 스캔"
+            },
+            {
+              "code": "06",
+              "classification_number": "2306030306_20v1",
+              "name": "가공 제품 초음파 스캔"
+            },
+            {
+              "code": "07",
+              "classification_number": "2306030307_20v1",
+              "name": "초음파 지시 평가"
+            }
+          ]
+        },
+        "23060304": {
+          "name_20260427": "자기비파괴검사",
+          "occupation_definition": "자기 비파괴검사는 강자성체를 자화하고 불연속부에 누설되는 자속을 이용하여 검사할 대상물을 손상시키지 아니하고 그 대상물에 존재하는 불완전성을 조사하고 판단하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2306030401_20v1",
+              "name": "자기 비파괴검사 장비점검"
+            },
+            {
+              "code": "02",
+              "classification_number": "2306030402_20v1",
+              "name": "자기 비파괴검사 탐상제 점검"
+            },
+            {
+              "code": "03",
+              "classification_number": "2306030403_20v1",
+              "name": "직접 통전 자기 비파괴검사"
+            },
+            {
+              "code": "04",
+              "classification_number": "2306030404_20v1",
+              "name": "간접 통전 자기 비파괴검사"
+            },
+            {
+              "code": "05",
+              "classification_number": "2306030405_20v1",
+              "name": "프로드 통전 자기 비파괴검사"
+            },
+            {
+              "code": "06",
+              "classification_number": "2306030406_20v1",
+              "name": "코일 통전 자기 비파괴검사"
+            },
+            {
+              "code": "07",
+              "classification_number": "2306030407_20v1",
+              "name": "요크 통전 자기 비파괴검사"
+            },
+            {
+              "code": "08",
+              "classification_number": "2306030408_20v1",
+              "name": "자분 지시모양 평가"
+            }
+          ]
+        },
+        "23060305": {
+          "name_20260427": "침투비파괴검사",
+          "occupation_definition": "침투 비파괴검사는 액체의 표면장력에 기인한 모세관 현상을 이용하여 검사할 대상물을 손상시키지 아니하고 그 대상물에 존재하는 불완전성을 조사하고 판단하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2306030501_20v1",
+              "name": "침투 비파괴검사 장비점검"
+            },
+            {
+              "code": "02",
+              "classification_number": "2306030502_20v1",
+              "name": "침투 비파괴검사 탐상제 점검"
+            },
+            {
+              "code": "03",
+              "classification_number": "2306030503_20v1",
+              "name": "수세성 침투 비파괴검사"
+            },
+            {
+              "code": "04",
+              "classification_number": "2306030504_20v1",
+              "name": "친수성 후유화 침투 비파괴검사"
+            },
+            {
+              "code": "05",
+              "classification_number": "2306030505_20v1",
+              "name": "친유성 후유화 침투 비파괴검사"
+            },
+            {
+              "code": "06",
+              "classification_number": "2306030506_20v1",
+              "name": "용제 제거성 침투 비파괴검사"
+            },
+            {
+              "code": "07",
+              "classification_number": "2306030507_20v1",
+              "name": "침투 지시모양 평가"
+            }
+          ]
+        },
+        "23060306": {
+          "name_20260427": "와전류비파괴검사",
+          "occupation_definition": "와전류 비파괴검사는 전자유도 현상에 의해 발생된 와전류를 이용하여 검사할 대상물을 손상시키지 아니하고 그 대상물에 존재하는 불완전성을 조사하고 판단하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2306030601_20v1",
+              "name": "와전류 비파괴검사 장비 운용"
+            },
+            {
+              "code": "02",
+              "classification_number": "2306030602_20v1",
+              "name": "표면형 와전류 비파괴검사"
+            },
+            {
+              "code": "03",
+              "classification_number": "2306030603_20v1",
+              "name": "내삽형 와전류 비파괴검사"
+            },
+            {
+              "code": "04",
+              "classification_number": "2306030604_20v1",
+              "name": "관통형 와전류 비파괴검사"
+            },
+            {
+              "code": "05",
+              "classification_number": "2306030605_20v1",
+              "name": "볼트홀 와전류 비파괴검사"
+            },
+            {
+              "code": "06",
+              "classification_number": "2306030606_20v1",
+              "name": "전도도 측정"
+            },
+            {
+              "code": "07",
+              "classification_number": "2306030607_20v1",
+              "name": "도막두께 측정"
+            },
+            {
+              "code": "08",
+              "classification_number": "2306030608_20v1",
+              "name": "와전류 지시 평가"
+            }
+          ]
+        },
+        "23060307": {
+          "name_20260427": "누설비파괴검사",
+          "occupation_definition": "누설 비파괴검사는 압력 경계에서 유체의 흐름을 이용하여 검사할 대상물을 손상시키지 아니하고 그 대상물에 존재하는 불완전성을 조사하고 판단하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2306030701_20v1",
+              "name": "누설 비파괴검사 장비 교정"
+            },
+            {
+              "code": "02",
+              "classification_number": "2306030702_20v1",
+              "name": "직접가압 기포누설 검사"
+            },
+            {
+              "code": "03",
+              "classification_number": "2306030703_20v1",
+              "name": "진공상자 누설 검사"
+            },
+            {
+              "code": "04",
+              "classification_number": "2306030704_20v1",
+              "name": "할로겐 누설 검사"
+            },
+            {
+              "code": "05",
+              "classification_number": "2306030705_20v1",
+              "name": "헬륨 질량분석검출기 누설 검사"
+            },
+            {
+              "code": "06",
+              "classification_number": "2306030706_20v1",
+              "name": "헬륨 질량분석추적자 누설 검사"
+            },
+            {
+              "code": "07",
+              "classification_number": "2306030707_20v1",
+              "name": "압력변화 누설 검사"
+            },
+            {
+              "code": "08",
+              "classification_number": "2306030708_20v1",
+              "name": "암모니아 누설 검사"
+            },
+            {
+              "code": "09",
+              "classification_number": "2306030709_20v1",
+              "name": "누설 지시 평가"
+            }
+          ]
+        },
+        "23060308": {
+          "name_20260427": "특수비파괴검사",
+          "occupation_definition": "특수 비파괴검사는 기존의 대중화된 비파괴검사 기술과 다른 검사 기법 등을 활용해 검사할 대상물을 손상시키지 아니하고 그 대상물에 존재하는 불완전성을 조사하고 판단하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2306030801_20v4",
+              "name": "음향방출 비파괴검사"
+            },
+            {
+              "code": "02",
+              "classification_number": "2306030802_20v4",
+              "name": "열화상 비파괴검사"
+            },
+            {
+              "code": "03",
+              "classification_number": "2306030803_20v4",
+              "name": "응력측정 비파괴검사"
+            },
+            {
+              "code": "04",
+              "classification_number": "2306030804_20v1",
+              "name": "디지털 방사선 장비 운용"
+            },
+            {
+              "code": "05",
+              "classification_number": "2306030805_20v1",
+              "name": "디지털 방사선 영상 판독"
+            },
+            {
+              "code": "06",
+              "classification_number": "2306030806_20v1",
+              "name": "위상배열 초음파(PAUT) 비파괴검사"
+            },
+            {
+              "code": "07",
+              "classification_number": "2306030807_20v1",
+              "name": "회절파 시간측정(TOFD) 비파괴검사"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

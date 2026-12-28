@@ -1,0 +1,213 @@
+{
+  "schema_version": "0.1.0",
+  "source": {
+    "metadata": {
+      "jd_id": "jd-demo-001",
+      "source_url": "https://example.com/jobs/demo-001",
+      "input_type": "url",
+      "platform": "synthetic-fixture",
+      "collected_at": "2026-12-28T00:00:00+09:00",
+      "original_text": "가상 기업\n직무: 서비스 기획자\n주요 업무: 고객 요구사항을 분석합니다.\n필수 자격: SQL 활용 가능",
+      "source_sha256": "a7e86036ade030d43b5e5e075863731b4575f1da3146b0a9ddb0ce767e11a3a5"
+    },
+    "company": {
+      "name": "가상 기업",
+      "description": null,
+      "industry": null,
+      "business_domain": null,
+      "products_services": []
+    },
+    "position": {
+      "title": "서비스 기획자",
+      "department": null,
+      "seniority": null,
+      "description": null
+    },
+    "responsibilities": [
+      {
+        "responsibility_id": "R001",
+        "original_text": "고객 요구사항을 분석합니다.",
+        "evidence_ids": [
+          "E003"
+        ]
+      }
+    ],
+    "requirements": [
+      {
+        "requirement_id": "Q001",
+        "category": "required",
+        "kind": "skill",
+        "original_text": "SQL 활용 가능",
+        "evidence_ids": [
+          "E004"
+        ]
+      }
+    ],
+    "conditions": {
+      "employment_type": null,
+      "experience_text": null,
+      "education_text": null,
+      "location": null,
+      "work_conditions": null,
+      "deadline_text": null,
+      "posted_at_text": null
+    }
+  },
+  "analysis": {
+    "ncs_classification": [],
+    "task_mapping": [
+      {
+        "task_id": "T001",
+        "source_responsibility_ids": [
+          "R001"
+        ],
+        "normalized_task_name": "요구사항 분석",
+        "action": "분석",
+        "object": "고객 요구사항",
+        "purpose": null,
+        "similar_task_names": [
+          "고객 요구사항 분석"
+        ],
+        "taxonomy_source": "unresolved",
+        "mapping_status": "unverified",
+        "mapping_reason": "예시에서는 실제 NCS 참조 조회를 수행하지 않음",
+        "ncs_mapping": [],
+        "related_ksa_ids": [
+          "K001"
+        ],
+        "evidence_ids": [
+          "E003"
+        ]
+      }
+    ],
+    "ksa": [
+      {
+        "ksa_id": "K001",
+        "type": "skill",
+        "name": "요구사항 분석 기술",
+        "definition": null,
+        "origin": "llm_inferred",
+        "related_task_ids": [
+          "T001"
+        ],
+        "source_requirement_ids": [],
+        "inferred": true,
+        "evidence_ids": [
+          "E003"
+        ]
+      },
+      {
+        "ksa_id": "K002",
+        "type": "skill",
+        "name": "SQL 활용",
+        "definition": null,
+        "origin": "jd_explicit",
+        "related_task_ids": [],
+        "source_requirement_ids": [
+          "Q001"
+        ],
+        "inferred": false,
+        "evidence_ids": [
+          "E004"
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "evidence": [
+      {
+        "evidence_id": "E001",
+        "target_paths": [
+          "/source/company/name"
+        ],
+        "source_type": "jd_original",
+        "quote": "가상 기업",
+        "source_locator": null,
+        "reference_version": null
+      },
+      {
+        "evidence_id": "E002",
+        "target_paths": [
+          "/source/position/title"
+        ],
+        "source_type": "jd_original",
+        "quote": "서비스 기획자",
+        "source_locator": null,
+        "reference_version": null
+      },
+      {
+        "evidence_id": "E003",
+        "target_paths": [
+          "/source/responsibilities/0/original_text",
+          "/analysis/task_mapping/0",
+          "/analysis/ksa/0"
+        ],
+        "source_type": "jd_original",
+        "quote": "고객 요구사항을 분석합니다.",
+        "source_locator": null,
+        "reference_version": null
+      },
+      {
+        "evidence_id": "E004",
+        "target_paths": [
+          "/source/requirements/0",
+          "/analysis/ksa/1"
+        ],
+        "source_type": "jd_original",
+        "quote": "필수 자격: SQL 활용 가능",
+        "source_locator": null,
+        "reference_version": null
+      }
+    ],
+    "validation": {
+      "status": "partial_success",
+      "missing_paths": [
+        "/source/conditions/experience_text",
+        "/source/conditions/location",
+        "/source/conditions/deadline_text"
+      ],
+      "unclassified_task_ids": [],
+      "issues": [
+        {
+          "code": "V05_MINOR_REFERENCE_UNAVAILABLE",
+          "severity": "warning",
+          "target_path": "/analysis/task_mapping/0",
+          "message": "합성 예시: 실제 NCS 참조가 제공되지 않은 상황을 가정"
+        },
+        {
+          "code": "V04_MINOR_SEMANTIC_PARTIAL",
+          "severity": "warning",
+          "target_path": null,
+          "message": "합성 예시: 독립 의미 검수에서 일부 판단이 보류된 상황을 가정"
+        }
+      ],
+      "checks": [
+        {
+          "stage": "V01",
+          "status": "passed"
+        },
+        {
+          "stage": "V02",
+          "status": "passed"
+        },
+        {
+          "stage": "V03",
+          "status": "passed"
+        },
+        {
+          "stage": "V04",
+          "status": "partial"
+        },
+        {
+          "stage": "V05",
+          "status": "not_run"
+        }
+      ],
+      "provider": "fixture-provider",
+      "model": "fixture-model",
+      "analyzed_at": "2026-12-28T00:00:01+09:00",
+      "prompt_version": "0.2.0",
+      "ncs_reference_version": null
+    }
+  }
+}

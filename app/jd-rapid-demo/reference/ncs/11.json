@@ -1,0 +1,311 @@
+{
+  "11": {
+    "1101": {
+      "110101": {
+        "11010101": {
+          "name_20260427": "보안",
+          "occupation_definition": "보안은 특정한 고객의 재산·생명·신체를 보호하기 위하여 각종 위해를 예방 및 대응 하는 일체의 안전활동이다.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1101010101_14v1",
+              "name": "경비계획"
+            },
+            {
+              "code": "03",
+              "classification_number": "1101010103_16v2",
+              "name": "경비고객관계관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "1101010104_14v1",
+              "name": "경계방비"
+            },
+            {
+              "code": "05",
+              "classification_number": "1101010105_14v1",
+              "name": "출입통제"
+            },
+            {
+              "code": "06",
+              "classification_number": "1101010106_14v1",
+              "name": "질서유지"
+            },
+            {
+              "code": "07",
+              "classification_number": "1101010107_14v1",
+              "name": "순찰활동"
+            },
+            {
+              "code": "08",
+              "classification_number": "1101010108_14v1",
+              "name": "사건사고대처"
+            },
+            {
+              "code": "10",
+              "classification_number": "1101010110_14v1",
+              "name": "보안관제"
+            },
+            {
+              "code": "11",
+              "classification_number": "1101010111_14v1",
+              "name": "테러리즘대응"
+            },
+            {
+              "code": "12",
+              "classification_number": "1101010112_16v2",
+              "name": "경비관련법규현장적용"
+            },
+            {
+              "code": "13",
+              "classification_number": "1101010113_16v2",
+              "name": "총기폭발물대응"
+            },
+            {
+              "code": "14",
+              "classification_number": "1101010114_16v2",
+              "name": "범인공격대응"
+            },
+            {
+              "code": "15",
+              "classification_number": "1101010115_16v2",
+              "name": "정보보안실행"
+            },
+            {
+              "code": "16",
+              "classification_number": "1101010116_16v2",
+              "name": "국가법체계교육"
+            },
+            {
+              "code": "17",
+              "classification_number": "1101010117_16v2",
+              "name": "보안장비운용관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "1101010118_16v2",
+              "name": "호송장비운용관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "1101010119_16v2",
+              "name": "총기탄약유지관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "1101010120_16v2",
+              "name": "기계경비시스템설치관리"
+            },
+            {
+              "code": "21",
+              "classification_number": "1101010121_16v1",
+              "name": "경보현장대응"
+            },
+            {
+              "code": "22",
+              "classification_number": "1101010122_16v1",
+              "name": "장비유지관리"
+            },
+            {
+              "code": "23",
+              "classification_number": "1101010123_16v1",
+              "name": "기계경비기획"
+            },
+            {
+              "code": "24",
+              "classification_number": "1101010124_16v1",
+              "name": "오경보관리"
+            },
+            {
+              "code": "25",
+              "classification_number": "1101010125_16v1",
+              "name": "사후조치"
+            },
+            {
+              "code": "26",
+              "classification_number": "1101010126_16v1",
+              "name": "보고문서관리"
+            }
+          ]
+        },
+        "11010102": {
+          "name_20260427": "경호",
+          "occupation_definition": "경호란 경호대상자의 생명·신체·재산을 각종 위해로부터 안전하게 보호하고, 명예와 품위를 유지하도록 보좌하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1101010201_20v2",
+              "name": "경호기획"
+            },
+            {
+              "code": "03",
+              "classification_number": "1101010203_20v2",
+              "name": "경호교육훈련"
+            },
+            {
+              "code": "04",
+              "classification_number": "1101010204_20v2",
+              "name": "경호정보보안관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "1101010205_20v2",
+              "name": "선발경호"
+            },
+            {
+              "code": "06",
+              "classification_number": "1101010206_20v2",
+              "name": "경호안전관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "1101010207_20v2",
+              "name": "수행경호"
+            },
+            {
+              "code": "08",
+              "classification_number": "1101010208_20v2",
+              "name": "경호의전"
+            },
+            {
+              "code": "09",
+              "classification_number": "1101010209_20v2",
+              "name": "경호무도"
+            },
+            {
+              "code": "10",
+              "classification_number": "1101010210_20v2",
+              "name": "경호장비운영"
+            },
+            {
+              "code": "11",
+              "classification_number": "1101010211_20v2",
+              "name": "경호응급처치"
+            },
+            {
+              "code": "12",
+              "classification_number": "1101010212_20v2",
+              "name": "경호운용지원"
+            },
+            {
+              "code": "13",
+              "classification_number": "1101010213_20v1",
+              "name": "대테러활동"
+            }
+          ]
+        }
+      }
+    },
+    "1102": {
+      "110201": {
+        "11020101": {
+          "name_20260427": "환경미화",
+          "occupation_definition": "환경미화는 건축·시설물의 청결유지, 마감재의 내구년한 증대, 쾌적한 환경 조성, 보건위생 수준 향상을 위하여 청소 계획수립, 청소 활동, 성과 측정과 평가, 사후관리 등의 활동을 수행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1102010101_15v1",
+              "name": "청소현장현황파악"
+            },
+            {
+              "code": "02",
+              "classification_number": "1102010102_15v1",
+              "name": "청소계획수립"
+            },
+            {
+              "code": "03",
+              "classification_number": "1102010103_15v1",
+              "name": "청소활동수행"
+            },
+            {
+              "code": "04",
+              "classification_number": "1102010104_15v1",
+              "name": "비상상황 대비 대응"
+            },
+            {
+              "code": "05",
+              "classification_number": "1102010105_15v1",
+              "name": "청소품질검증"
+            },
+            {
+              "code": "06",
+              "classification_number": "1102010106_15v1",
+              "name": "청소장비운용"
+            },
+            {
+              "code": "07",
+              "classification_number": "1102010107_15v1",
+              "name": "청소약품운용"
+            },
+            {
+              "code": "08",
+              "classification_number": "1102010108_15v1",
+              "name": "청소활동사후관리"
+            }
+          ]
+        },
+        "11020102": {
+          "name_20260427": "가사지원",
+          "occupation_definition": "가사지원은 가정생활의 편의를 위하여 청소, 빨래 등의 간접적 대인지원서비스를 제공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "1102010201_15v1",
+              "name": "가사관리 및 설계"
+            },
+            {
+              "code": "02",
+              "classification_number": "1102010202_15v1",
+              "name": "가사기본관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "1102010203_15v1",
+              "name": "방 청소"
+            },
+            {
+              "code": "04",
+              "classification_number": "1102010204_15v1",
+              "name": "주방 청소"
+            },
+            {
+              "code": "05",
+              "classification_number": "1102010205_15v1",
+              "name": "욕실 청소"
+            },
+            {
+              "code": "06",
+              "classification_number": "1102010206_15v1",
+              "name": "베란다 청소"
+            },
+            {
+              "code": "07",
+              "classification_number": "1102010207_15v1",
+              "name": "빨래 및 다림질"
+            },
+            {
+              "code": "08",
+              "classification_number": "1102010208_15v1",
+              "name": "특수 청소"
+            },
+            {
+              "code": "09",
+              "classification_number": "1102010209_15v1",
+              "name": "정리 수납"
+            },
+            {
+              "code": "10",
+              "classification_number": "1102010210_16v1",
+              "name": "공간정리수납 컨설팅"
+            },
+            {
+              "code": "11",
+              "classification_number": "1102010211_16v1",
+              "name": "유품정리"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

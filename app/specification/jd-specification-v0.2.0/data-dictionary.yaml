@@ -1,0 +1,2321 @@
+version: 0.2.0
+path_convention: '[] = 배열 항목 (문서 경로 표현용; 실제 JSON Pointer 아님)'
+contract: 모든 키 필수, nullable은 값의 null 허용. 빈 프레임은 배열 항목을 생성하지 않는다. JD 루트 Schema 버전은 0.1.0 유지. 보조 실행/검수/전처리/실패 계약은 jd-schema.json의 $defs에 정의하며 108개 JD 필드 경로에는 포함하지 않는다.
+field_count: 108
+fields:
+- field_id: ROOT-F01
+  field_name: schema_version
+  path: /schema_version
+  definition: 공통 데이터 계약 버전
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system
+  extraction_rule: 고정 값
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: 0.1.0
+  version: 0.1.0
+  schema_constraints:
+    const: 0.1.0
+- field_id: ROOT-F02
+  field_name: source
+  path: /source
+  definition: Group 01 원천 데이터
+  data_type: object
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: container
+  extraction_rule: 하위 필드 규칙 적용
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 필수 키 전부 존재; 추가 키 금지
+  example: null
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: ROOT-F03
+  field_name: analysis
+  path: /analysis
+  definition: Group 02 분석 데이터
+  data_type: object
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: container
+  extraction_rule: 하위 필드 규칙 적용
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 필수 키 전부 존재; 추가 키 금지
+  example: null
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: ROOT-F04
+  field_name: quality
+  path: /quality
+  definition: Group 03 품질 데이터
+  data_type: object
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: container
+  extraction_rule: 하위 필드 규칙 적용
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 필수 키 전부 존재; 추가 키 금지
+  example: null
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L01-F08
+  field_name: metadata
+  path: /source/metadata
+  definition: L01 원천 및 출처 메타데이터
+  data_type: object
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: container
+  extraction_rule: 하위 필드 규칙 적용
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 필수 키 전부 존재; 추가 키 금지
+  example: null
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L01-F01
+  field_name: jd_id
+  path: /source/metadata/jd_id
+  definition: 공고 분석 레코드 식별자
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: system
+  extraction_rule: 시스템 발급; 재분석 정책은 후속 설계
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: jd-demo-001
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L01-F02
+  field_name: source_url
+  path: /source/metadata/source_url
+  definition: 원본 공고 URL
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: system
+  extraction_rule: 입력 URL; 본문 입력 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: https://example.invalid/jobs/1
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+    format: uri
+- field_id: L01-F03
+  field_name: input_type
+  path: /source/metadata/input_type
+  definition: 입력 유형
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values:
+  - url
+  - text
+  - null
+  data_source: system
+  extraction_rule: 입력 경로 기록
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: text
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L01-F04
+  field_name: platform
+  path: /source/metadata/platform
+  definition: 공고 출처 플랫폼
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: system
+  extraction_rule: 확인한 출처만 기록
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L01-F05
+  field_name: collected_at
+  path: /source/metadata/collected_at
+  definition: 본문 확보 시각
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: system
+  extraction_rule: 시간대 포함 ISO 8601
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+    format: date-time
+- field_id: L01-F06
+  field_name: original_text
+  path: /source/metadata/original_text
+  definition: 증거 대조 기준이 되는 공고 본문 스냅샷
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: system
+  extraction_rule: STEP 2 LLM 전처리 이전 고정 원문을 시스템이 STEP 3 이후 직접 병합; LLM은 null 반환; 이후 수정 금지
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 실행 시 비어 있지 않아야 함
+  example: 고객 요구사항을 분석합니다.
+  version: 0.1.1
+  schema_constraints:
+    minLength: 1
+- field_id: L01-F07
+  field_name: source_sha256
+  path: /source/metadata/source_sha256
+  definition: 본문 UTF-8 SHA-256
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: system
+  extraction_rule: 고정 본문의 해시 계산
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 본문 해시와 대조
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    pattern: ^[a-f0-9]{64}$
+- field_id: L02-F06
+  field_name: company
+  path: /source/company
+  definition: L02 기업 정보
+  data_type: object
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: container
+  extraction_rule: 하위 필드 규칙 적용
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 필수 키 전부 존재; 추가 키 금지
+  example: null
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L02-F01
+  field_name: name
+  path: /source/company/name
+  definition: 기업명
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 원문 명시 정보만 추출; 미기재 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10의 해당 경로 또는 항목에 JD 원문 근거 연결; 값이 null이면 제외
+  validation_rule: Schema 타입·제약 확인
+  example: 가상 기업
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L02-F02
+  field_name: description
+  path: /source/company/description
+  definition: 기업 소개 원문
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 원문 명시 정보만 추출; 미기재 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10의 해당 경로 또는 항목에 JD 원문 근거 연결; 값이 null이면 제외
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L02-F03
+  field_name: industry
+  path: /source/company/industry
+  definition: 명시된 산업
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 원문 명시 정보만 추출; 미기재 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10의 해당 경로 또는 항목에 JD 원문 근거 연결; 값이 null이면 제외
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L02-F04
+  field_name: business_domain
+  path: /source/company/business_domain
+  definition: 명시된 사업 영역
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 원문 명시 정보만 추출; 미기재 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10의 해당 경로 또는 항목에 JD 원문 근거 연결; 값이 null이면 제외
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L02-F05
+  field_name: products_services
+  path: /source/company/products_services
+  definition: 명시된 제품·서비스 목록
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 원문 명시 정보만 추출; 미기재 시 []
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10의 해당 경로 또는 항목에 JD 원문 근거 연결; 값이 null이면 제외
+  validation_rule: Schema 타입·제약 확인
+  example: []
+  version: 0.1.0
+  schema_constraints:
+    items:
+      type: string
+      minLength: 1
+- field_id: L03-F05
+  field_name: position
+  path: /source/position
+  definition: L03 직무 정보
+  data_type: object
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: container
+  extraction_rule: 하위 필드 규칙 적용
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 필수 키 전부 존재; 추가 키 금지
+  example: null
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L03-F01
+  field_name: title
+  path: /source/position/title
+  definition: 공고 직무명
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 원문 명시 정보만 추출; 미기재 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10의 해당 경로 또는 항목에 JD 원문 근거 연결; 값이 null이면 제외
+  validation_rule: Schema 타입·제약 확인
+  example: 서비스 기획자
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L03-F02
+  field_name: department
+  path: /source/position/department
+  definition: 소속 부서
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 원문 명시 정보만 추출; 미기재 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10의 해당 경로 또는 항목에 JD 원문 근거 연결; 값이 null이면 제외
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L03-F03
+  field_name: seniority
+  path: /source/position/seniority
+  definition: 직급 또는 수준의 원문 표현
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 원문 명시 정보만 추출; 미기재 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10의 해당 경로 또는 항목에 JD 원문 근거 연결; 값이 null이면 제외
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L03-F04
+  field_name: description
+  path: /source/position/description
+  definition: 직무 소개 원문
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 원문 명시 정보만 추출; 미기재 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10의 해당 경로 또는 항목에 JD 원문 근거 연결; 값이 null이면 제외
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L04-F04
+  field_name: responsibilities
+  path: /source/responsibilities
+  definition: L04 주요 업무 원문 목록
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: container
+  extraction_rule: 항목 단위 반복; 없으면 []
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 항목 구조와 참조 규칙 확인
+  example: null
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L04-F01
+  field_name: responsibility_id
+  path: /source/responsibilities[]/responsibility_id
+  definition: 원천 업무 ID
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system
+  extraction_rule: 시스템 부여 또는 모델 임시 ID를 검증 후 확정
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: R001
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+    pattern: ^R[0-9]+$
+- field_id: L04-F02
+  field_name: original_text
+  path: /source/responsibilities[]/original_text
+  definition: 주요 업무 원문 단위
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 문장 또는 항목 단위 그대로 복사; 의미 분해는 L08
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: Schema 타입·제약 확인
+  example: 고객 요구사항을 분석합니다.
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L04-F03
+  field_name: evidence_ids
+  path: /source/responsibilities[]/evidence_ids
+  definition: 원문 근거 ID
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system+llm_analysis
+  extraction_rule: 실제로 존재하는 항목의 ID만 연결
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: /quality/evidence[]/evidence_id
+  evidence_rule: 해당 없음
+  validation_rule: 중복·대상 ID 존재 여부 검사
+  example: []
+  version: 0.1.0
+  schema_constraints:
+    uniqueItems: true
+    items:
+      type: string
+      minLength: 1
+      pattern: ^E[0-9]+$
+- field_id: L05-F06
+  field_name: requirements
+  path: /source/requirements
+  definition: L05 자격요건 목록
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: container
+  extraction_rule: 항목 단위 반복; 없으면 []
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 항목 구조와 참조 규칙 확인
+  example: null
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L05-F01
+  field_name: requirement_id
+  path: /source/requirements[]/requirement_id
+  definition: 자격요건 ID
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system
+  extraction_rule: 시스템 확정
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: Q001
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+    pattern: ^Q[0-9]+$
+- field_id: L05-F02
+  field_name: category
+  path: /source/requirements[]/category
+  definition: 필수·우대·구분 불명
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values:
+  - required
+  - preferred
+  - unspecified
+  data_source: jd_original
+  extraction_rule: 공고의 제목 또는 명시 표현 기준
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: Schema 타입·제약 확인
+  example: required
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L05-F03
+  field_name: kind
+  path: /source/requirements[]/kind
+  definition: 자격요건의 유형
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values:
+  - skill
+  - experience
+  - education
+  - certificate
+  - other
+  data_source: llm_analysis
+  extraction_rule: 명시 문구를 유형 분류
+  inference_rule: 문구의 유형 해석만 허용
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: Schema 타입·제약 확인
+  example: skill
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L05-F04
+  field_name: original_text
+  path: /source/requirements[]/original_text
+  definition: 자격요건 원문
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 그대로 복사
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: Schema 타입·제약 확인
+  example: SQL 활용 가능
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L05-F05
+  field_name: evidence_ids
+  path: /source/requirements[]/evidence_ids
+  definition: 원문 근거 ID
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system+llm_analysis
+  extraction_rule: 실제로 존재하는 항목의 ID만 연결
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: /quality/evidence[]/evidence_id
+  evidence_rule: 해당 없음
+  validation_rule: 중복·대상 ID 존재 여부 검사
+  example: []
+  version: 0.1.0
+  schema_constraints:
+    uniqueItems: true
+    items:
+      type: string
+      minLength: 1
+      pattern: ^E[0-9]+$
+- field_id: L06-F08
+  field_name: conditions
+  path: /source/conditions
+  definition: L06 채용 조건
+  data_type: object
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: container
+  extraction_rule: 하위 필드 규칙 적용
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 필수 키 전부 존재; 추가 키 금지
+  example: null
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L06-F01
+  field_name: employment_type
+  path: /source/conditions/employment_type
+  definition: 고용 형태 원문
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 원문 명시 정보만 추출; 미기재 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10의 해당 경로 또는 항목에 JD 원문 근거 연결; 값이 null이면 제외
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L06-F02
+  field_name: experience_text
+  path: /source/conditions/experience_text
+  definition: 요구 경력 원문
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 원문 명시 정보만 추출; 미기재 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10의 해당 경로 또는 항목에 JD 원문 근거 연결; 값이 null이면 제외
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L06-F03
+  field_name: education_text
+  path: /source/conditions/education_text
+  definition: 학력 요건 원문
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 원문 명시 정보만 추출; 미기재 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10의 해당 경로 또는 항목에 JD 원문 근거 연결; 값이 null이면 제외
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L06-F04
+  field_name: location
+  path: /source/conditions/location
+  definition: 근무지 원문
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 원문 명시 정보만 추출; 미기재 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10의 해당 경로 또는 항목에 JD 원문 근거 연결; 값이 null이면 제외
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L06-F05
+  field_name: work_conditions
+  path: /source/conditions/work_conditions
+  definition: 근무 방식·시간 등 원문
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 원문 명시 정보만 추출; 미기재 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10의 해당 경로 또는 항목에 JD 원문 근거 연결; 값이 null이면 제외
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L06-F06
+  field_name: deadline_text
+  path: /source/conditions/deadline_text
+  definition: 마감일 원문 (채용시 마감 포함)
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 원문 명시 정보만 추출; 미기재 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10의 해당 경로 또는 항목에 JD 원문 근거 연결; 값이 null이면 제외
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L06-F07
+  field_name: posted_at_text
+  path: /source/conditions/posted_at_text
+  definition: 게시일 원문
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: jd_original
+  extraction_rule: 원문 명시 정보만 추출; 미기재 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10의 해당 경로 또는 항목에 JD 원문 근거 연결; 값이 null이면 제외
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L07-F12
+  field_name: ncs_classification
+  path: /analysis/ncs_classification
+  definition: L07 실제 참조한 NCS 분류 목록
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: container
+  extraction_rule: 항목 단위 반복; 없으면 []
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 항목 구조와 참조 규칙 확인
+  example: null
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L07-F01
+  field_name: classification_id
+  path: /analysis/ncs_classification[]/classification_id
+  definition: NCS 분류 참조 ID
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system
+  extraction_rule: 시스템 확정
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: C001
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+    pattern: ^C[0-9]+$
+- field_id: L07-F02
+  field_name: major_code
+  path: /analysis/ncs_classification[]/major_code
+  definition: 대분류 코드
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: ncs_reference
+  extraction_rule: 실제 참조 레코드에서 복사; 임의 생성 금지
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: 동일 버전의 공식 데이터와 대조
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L07-F03
+  field_name: major_name
+  path: /analysis/ncs_classification[]/major_name
+  definition: 대분류 명칭
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: ncs_reference
+  extraction_rule: 실제 참조 레코드에서 복사; 임의 생성 금지
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: 동일 버전의 공식 데이터와 대조
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L07-F04
+  field_name: middle_code
+  path: /analysis/ncs_classification[]/middle_code
+  definition: 중분류 코드
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: ncs_reference
+  extraction_rule: 실제 참조 레코드에서 복사; 임의 생성 금지
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: 동일 버전의 공식 데이터와 대조
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L07-F05
+  field_name: middle_name
+  path: /analysis/ncs_classification[]/middle_name
+  definition: 중분류 명칭
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: ncs_reference
+  extraction_rule: 실제 참조 레코드에서 복사; 임의 생성 금지
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: 동일 버전의 공식 데이터와 대조
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L07-F06
+  field_name: minor_code
+  path: /analysis/ncs_classification[]/minor_code
+  definition: 소분류 코드
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: ncs_reference
+  extraction_rule: 실제 참조 레코드에서 복사; 임의 생성 금지
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: 동일 버전의 공식 데이터와 대조
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L07-F07
+  field_name: minor_name
+  path: /analysis/ncs_classification[]/minor_name
+  definition: 소분류 명칭
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: ncs_reference
+  extraction_rule: 실제 참조 레코드에서 복사; 임의 생성 금지
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: 동일 버전의 공식 데이터와 대조
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L07-F08
+  field_name: sub_code
+  path: /analysis/ncs_classification[]/sub_code
+  definition: 세분류 코드
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: ncs_reference
+  extraction_rule: 실제 참조 레코드에서 복사; 임의 생성 금지
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: 동일 버전의 공식 데이터와 대조
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L07-F09
+  field_name: sub_name
+  path: /analysis/ncs_classification[]/sub_name
+  definition: 세분류 명칭
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: ncs_reference
+  extraction_rule: 실제 참조 레코드에서 복사; 임의 생성 금지
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: 동일 버전의 공식 데이터와 대조
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L07-F10
+  field_name: ncs_version
+  path: /analysis/ncs_classification[]/ncs_version
+  definition: 참조 분류 버전
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: ncs_reference
+  extraction_rule: 실제 참조 레코드에서 복사; 임의 생성 금지
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: 동일 버전의 공식 데이터와 대조
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L07-F11
+  field_name: evidence_ids
+  path: /analysis/ncs_classification[]/evidence_ids
+  definition: NCS 참조 근거
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system+llm_analysis
+  extraction_rule: 실제로 존재하는 항목의 ID만 연결
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: /quality/evidence[]/evidence_id
+  evidence_rule: 해당 없음
+  validation_rule: 중복·대상 ID 존재 여부 검사
+  example: []
+  version: 0.1.0
+  schema_constraints:
+    uniqueItems: true
+    items:
+      type: string
+      minLength: 1
+      pattern: ^E[0-9]+$
+- field_id: L08-F21
+  field_name: task_mapping
+  path: /analysis/task_mapping
+  definition: L08 표준 업무 및 NCS 매핑
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: container
+  extraction_rule: 항목 단위 반복; 없으면 []
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 항목 구조와 참조 규칙 확인
+  example: null
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L08-F01
+  field_name: task_id
+  path: /analysis/task_mapping[]/task_id
+  definition: 표준 업무 ID
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system
+  extraction_rule: 시스템 확정
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: T001
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+    pattern: ^T[0-9]+$
+- field_id: L08-F02
+  field_name: source_responsibility_ids
+  path: /analysis/task_mapping[]/source_responsibility_ids
+  definition: 원천 업무 ID 목록
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system+llm_analysis
+  extraction_rule: 실제로 존재하는 항목의 ID만 연결
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: /source/responsibilities[]/responsibility_id
+  evidence_rule: 해당 없음
+  validation_rule: 중복·대상 ID 존재 여부 검사
+  example: []
+  version: 0.1.0
+  schema_constraints:
+    uniqueItems: true
+    items:
+      type: string
+      minLength: 1
+      pattern: ^R[0-9]+$
+- field_id: L08-F03
+  field_name: normalized_task_name
+  path: /analysis/task_mapping[]/normalized_task_name
+  definition: 표준화 업무 명칭
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: llm_analysis
+  extraction_rule: 원문 근거로 업무 단위 분해 및 정규화
+  inference_rule: 의미 해석만 허용; 원문에서 뒷받침되지 않는 목적 등은 null
+  normalization_rule: normalization-rules.yaml 적용
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: Schema 타입·제약 확인
+  example: 요구사항 분석
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L08-F04
+  field_name: action
+  path: /analysis/task_mapping[]/action
+  definition: 업무의 행동
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: llm_analysis
+  extraction_rule: 원문 근거로 업무 단위 분해 및 정규화
+  inference_rule: 의미 해석만 허용; 원문에서 뒷받침되지 않는 목적 등은 null
+  normalization_rule: normalization-rules.yaml 적용
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: Schema 타입·제약 확인
+  example: 분석
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L08-F05
+  field_name: object
+  path: /analysis/task_mapping[]/object
+  definition: 업무의 대상
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: llm_analysis
+  extraction_rule: 원문 근거로 업무 단위 분해 및 정규화
+  inference_rule: 의미 해석만 허용; 원문에서 뒷받침되지 않는 목적 등은 null
+  normalization_rule: normalization-rules.yaml 적용
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: Schema 타입·제약 확인
+  example: 고객 요구사항
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L08-F06
+  field_name: purpose
+  path: /analysis/task_mapping[]/purpose
+  definition: 업무의 목적
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: llm_analysis
+  extraction_rule: 원문 근거로 업무 단위 분해 및 정규화
+  inference_rule: 의미 해석만 허용; 원문에서 뒷받침되지 않는 목적 등은 null
+  normalization_rule: normalization-rules.yaml 적용
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L08-F07
+  field_name: similar_task_names
+  path: /analysis/task_mapping[]/similar_task_names
+  definition: 의미가 동등한 검색용 업무 별칭
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: llm_analysis
+  extraction_rule: 실질 동일 의미의 표현만 도출; 인접 직무명 금지
+  inference_rule: 표현 변환 허용
+  normalization_rule: 공식 NCS 명칭과 별칭을 혼동하지 않음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: Schema 타입·제약 확인
+  example:
+  - 고객 요구사항 분석
+  version: 0.1.0
+  schema_constraints:
+    uniqueItems: true
+    items:
+      type: string
+      minLength: 1
+- field_id: L08-F08
+  field_name: taxonomy_source
+  path: /analysis/task_mapping[]/taxonomy_source
+  definition: 정규 업무명의 분류 출처
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values:
+  - ncs
+  - custom
+  - unresolved
+  data_source: llm_analysis+ncs_reference
+  extraction_rule: 정규화 상태와 일치하게 선택
+  inference_rule: 금지
+  normalization_rule: 상태별 규칙 적용
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: custom
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L08-F09
+  field_name: mapping_status
+  path: /analysis/task_mapping[]/mapping_status
+  definition: NCS 매핑 상태
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values:
+  - exact_match
+  - partial_match
+  - custom_task
+  - ambiguous
+  - unclassified
+  - unverified
+  data_source: llm_analysis+ncs_reference
+  extraction_rule: 후보 조회·의미 판정·검증 결과를 반영
+  inference_rule: 금지
+  normalization_rule: 상태별 규칙 적용
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: unverified
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L08-F10
+  field_name: mapping_reason
+  path: /analysis/task_mapping[]/mapping_reason
+  definition: 매핑 판정 이유 또는 조회 실패 이유
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: llm_analysis+ncs_reference
+  extraction_rule: 일치·차이·한계를 간결히 기록
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: JD 및 실제 조회한 NCS 레코드만 근거로 사용
+  validation_rule: Schema 타입·제약 확인
+  example: 참조 데이터 미조회
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L08-F18
+  field_name: ncs_mapping
+  path: /analysis/task_mapping[]/ncs_mapping
+  definition: 검증 가능한 NCS 능력단위요소 후보 목록
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: container
+  extraction_rule: 항목 단위 반복; 없으면 []
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 항목 구조와 참조 규칙 확인
+  example: null
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L08-F19
+  field_name: related_ksa_ids
+  path: /analysis/task_mapping[]/related_ksa_ids
+  definition: 연결된 KSA ID
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system+llm_analysis
+  extraction_rule: 실제로 존재하는 항목의 ID만 연결
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: /analysis/ksa[]/ksa_id
+  evidence_rule: 해당 없음
+  validation_rule: 중복·대상 ID 존재 여부 검사
+  example: []
+  version: 0.1.0
+  schema_constraints:
+    uniqueItems: true
+    items:
+      type: string
+      minLength: 1
+      pattern: ^K[0-9]+$
+- field_id: L08-F20
+  field_name: evidence_ids
+  path: /analysis/task_mapping[]/evidence_ids
+  definition: 업무 판단 근거 ID
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system+llm_analysis
+  extraction_rule: 실제로 존재하는 항목의 ID만 연결
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: /quality/evidence[]/evidence_id
+  evidence_rule: 해당 없음
+  validation_rule: 중복·대상 ID 존재 여부 검사
+  example: []
+  version: 0.1.0
+  schema_constraints:
+    uniqueItems: true
+    items:
+      type: string
+      minLength: 1
+      pattern: ^E[0-9]+$
+- field_id: L08-F11
+  field_name: classification_id
+  path: /analysis/task_mapping[]/ncs_mapping[]/classification_id
+  definition: 연결된 NCS 분류 ID
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system+ncs_reference
+  extraction_rule: L07에서 확정한 ID 연결
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: /analysis/ncs_classification[]/classification_id
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: C001
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+    pattern: ^C[0-9]+$
+- field_id: L08-F12
+  field_name: unit_code
+  path: /analysis/task_mapping[]/ncs_mapping[]/unit_code
+  definition: 능력단위 코드
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: ncs_reference
+  extraction_rule: 동일한 공식 참조 레코드의 값 복사; 식별자 문자열 유지
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: 분류·버전·능력단위·요소의 관계 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L08-F13
+  field_name: unit_name
+  path: /analysis/task_mapping[]/ncs_mapping[]/unit_name
+  definition: 능력단위 명칭
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: ncs_reference
+  extraction_rule: 동일한 공식 참조 레코드의 값 복사; 식별자 문자열 유지
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: 분류·버전·능력단위·요소의 관계 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L08-F14
+  field_name: element_id
+  path: /analysis/task_mapping[]/ncs_mapping[]/element_id
+  definition: 능력단위요소 번호/식별자
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: ncs_reference
+  extraction_rule: 동일한 공식 참조 레코드의 값 복사; 식별자 문자열 유지
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: 분류·버전·능력단위·요소의 관계 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L08-F15
+  field_name: element_name
+  path: /analysis/task_mapping[]/ncs_mapping[]/element_name
+  definition: 능력단위요소 명칭
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: ncs_reference
+  extraction_rule: 동일한 공식 참조 레코드의 값 복사; 식별자 문자열 유지
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: 분류·버전·능력단위·요소의 관계 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L08-F16
+  field_name: match_kind
+  path: /analysis/task_mapping[]/ncs_mapping[]/match_kind
+  definition: 개별 매핑의 일치 수준
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values:
+  - exact
+  - partial
+  - candidate
+  data_source: llm_analysis
+  extraction_rule: 의미 범위 비교 후 기록
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: Schema 타입·제약 확인
+  example: candidate
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L08-F17
+  field_name: evidence_ids
+  path: /analysis/task_mapping[]/ncs_mapping[]/evidence_ids
+  definition: NCS 및 원문 매핑 근거 ID
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system+llm_analysis
+  extraction_rule: 실제로 존재하는 항목의 ID만 연결
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: /quality/evidence[]/evidence_id
+  evidence_rule: 해당 없음
+  validation_rule: 중복·대상 ID 존재 여부 검사
+  example: []
+  version: 0.1.0
+  schema_constraints:
+    uniqueItems: true
+    items:
+      type: string
+      minLength: 1
+      pattern: ^E[0-9]+$
+- field_id: L09-F10
+  field_name: ksa
+  path: /analysis/ksa
+  definition: L09 KSA (기업 요구와 참조·추론 분리)
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: container
+  extraction_rule: 항목 단위 반복; 없으면 []
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 항목 구조와 참조 규칙 확인
+  example: null
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L09-F01
+  field_name: ksa_id
+  path: /analysis/ksa[]/ksa_id
+  definition: KSA 항목 ID
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system
+  extraction_rule: 시스템 확정
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: K001
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+    pattern: ^K[0-9]+$
+- field_id: L09-F02
+  field_name: type
+  path: /analysis/ksa[]/type
+  definition: 지식·기술·태도 유형
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values:
+  - knowledge
+  - skill
+  - attitude
+  data_source: llm_analysis+ncs_reference
+  extraction_rule: 공식 유형 또는 근거 기반 분류
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: Schema 타입·제약 확인
+  example: skill
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L09-F03
+  field_name: name
+  path: /analysis/ksa[]/name
+  definition: KSA 명칭
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: llm_analysis+ncs_reference
+  extraction_rule: 출처에 따라 원문 추출, NCS 복사 또는 제한적 추론
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: Schema 타입·제약 확인
+  example: 요구사항 분석 기술
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L09-F04
+  field_name: definition
+  path: /analysis/ksa[]/definition
+  definition: KSA 정의 또는 설명
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: llm_analysis+ncs_reference
+  extraction_rule: 명시·참조 설명 우선; 근거 없는 설명 금지
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: L10 근거 ID 필수 (JD 또는 NCS 출처 규칙 적용)
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L09-F05
+  field_name: origin
+  path: /analysis/ksa[]/origin
+  definition: KSA의 출처 구분
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values:
+  - jd_explicit
+  - ncs_reference
+  - llm_inferred
+  data_source: llm_analysis+ncs_reference
+  extraction_rule: 기업 명시, NCS 일반 참조, LLM 추론을 별도 레코드로 보존
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: llm_inferred
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L09-F06
+  field_name: related_task_ids
+  path: /analysis/ksa[]/related_task_ids
+  definition: 관련 업무 ID
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system+llm_analysis
+  extraction_rule: 실제로 존재하는 항목의 ID만 연결
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: /analysis/task_mapping[]/task_id
+  evidence_rule: 해당 없음
+  validation_rule: 중복·대상 ID 존재 여부 검사
+  example: []
+  version: 0.1.0
+  schema_constraints:
+    uniqueItems: true
+    items:
+      type: string
+      minLength: 1
+      pattern: ^T[0-9]+$
+- field_id: L09-F07
+  field_name: source_requirement_ids
+  path: /analysis/ksa[]/source_requirement_ids
+  definition: 관련 자격요건 원문 ID
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system+llm_analysis
+  extraction_rule: 실제로 존재하는 항목의 ID만 연결
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: /source/requirements[]/requirement_id
+  evidence_rule: 해당 없음
+  validation_rule: 중복·대상 ID 존재 여부 검사
+  example: []
+  version: 0.1.0
+  schema_constraints:
+    uniqueItems: true
+    items:
+      type: string
+      minLength: 1
+      pattern: ^Q[0-9]+$
+- field_id: L09-F08
+  field_name: inferred
+  path: /analysis/ksa[]/inferred
+  definition: LLM 추론 여부
+  data_type: boolean
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system+llm_analysis
+  extraction_rule: origin이 llm_inferred일 때만 true
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: true
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L09-F09
+  field_name: evidence_ids
+  path: /analysis/ksa[]/evidence_ids
+  definition: KSA 판단 근거 ID
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system+llm_analysis
+  extraction_rule: 실제로 존재하는 항목의 ID만 연결
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: /quality/evidence[]/evidence_id
+  evidence_rule: 해당 없음
+  validation_rule: 중복·대상 ID 존재 여부 검사
+  example: []
+  version: 0.1.0
+  schema_constraints:
+    uniqueItems: true
+    items:
+      type: string
+      minLength: 1
+      pattern: ^E[0-9]+$
+- field_id: L10-F07
+  field_name: evidence
+  path: /quality/evidence
+  definition: L10 원문 및 NCS 근거
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: container
+  extraction_rule: 항목 단위 반복; 없으면 []
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 항목 구조와 참조 규칙 확인
+  example: null
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L10-F01
+  field_name: evidence_id
+  path: /quality/evidence[]/evidence_id
+  definition: 근거 ID
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system
+  extraction_rule: 시스템 확정
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: E001
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+    pattern: ^E[0-9]+$
+- field_id: L10-F02
+  field_name: target_paths
+  path: /quality/evidence[]/target_paths
+  definition: 근거가 뒷받침하는 출력 필드의 JSON Pointer 목록
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system+llm_analysis
+  extraction_rule: 실제 배열 인덱스 포함; RFC 6901 경로 사용
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: 문서 내 JSON Pointer
+  evidence_rule: 해당 없음
+  validation_rule: 경로 존재 및 대상 내용 확인
+  example:
+  - /source/responsibilities/0/original_text
+  version: 0.1.0
+  schema_constraints:
+    uniqueItems: true
+    items:
+      type: string
+      minLength: 1
+      pattern: ^/.*$
+- field_id: L10-F03
+  field_name: source_type
+  path: /quality/evidence[]/source_type
+  definition: 근거의 실제 출처
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values:
+  - jd_original
+  - ncs_reference
+  data_source: system+llm_analysis
+  extraction_rule: 원문/공식 참조 데이터만 허용
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: jd_original
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L10-F04
+  field_name: quote
+  path: /quality/evidence[]/quote
+  definition: 근거 원문 인용
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: jd_original 또는 ncs_reference
+  extraction_rule: 출처 텍스트 그대로 복사
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: JD 스냅샷 또는 실제 NCS 레코드에서 일치 검사
+  example: 고객 요구사항을 분석합니다.
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L10-F05
+  field_name: source_locator
+  path: /quality/evidence[]/source_locator
+  definition: NCS 참조 레코드 키 또는 실제 조회 URI
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: ncs_reference
+  extraction_rule: NCS 근거에 필수; JD 근거에는 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 참조 레코드 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L10-F06
+  field_name: reference_version
+  path: /quality/evidence[]/reference_version
+  definition: NCS 참조 데이터 버전
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: ncs_reference
+  extraction_rule: NCS 근거에 필수; JD 근거에는 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L11-F17
+  field_name: validation
+  path: /quality/validation
+  definition: L11 검증 및 분석 이력
+  data_type: object
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: container
+  extraction_rule: 하위 필드 규칙 적용
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 필수 키 전부 존재; 추가 키 금지
+  example: null
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L11-F01
+  field_name: status
+  path: /quality/validation/status
+  definition: 최종 결과 상태
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values:
+  - success
+  - partial_success
+  - failed
+  - null
+  data_source: system
+  extraction_rule: STEP 4 검증 모듈 판정 및 STEP 5 저장 완료로 결정; null은 빈 프레임 및 미검수 초안 전용
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: partial_success
+  version: 0.1.1
+  schema_constraints: {}
+- field_id: L11-F02
+  field_name: missing_paths
+  path: /quality/validation/missing_paths
+  definition: 미기재로 null 또는 빈 목록인 경로
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system
+  extraction_rule: 누락 정보 중 평가에 중요한 항목 기록
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 실제 출력 경로 확인
+  example: []
+  version: 0.1.0
+  schema_constraints:
+    uniqueItems: true
+    items:
+      type: string
+      minLength: 1
+      pattern: ^/.*$
+- field_id: L11-F03
+  field_name: unclassified_task_ids
+  path: /quality/validation/unclassified_task_ids
+  definition: unclassified 업무 ID
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system+llm_analysis
+  extraction_rule: 실제로 존재하는 항목의 ID만 연결
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: /analysis/task_mapping[]/task_id
+  evidence_rule: 해당 없음
+  validation_rule: 중복·대상 ID 존재 여부 검사
+  example: []
+  version: 0.1.0
+  schema_constraints:
+    uniqueItems: true
+    items:
+      type: string
+      minLength: 1
+      pattern: ^T[0-9]+$
+- field_id: L11-F08
+  field_name: issues
+  path: /quality/validation/issues
+  definition: 검증 이슈 목록
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: container
+  extraction_rule: 항목 단위 반복; 없으면 []
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 항목 구조와 참조 규칙 확인
+  example: null
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L11-F11
+  field_name: checks
+  path: /quality/validation/checks
+  definition: 검증 단계별 실행 결과
+  data_type: array
+  cardinality: 0..n
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: container
+  extraction_rule: 항목 단위 반복; 없으면 []
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: 항목 구조와 참조 규칙 확인
+  example: null
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L11-F12
+  field_name: provider
+  path: /quality/validation/provider
+  definition: 사용한 LLM 제공자
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: system
+  extraction_rule: 실행 환경에서 기록; 미확인 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L11-F13
+  field_name: model
+  path: /quality/validation/model
+  definition: 모델 식별자
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: system
+  extraction_rule: 실행 환경에서 기록; 미확인 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L11-F14
+  field_name: analyzed_at
+  path: /quality/validation/analyzed_at
+  definition: 분석 일시
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: system
+  extraction_rule: 실행 환경에서 기록; 미확인 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+    format: date-time
+- field_id: L11-F15
+  field_name: prompt_version
+  path: /quality/validation/prompt_version
+  definition: 분석 프롬프트 버전
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: system
+  extraction_rule: 실행 환경에서 기록; 미확인 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L11-F16
+  field_name: ncs_reference_version
+  path: /quality/validation/ncs_reference_version
+  definition: 조회한 NCS 데이터 스냅샷 버전
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: system
+  extraction_rule: 실행 환경에서 기록; 미확인 시 null
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: null
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L11-F04
+  field_name: code
+  path: /quality/validation/issues[]/code
+  definition: 검증 이슈 식별 코드
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system
+  extraction_rule: "검증 단계·심각도·유형을 연결 (예: V04_MAJOR_MISSING_TASK)"
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: V05_MINOR_REFERENCE_UNAVAILABLE
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L11-F05
+  field_name: severity
+  path: /quality/validation/issues[]/severity
+  definition: 심각도
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values:
+  - error
+  - warning
+  data_source: system
+  extraction_rule: critical/major는 error, minor/info는 warning으로 투영; 등급은 code에 유지
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: warning
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L11-F06
+  field_name: target_path
+  path: /quality/validation/issues[]/target_path
+  definition: 이슈 위치 JSON Pointer 또는 null
+  data_type:
+  - string
+  - 'null'
+  cardinality: 0..1 (값); 키 1
+  required: true
+  nullable: true
+  allowed_values: null
+  data_source: system
+  extraction_rule: 문제 경로 기록
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: /analysis/task_mapping/0
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L11-F07
+  field_name: message
+  path: /quality/validation/issues[]/message
+  definition: 실패 또는 경고의 설명
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values: null
+  data_source: system
+  extraction_rule: 관측한 문제와 이유 기록
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: NCS 참조 데이터 미조회
+  version: 0.1.0
+  schema_constraints:
+    minLength: 1
+- field_id: L11-F09
+  field_name: stage
+  path: /quality/validation/checks[]/stage
+  definition: 검증 레이어 ID
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values:
+  - V01
+  - V02
+  - V03
+  - V04
+  - V05
+  data_source: system
+  extraction_rule: 단계별 결과 기록
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: V01
+  version: 0.1.0
+  schema_constraints: {}
+- field_id: L11-F10
+  field_name: status
+  path: /quality/validation/checks[]/status
+  definition: 단계 수행 결과
+  data_type: string
+  cardinality: '1'
+  required: true
+  nullable: false
+  allowed_values:
+  - passed
+  - failed
+  - partial
+  - not_run
+  data_source: system
+  extraction_rule: 확인된 결과만 기록
+  inference_rule: 금지
+  normalization_rule: 원문 의미 보존; 별도 규칙 없음
+  reference: null
+  evidence_rule: 해당 없음
+  validation_rule: Schema 타입·제약 확인
+  example: passed
+  version: 0.1.0
+  schema_constraints: {}

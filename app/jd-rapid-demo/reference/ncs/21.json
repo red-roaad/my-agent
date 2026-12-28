@@ -1,0 +1,1682 @@
+{
+  "21": {
+    "2101": {
+      "210101": {
+        "21010101": {
+          "name_20260427": "수산식품가공",
+          "occupation_definition": "수산식품가공은 수산물을 주 원료로 하여 제조 공정을 거쳐 위생적이고 안전한 수산식품을 가공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "25",
+              "classification_number": "2101010125_25v3",
+              "name": "수산추출농축액 제조"
+            },
+            {
+              "code": "31",
+              "classification_number": "2101010131_25v3",
+              "name": "수산식품가공 생산 관리"
+            },
+            {
+              "code": "32",
+              "classification_number": "2101010132_19v2",
+              "name": "수산식품가공 위생 관리"
+            },
+            {
+              "code": "33",
+              "classification_number": "2101010133_19v2",
+              "name": "수산식품가공 안전 관리"
+            },
+            {
+              "code": "34",
+              "classification_number": "2101010134_25v3",
+              "name": "수산냉장·냉동제품 제조"
+            },
+            {
+              "code": "35",
+              "classification_number": "2101010135_25v3",
+              "name": "수산건제품 제조"
+            },
+            {
+              "code": "36",
+              "classification_number": "2101010136_25v3",
+              "name": "수산훈제품 제조"
+            },
+            {
+              "code": "37",
+              "classification_number": "2101010137_25v3",
+              "name": "수산염장품 제조"
+            },
+            {
+              "code": "38",
+              "classification_number": "2101010138_25v3",
+              "name": "젓갈류식품 제조"
+            },
+            {
+              "code": "39",
+              "classification_number": "2101010139_25v3",
+              "name": "어육연제품 제조"
+            },
+            {
+              "code": "40",
+              "classification_number": "2101010140_25v3",
+              "name": "수산조미가공품 제조"
+            },
+            {
+              "code": "41",
+              "classification_number": "2101010141_25v3",
+              "name": "수산통·병조림 제조"
+            },
+            {
+              "code": "42",
+              "classification_number": "2101010142_25v3",
+              "name": "해조다당류 제조"
+            }
+          ]
+        },
+        "21010102": {
+          "name_20260427": "두류식품가공",
+          "occupation_definition": "두류식품가공은 두류를 주원료로 하여 제품의 특성에 따라 분쇄, 가열, 응고, 건조, 발효, 숙성, 살균, 여과 등의 기술을 활용하여 두부류, 연·순두부류, 유부류, 묵류, 앙금류, 두유류, 장류를 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2101010201_17v2",
+              "name": "두부류 제조"
+            },
+            {
+              "code": "02",
+              "classification_number": "2101010202_17v2",
+              "name": "연순두부류 제조"
+            },
+            {
+              "code": "03",
+              "classification_number": "2101010203_17v2",
+              "name": "유부류 제조"
+            },
+            {
+              "code": "04",
+              "classification_number": "2101010204_17v2",
+              "name": "묵류 제조"
+            },
+            {
+              "code": "05",
+              "classification_number": "2101010205_17v2",
+              "name": "앙금류 제조"
+            },
+            {
+              "code": "06",
+              "classification_number": "2101010206_17v2",
+              "name": "두유류 제조"
+            },
+            {
+              "code": "07",
+              "classification_number": "2101010207_17v2",
+              "name": "두류식품가공 생산관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2101010208_17v2",
+              "name": "두류식품가공 위생관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2101010209_17v2",
+              "name": "두류식품가공 안전관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2101010210_17v1",
+              "name": "양조간장 제조"
+            },
+            {
+              "code": "11",
+              "classification_number": "2101010211_17v1",
+              "name": "된장 제조"
+            },
+            {
+              "code": "12",
+              "classification_number": "2101010212_17v1",
+              "name": "고추장 제조"
+            },
+            {
+              "code": "13",
+              "classification_number": "2101010213_17v1",
+              "name": "전통장류 제조"
+            }
+          ]
+        },
+        "21010103": {
+          "name_20260427": "축산식품가공",
+          "occupation_definition": "축산식품가공은 가축이나 가금류, 벌에서 나오는 고기, 알, 꿀 등을 원료로 하여 가열, 냉각, 살균, 건조, 농축 등의 기술을 활용하여 햄류, 소시지류, 병조림·통조림·레토르트파우치, 저장육류, 양념육류, 분쇄 성형육, 식육 추출가공품, 식용 우·돈지, 포장육, 액란 및 난분, 알 가공품, 꿀 가공품으로 가공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2101010301_17v2",
+              "name": "햄류 제조"
+            },
+            {
+              "code": "02",
+              "classification_number": "2101010302_17v2",
+              "name": "소시지류 제조"
+            },
+            {
+              "code": "06",
+              "classification_number": "2101010306_17v2",
+              "name": "건조 육류 제조"
+            },
+            {
+              "code": "07",
+              "classification_number": "2101010307_17v2",
+              "name": "양념 육류 제조"
+            },
+            {
+              "code": "08",
+              "classification_number": "2101010308_17v2",
+              "name": "분쇄 성형육 제조"
+            },
+            {
+              "code": "09",
+              "classification_number": "2101010309_17v2",
+              "name": "식육 추출 가공품 제조"
+            },
+            {
+              "code": "10",
+              "classification_number": "2101010310_17v2",
+              "name": "식용 우·돈지 제조"
+            },
+            {
+              "code": "11",
+              "classification_number": "2101010311_17v2",
+              "name": "포장육 제조"
+            },
+            {
+              "code": "17",
+              "classification_number": "2101010317_17v2",
+              "name": "꿀 가공품 제조"
+            },
+            {
+              "code": "18",
+              "classification_number": "2101010318_17v2",
+              "name": "축산식품가공 생산관리"
+            },
+            {
+              "code": "19",
+              "classification_number": "2101010319_17v2",
+              "name": "축산식품가공 위생관리"
+            },
+            {
+              "code": "20",
+              "classification_number": "2101010320_17v2",
+              "name": "축산식품가공 안전관리"
+            },
+            {
+              "code": "21",
+              "classification_number": "2101010321_17v2",
+              "name": "병조림·통조림·레토르파우치 제조"
+            },
+            {
+              "code": "22",
+              "classification_number": "2101010322_17v2",
+              "name": "액란 및 난분 제조"
+            },
+            {
+              "code": "23",
+              "classification_number": "2101010323_17v2",
+              "name": "알 가공품 제조"
+            }
+          ]
+        },
+        "21010104": {
+          "name_20260427": "유제품가공",
+          "occupation_definition": "유제품가공은 원유를 주 원료로 하여 제조 공정을 거쳐 위생적이고 안전한 유제품을 가공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "03",
+              "classification_number": "2101010403_19v2",
+              "name": "자연치즈 제조ㆍ가공"
+            },
+            {
+              "code": "04",
+              "classification_number": "2101010404_19v2",
+              "name": "가공치즈 제조ㆍ가공"
+            },
+            {
+              "code": "07",
+              "classification_number": "2101010407_19v2",
+              "name": "발효유류 제조ㆍ가공"
+            },
+            {
+              "code": "15",
+              "classification_number": "2101010415_19v2",
+              "name": "유제품가공 생산 관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2101010416_19v2",
+              "name": "유제품가공 위생 관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2101010417_19v2",
+              "name": "유제품가공 안전 관리"
+            },
+            {
+              "code": "18",
+              "classification_number": "2101010418_19v2",
+              "name": "우유류 제조"
+            },
+            {
+              "code": "19",
+              "classification_number": "2101010419_19v2",
+              "name": "농축·분유류 제조"
+            },
+            {
+              "code": "20",
+              "classification_number": "2101010420_19v2",
+              "name": "크림류 제조"
+            },
+            {
+              "code": "21",
+              "classification_number": "2101010421_19v2",
+              "name": "아이스크림류 제조"
+            }
+          ]
+        },
+        "21010105": {
+          "name_20260427": "건강기능식품제조가공",
+          "occupation_definition": "건강기능식품가공은 인체에 유용한 영양소 또는 기능성분이 함유된 원료를 분말, 과립, 액상, 환, 캡슐, 정제, 필름, 바, 젤리 등의 형태로 가공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "09",
+              "classification_number": "2101010509_17v2",
+              "name": "수용성 추출 농축액 제조"
+            },
+            {
+              "code": "10",
+              "classification_number": "2101010510_17v2",
+              "name": "착즙액 제조"
+            },
+            {
+              "code": "14",
+              "classification_number": "2101010514_17v2",
+              "name": "연질 캡슐 제조"
+            },
+            {
+              "code": "17",
+              "classification_number": "2101010517_17v2",
+              "name": "겔ㆍ젤리 제조"
+            },
+            {
+              "code": "18",
+              "classification_number": "2101010518_17v2",
+              "name": "경질 캡슐 제조"
+            },
+            {
+              "code": "19",
+              "classification_number": "2101010519_17v2",
+              "name": "정제 제조"
+            },
+            {
+              "code": "20",
+              "classification_number": "2101010520_17v2",
+              "name": "환 제조"
+            },
+            {
+              "code": "22",
+              "classification_number": "2101010522_17v2",
+              "name": "바 제조"
+            },
+            {
+              "code": "24",
+              "classification_number": "2101010524_17v2",
+              "name": "건강기능식품가공 생산관리"
+            },
+            {
+              "code": "25",
+              "classification_number": "2101010525_17v2",
+              "name": "건강기능식품가공 위생관리"
+            },
+            {
+              "code": "26",
+              "classification_number": "2101010526_17v2",
+              "name": "건강기능식품가공 안전관리"
+            },
+            {
+              "code": "27",
+              "classification_number": "2101010527_17v2",
+              "name": "건조분말 제조"
+            },
+            {
+              "code": "28",
+              "classification_number": "2101010528_17v2",
+              "name": "추출ㆍ분해 분말 제조"
+            },
+            {
+              "code": "29",
+              "classification_number": "2101010529_17v2",
+              "name": "고체ㆍ액상 발효물 제조"
+            },
+            {
+              "code": "30",
+              "classification_number": "2101010530_17v2",
+              "name": "분말ㆍ과립 제조"
+            },
+            {
+              "code": "31",
+              "classification_number": "2101010531_17v2",
+              "name": "기능성 유지 제조"
+            },
+            {
+              "code": "32",
+              "classification_number": "2101010532_17v2",
+              "name": "액상ㆍ시럽ㆍ페이스트 제조"
+            },
+            {
+              "code": "33",
+              "classification_number": "2101010533_17v1",
+              "name": "필름 제조"
+            }
+          ]
+        },
+        "21010106": {
+          "name_20260427": "김치·반찬가공",
+          "occupation_definition": "김치·반찬가공은 김치류(배추김치, 총각김치, 열무김치, 깍두기 등), 김치양념, 절임류(식염절임류, 식초절임류, 장절임류, 당절임류), 조림류, 볶음류, 무침류를 가공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2101010601_17v2",
+              "name": "김치류 제조"
+            },
+            {
+              "code": "02",
+              "classification_number": "2101010602_17v2",
+              "name": "김치양념 제조"
+            },
+            {
+              "code": "03",
+              "classification_number": "2101010603_17v2",
+              "name": "절임류 제조"
+            },
+            {
+              "code": "04",
+              "classification_number": "2101010604_17v2",
+              "name": "조림류 제조"
+            },
+            {
+              "code": "05",
+              "classification_number": "2101010605_17v2",
+              "name": "볶음류 제조"
+            },
+            {
+              "code": "06",
+              "classification_number": "2101010606_17v2",
+              "name": "김치·반찬 가공 생산관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2101010607_17v2",
+              "name": "김치·반찬 가공 위생관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2101010608_17v2",
+              "name": "김치·반찬 가공 안전관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2101010609_17v1",
+              "name": "무침류 제조"
+            }
+          ]
+        },
+        "21010107": {
+          "name_20260427": "면류식품가공",
+          "occupation_definition": "면류식품가공은 곡분·전분, 기타 부원료를 혼합하여 반죽을 하고 면대·면발을 형성하여 면을 가공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2101010701_19v2",
+              "name": "생면류 제조"
+            },
+            {
+              "code": "02",
+              "classification_number": "2101010702_19v2",
+              "name": "건면류 제조"
+            },
+            {
+              "code": "03",
+              "classification_number": "2101010703_19v2",
+              "name": "숙면류 제조"
+            },
+            {
+              "code": "04",
+              "classification_number": "2101010704_19v2",
+              "name": "유탕면류 제조"
+            },
+            {
+              "code": "05",
+              "classification_number": "2101010705_19v2",
+              "name": "냉동면류 제조"
+            },
+            {
+              "code": "06",
+              "classification_number": "2101010706_19v2",
+              "name": "압출면류 제조"
+            },
+            {
+              "code": "07",
+              "classification_number": "2101010707_19v2",
+              "name": "면류식품가공 생산 관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2101010708_19v2",
+              "name": "면류식품가공 위생 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2101010709_19v2",
+              "name": "면류식품가공 안전 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2101010710_19v1",
+              "name": "면류 원료·부자재 준비"
+            },
+            {
+              "code": "11",
+              "classification_number": "2101010711_19v1",
+              "name": "면류 반죽"
+            },
+            {
+              "code": "12",
+              "classification_number": "2101010712_19v1",
+              "name": "면류 면대·면발 형성"
+            }
+          ]
+        },
+        "21010108": {
+          "name_20260427": "곡류·서류·견과류가공",
+          "occupation_definition": "곡류·서류·견과류가공은 소비자가 직접 식용하는 상태로 만들거나 식품의 소재를 만들기 위하여 곡류, 서류 및 견과류를 가공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2101010801_17v2",
+              "name": "벼 도정"
+            },
+            {
+              "code": "02",
+              "classification_number": "2101010802_17v2",
+              "name": "호화미분 제조"
+            },
+            {
+              "code": "03",
+              "classification_number": "2101010803_17v2",
+              "name": "쌀가루 제조"
+            },
+            {
+              "code": "04",
+              "classification_number": "2101010804_17v2",
+              "name": "밀가루 제조"
+            },
+            {
+              "code": "05",
+              "classification_number": "2101010805_17v2",
+              "name": "옥수수가루 제조"
+            },
+            {
+              "code": "06",
+              "classification_number": "2101010806_17v2",
+              "name": "옥수수전분 제조"
+            },
+            {
+              "code": "07",
+              "classification_number": "2101010807_17v2",
+              "name": "보리가공품 제조"
+            },
+            {
+              "code": "08",
+              "classification_number": "2101010808_17v2",
+              "name": "맥아 제조"
+            },
+            {
+              "code": "09",
+              "classification_number": "2101010809_17v2",
+              "name": "곡물차 제조"
+            },
+            {
+              "code": "10",
+              "classification_number": "2101010810_17v2",
+              "name": "서류전분 제조"
+            },
+            {
+              "code": "11",
+              "classification_number": "2101010811_17v2",
+              "name": "견과류가공품 제조"
+            },
+            {
+              "code": "12",
+              "classification_number": "2101010812_17v2",
+              "name": "곡류·서류·견과류가공 생산관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2101010813_17v2",
+              "name": "곡류·서류·견과류가공 안전관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2101010814_17v2",
+              "name": "곡류·서류·견과류가공 위생관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2101010815_17v1",
+              "name": "전분당 제조"
+            },
+            {
+              "code": "16",
+              "classification_number": "2101010816_22v1",
+              "name": "(공통)농산식품제조"
+            }
+          ]
+        },
+        "21010109": {
+          "name_20260427": "음료주류가공",
+          "occupation_definition": "음료·주류가공은 음용을 목적으로 혼합, 살균, 발효 등의 기술을 활용하여 소비자의 기호에 충족하는 음료와 주류 제품을 가공하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2101010901_17v2",
+              "name": "과채·인삼음료 제조"
+            },
+            {
+              "code": "02",
+              "classification_number": "2101010902_17v2",
+              "name": "발효음료 제조"
+            },
+            {
+              "code": "03",
+              "classification_number": "2101010903_17v2",
+              "name": "탄산음료 제조"
+            },
+            {
+              "code": "04",
+              "classification_number": "2101010904_17v2",
+              "name": "두유음료 제조"
+            },
+            {
+              "code": "05",
+              "classification_number": "2101010905_17v2",
+              "name": "혼합음료 제조"
+            },
+            {
+              "code": "06",
+              "classification_number": "2101010906_17v2",
+              "name": "액상차 제조"
+            },
+            {
+              "code": "07",
+              "classification_number": "2101010907_17v2",
+              "name": "희석주 제조"
+            },
+            {
+              "code": "08",
+              "classification_number": "2101010908_17v2",
+              "name": "증류주 제조"
+            },
+            {
+              "code": "09",
+              "classification_number": "2101010909_17v2",
+              "name": "탁주·약주·청주 제조"
+            },
+            {
+              "code": "10",
+              "classification_number": "2101010910_17v2",
+              "name": "맥주 제조"
+            },
+            {
+              "code": "11",
+              "classification_number": "2101010911_17v2",
+              "name": "과실주 제조"
+            },
+            {
+              "code": "12",
+              "classification_number": "2101010912_17v2",
+              "name": "liqueur(리큐르) 제조"
+            },
+            {
+              "code": "13",
+              "classification_number": "2101010913_14v1",
+              "name": "음료·주류가공 생산관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2101010914_17v2",
+              "name": "음료·주류가공 안전관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2101010915_17v2",
+              "name": "음료·주류가공 위생관리"
+            }
+          ]
+        },
+        "21010110": {
+          "name_20260427": "식품가공연구개발",
+          "occupation_definition": "식품가공연구개발은 시장이 요구하는 식품을 개발하기 위해 신제품 개발 계획 수립, 제조 공정 및 규격 설계, 안전성 및 안정성이 확보된 제품을 개발하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2101011001_22v2",
+              "name": "개발 계획 수립"
+            },
+            {
+              "code": "02",
+              "classification_number": "2101011002_22v2",
+              "name": "개발 계획 평가"
+            },
+            {
+              "code": "03",
+              "classification_number": "2101011003_22v3",
+              "name": "시제품 개발"
+            },
+            {
+              "code": "04",
+              "classification_number": "2101011004_22v2",
+              "name": "시제품 생산"
+            },
+            {
+              "code": "05",
+              "classification_number": "2101011005_22v3",
+              "name": "시제품 평가"
+            },
+            {
+              "code": "06",
+              "classification_number": "2101011006_22v3",
+              "name": "공정 설정"
+            },
+            {
+              "code": "07",
+              "classification_number": "2101011007_22v3",
+              "name": "규격 설정"
+            },
+            {
+              "code": "08",
+              "classification_number": "2101011008_22v2",
+              "name": "상품성 평가"
+            },
+            {
+              "code": "09",
+              "classification_number": "2101011009_22v3",
+              "name": "기술이관"
+            },
+            {
+              "code": "10",
+              "classification_number": "2101011010_22v3",
+              "name": "식품가공연구개발 안전관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2101011011_22v2",
+              "name": "식품가공연구개발 위생관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2101011012_22v2",
+              "name": "식품품질개선"
+            },
+            {
+              "code": "13",
+              "classification_number": "2101011013_22v2",
+              "name": "제품응용연구"
+            },
+            {
+              "code": "14",
+              "classification_number": "2101011014_22v2",
+              "name": "제품분석"
+            },
+            {
+              "code": "15",
+              "classification_number": "2101011015_22v2",
+              "name": "재료안전성검사"
+            },
+            {
+              "code": "16",
+              "classification_number": "2101011016_22v1",
+              "name": "신규협력업체평가"
+            },
+            {
+              "code": "17",
+              "classification_number": "2101011017_22v1",
+              "name": "선행기술조사연구"
+            },
+            {
+              "code": "18",
+              "classification_number": "2101011018_22v1",
+              "name": "시생산테스트"
+            },
+            {
+              "code": "19",
+              "classification_number": "2101011019_22v1",
+              "name": "시생산테스트제품평가"
+            }
+          ]
+        },
+        "21010111": {
+          "name_20260427": "식품품질관리",
+          "occupation_definition": "식품품질관리는 수요자의 요구에 맞는 품질의 제품과 서비스를 안전하게 제공하고 지속적인 개선을 경제적·효율적으로 수행하기 위해 입고검사, 공정관리, 공정설비 조건관리, 제품검사, 법규관리, 위생관리, 고객불만관리, 협력사 관리, 시험검사관리, 식품안전 위기관리, 관능검사를 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2101011101_20v3",
+              "name": "입고검사"
+            },
+            {
+              "code": "02",
+              "classification_number": "2101011102_20v3",
+              "name": "공정관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2101011103_20v2",
+              "name": "공정설비 조건관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2101011104_20v3",
+              "name": "샘플 시험검사 준비"
+            },
+            {
+              "code": "05",
+              "classification_number": "2101011105_20v2",
+              "name": "식품관련 법규관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2101011106_20v2",
+              "name": "고객불만관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2101011108_20v3",
+              "name": "제품검사관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2101011109_20v3",
+              "name": "식품안전 위기관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2101011110_20v3",
+              "name": "관능검사"
+            },
+            {
+              "code": "11",
+              "classification_number": "2101011111_20v3",
+              "name": "영업장 안전관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2101011112_20v2",
+              "name": "영업장 위생관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2101011113_20v3",
+              "name": "협력업체 관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2101011114_20v3",
+              "name": "협력업체 평가"
+            },
+            {
+              "code": "15",
+              "classification_number": "2101011115_20v2",
+              "name": "샘플 시험검사"
+            },
+            {
+              "code": "16",
+              "classification_number": "2101011116_20v1",
+              "name": "HACCP 준비단계 평가"
+            },
+            {
+              "code": "17",
+              "classification_number": "2101011117_20v1",
+              "name": "식품안전 위해요소 이해"
+            },
+            {
+              "code": "18",
+              "classification_number": "2101011118_20v1",
+              "name": "위해 분석·평가"
+            },
+            {
+              "code": "19",
+              "classification_number": "2101011119_20v1",
+              "name": "중요관리점 결정·한계기준 설정"
+            },
+            {
+              "code": "20",
+              "classification_number": "2101011120_20v1",
+              "name": "모니터링·개선조치 수립"
+            },
+            {
+              "code": "21",
+              "classification_number": "2101011121_20v1",
+              "name": "검증·문서화 관리"
+            }
+          ]
+        }
+      },
+      "210102": {
+        "21010201": {
+          "name_20260427": "수산식품저장",
+          "occupation_definition": "수산식품 저장은 수산식품의 품질과 특성을 유지하기 위하여 수산식품의 특성에 적합한 냉장·냉동·상온 등의 저장조건을 관리하고, 저장장치 및 저장고의 안전과 위생상태를 점검하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2101020101_16v2",
+              "name": "수산품 취급 관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "2101020102_13v1",
+              "name": "수산품 입고관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2101020103_13v1",
+              "name": "활 어패류 품질평가"
+            },
+            {
+              "code": "04",
+              "classification_number": "2101020104_13v1",
+              "name": "냉장품 품질평가"
+            },
+            {
+              "code": "05",
+              "classification_number": "2101020105_13v1",
+              "name": "냉동품 품질평가"
+            },
+            {
+              "code": "06",
+              "classification_number": "2101020106_13v1",
+              "name": "건제품 품질평가"
+            },
+            {
+              "code": "07",
+              "classification_number": "2101020107_13v1",
+              "name": "염장품 품질평가"
+            },
+            {
+              "code": "08",
+              "classification_number": "2101020108_13v1",
+              "name": "조미가공품류 품질평가"
+            },
+            {
+              "code": "09",
+              "classification_number": "2101020109_13v1",
+              "name": "어육연제품류 품질평가"
+            },
+            {
+              "code": "10",
+              "classification_number": "2101020110_16v2",
+              "name": "수산품저장 위생관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2101020111_16v2",
+              "name": "수산품저장 안전관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2101020112_16v2",
+              "name": "수산품저장 재고관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2101020113_16v2",
+              "name": "수산품 저장관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2101020114_16v2",
+              "name": "수산품저장 부적합품 관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2101020115_16v2",
+              "name": "수산품저장 시설·장비관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2101020116_16v2",
+              "name": "수산품저장 고객 불만처리"
+            }
+          ]
+        },
+        "21010202": {
+          "name_20260427": "농산식품저장",
+          "occupation_definition": "농산식품저장은 산지에서 유통되기 전까지 농산식품을 신선하게 저장할 목적으로 수확물 관리, 입고관리, 곡류, 두류, 과실류, 채소류, 서류, 특용작물류, 버섯류를 품질평가하며 CA저장, 시설·장비관리, 저장관리를 거쳐 재고, 위생, 안전, 부적합 품목을 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2101020201_13v1",
+              "name": "수확 후 관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "2101020202_13v1",
+              "name": "농산식품 입고관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2101020203_13v1",
+              "name": "곡류 품질평가"
+            },
+            {
+              "code": "04",
+              "classification_number": "2101020204_13v1",
+              "name": "두류 품질평가"
+            },
+            {
+              "code": "05",
+              "classification_number": "2101020205_13v1",
+              "name": "과실류 품질평가"
+            },
+            {
+              "code": "06",
+              "classification_number": "2101020206_13v1",
+              "name": "채소류 품질평가"
+            },
+            {
+              "code": "07",
+              "classification_number": "2101020207_13v1",
+              "name": "서류 품질평가"
+            },
+            {
+              "code": "08",
+              "classification_number": "2101020208_13v1",
+              "name": "특용작물류 품질평가"
+            },
+            {
+              "code": "09",
+              "classification_number": "2101020209_13v1",
+              "name": "버섯류 품질평가"
+            },
+            {
+              "code": "10",
+              "classification_number": "2101020210_13v1",
+              "name": "CA저장"
+            },
+            {
+              "code": "11",
+              "classification_number": "2101020211_16v2",
+              "name": "농산품저장 위생관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2101020212_16v2",
+              "name": "농산품저장 안전관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2101020213_16v2",
+              "name": "농산품저장 재고관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2101020214_16v2",
+              "name": "농산품 저장관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2101020215_16v2",
+              "name": "농산품저장 부적합품 관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2101020216_16v2",
+              "name": "농산품저장 시설·장비관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2101020217_16v2",
+              "name": "농산품저장 고객 불만처리"
+            }
+          ]
+        },
+        "21010203": {
+          "name_20260427": "축산식품저장",
+          "occupation_definition": "축산식품저장은 육류, 유류, 난류, 꿀 등 축산물을 원료상태나 가공된 상태로 소비자에게 안전하고 위생적으로 일정기간 품질을 유지하기 위해서 원료 및 제품의 특성에 따라 실온(상온), 냉장, 냉동 등 적정한 조건으로 보관·취급하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2101020301_13v1",
+              "name": "도축"
+            },
+            {
+              "code": "02",
+              "classification_number": "2101020302_13v1",
+              "name": "집유"
+            },
+            {
+              "code": "03",
+              "classification_number": "2101020303_13v1",
+              "name": "집하(계란)"
+            },
+            {
+              "code": "04",
+              "classification_number": "2101020304_13v1",
+              "name": "채밀(꿀)"
+            },
+            {
+              "code": "05",
+              "classification_number": "2101020305_13v1",
+              "name": "소도체 품질평가"
+            },
+            {
+              "code": "06",
+              "classification_number": "2101020306_13v1",
+              "name": "돼지도체 품질평가"
+            },
+            {
+              "code": "07",
+              "classification_number": "2101020307_13v1",
+              "name": "가금류 품질평가"
+            },
+            {
+              "code": "08",
+              "classification_number": "2101020308_13v1",
+              "name": "원유 품질평가"
+            },
+            {
+              "code": "09",
+              "classification_number": "2101020309_13v1",
+              "name": "계란 품질평가"
+            },
+            {
+              "code": "10",
+              "classification_number": "2101020310_16v2",
+              "name": "축산식품 입고관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2101020311_16v2",
+              "name": "축산품저장 위생관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2101020312_16v2",
+              "name": "축산품저장 안전관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2101020313_16v2",
+              "name": "축산품저장 재고관리"
+            },
+            {
+              "code": "14",
+              "classification_number": "2101020314_16v2",
+              "name": "축산품 저장관리"
+            },
+            {
+              "code": "15",
+              "classification_number": "2101020315_16v2",
+              "name": "축산품저장 부적합품 관리"
+            },
+            {
+              "code": "16",
+              "classification_number": "2101020316_16v2",
+              "name": "축산품저장 시설·장비관리"
+            },
+            {
+              "code": "17",
+              "classification_number": "2101020317_16v2",
+              "name": "축산품저장 고객 불만처리"
+            }
+          ]
+        }
+      },
+      "210103": {
+        "21010301": {
+          "name_20260427": "수산식품유통",
+          "occupation_definition": "수산식품 유통은 수산품 취급을 관리하고, 활어·패류, 신선·냉장품, 냉동품, 건제품, 염장품, 조미가공품, 어육연제품 등급판정과 관련된 운송, 재고관리, 위생관리, 안전관리, 부적합품목관리, 소분 포장관리, 고객 불만처리를 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2101030101_25v3",
+              "name": "수산식품 취급관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "2101030102_25v3",
+              "name": "수산식품 운송관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2101030103_25v2",
+              "name": "수산식품 유통관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2101030104_25v2",
+              "name": "수산식품 인증관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2101030105_25v2",
+              "name": "수입·수출 수산식품 관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2101030106_25v2",
+              "name": "수산식품 영업관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2101030107_25v3",
+              "name": "수산식품유통 위생관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2101030108_25v3",
+              "name": "수산식품유통 안전관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2101030109_25v3",
+              "name": "수산식품유통 재고관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2101030110_25v3",
+              "name": "수산식품유통 부적합품 관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2101030111_25v3",
+              "name": "수산식품유통 시설·장비관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2101030112_25v3",
+              "name": "수산식품유통 소분 포장관리"
+            },
+            {
+              "code": "13",
+              "classification_number": "2101030113_25v3",
+              "name": "수산식품유통 고객 불만처리"
+            }
+          ]
+        },
+        "21010302": {
+          "name_20260427": "농산식품유통",
+          "occupation_definition": "농산식품 유통은 보다 신선한 농산식품을 소비자에게 제공하기 위해 수확 후 관리, 운송, 재고, 위생, 안전, 부적합품 관리, 소분 포장관리 및 고객 불만처리를 하며 농산식품의 전반적인 유통관리, 인증관리, 수입·수출 농산식품과 판매를 관리하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2101030201_25v3",
+              "name": "농산식품 운송관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "2101030202_25v2",
+              "name": "농산식품 유통관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2101030203_13v1",
+              "name": "농산식품 품질인증관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2101030204_25v2",
+              "name": "수입·수출 농산식품관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2101030205_25v2",
+              "name": "농산식품 판매관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2101030206_25v3",
+              "name": "농산식품유통 위생관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2101030207_25v3",
+              "name": "농산식품유통 안전관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2101030208_25v3",
+              "name": "농산식품유통 재고관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2101030209_25v3",
+              "name": "농산식품유통 부적합품 관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2101030210_25v3",
+              "name": "농산식품유통 시설·장비관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2101030211_25v3",
+              "name": "농산식품유통 소분 포장관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2101030212_25v3",
+              "name": "농산식품유통 고객 불만처리"
+            }
+          ]
+        },
+        "21010303": {
+          "name_20260427": "축산식품유통",
+          "occupation_definition": "축산식품유통은 육류, 유류, 난류 및 꿀 등 축산물을 원료나 가공된 상태로 소비자에게 안전하고 위생적이며 신뢰할 수 있는 축산식품을 공급하기 위해서 원료 및 제품의 특성에 따라 분류(등급판정), 운반, 보관, 포장, 진열, 판매를 하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2101030301_25v3",
+              "name": "축산식품 운송관리"
+            },
+            {
+              "code": "02",
+              "classification_number": "2101030302_25v2",
+              "name": "축산식품 유통관리"
+            },
+            {
+              "code": "03",
+              "classification_number": "2101030303_25v2",
+              "name": "축산식품 인증관리"
+            },
+            {
+              "code": "04",
+              "classification_number": "2101030304_25v2",
+              "name": "축산식품 판매관리"
+            },
+            {
+              "code": "05",
+              "classification_number": "2101030305_25v3",
+              "name": "축산식품유통 위생관리"
+            },
+            {
+              "code": "06",
+              "classification_number": "2101030306_25v3",
+              "name": "축산식품유통 안전관리"
+            },
+            {
+              "code": "07",
+              "classification_number": "2101030307_25v3",
+              "name": "축산식품유통 재고관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2101030308_25v3",
+              "name": "축산식품유통 부적합품 관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2101030309_25v3",
+              "name": "축산식품유통 시설·장비관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2101030310_25v3",
+              "name": "축산식품유통 소분 포장관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2101030311_25v3",
+              "name": "축산식품유통 고객 불만처리"
+            }
+          ]
+        }
+      }
+    },
+    "2102": {
+      "210201": {
+        "21020101": {
+          "name_20260427": "제과",
+          "occupation_definition": "제과는 고객가치에 부합하는 고품질의 과자류제품을 제공하기 위해 효율적이고 체계적인 기술과 생산계획을 수립하여 생산, 위생, 판매 및 경영 업무를 실행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2102010101_23v5",
+              "name": "과자류제품 개발"
+            },
+            {
+              "code": "05",
+              "classification_number": "2102010105_23v4",
+              "name": "과자류제품 포장"
+            },
+            {
+              "code": "06",
+              "classification_number": "2102010106_23v5",
+              "name": "과자류제품 저장유통"
+            },
+            {
+              "code": "07",
+              "classification_number": "2102010107_23v5",
+              "name": "과자류제품 품질관리"
+            },
+            {
+              "code": "08",
+              "classification_number": "2102010108_18v4",
+              "name": "과자류제품 위생안전관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2102010109_18v4",
+              "name": "과자류제품 재료구매관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2102010110_23v5",
+              "name": "매장관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2102010111_18v3",
+              "name": "베이커리경영"
+            },
+            {
+              "code": "13",
+              "classification_number": "2102010113_23v2",
+              "name": "초콜릿제품 만들기"
+            },
+            {
+              "code": "14",
+              "classification_number": "2102010114_23v2",
+              "name": "찹쌀떡 화과자 만들기"
+            },
+            {
+              "code": "15",
+              "classification_number": "2102010115_23v2",
+              "name": "장식케이크 만들기"
+            },
+            {
+              "code": "16",
+              "classification_number": "2102010116_23v2",
+              "name": "무스케이크 만들기"
+            },
+            {
+              "code": "17",
+              "classification_number": "2102010117_23v1",
+              "name": "기본 케이크류 만들기"
+            },
+            {
+              "code": "18",
+              "classification_number": "2102010118_23v1",
+              "name": "구움과자류 만들기"
+            },
+            {
+              "code": "19",
+              "classification_number": "2102010119_23v1",
+              "name": "타르트·파이류 만들기"
+            }
+          ]
+        },
+        "21020102": {
+          "name_20260427": "제빵",
+          "occupation_definition": "제빵은 고객가치에 부합하는 고품질의 빵류제품을 제공하기 위하여 효율적이고 체계적인 기술과 생산계획을 수립하여 생산, 위생, 판매 및 경영 관련 업무를 실행하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2102010201_23v5",
+              "name": "빵류제품 개발"
+            },
+            {
+              "code": "07",
+              "classification_number": "2102010207_23v5",
+              "name": "냉동빵 가공"
+            },
+            {
+              "code": "08",
+              "classification_number": "2102010208_23v5",
+              "name": "빵류제품 품질관리"
+            },
+            {
+              "code": "09",
+              "classification_number": "2102010209_18v4",
+              "name": "빵류제품 위생안전관리"
+            },
+            {
+              "code": "10",
+              "classification_number": "2102010210_18v4",
+              "name": "빵류제품 재료구매관리"
+            },
+            {
+              "code": "11",
+              "classification_number": "2102010211_23v5",
+              "name": "매장관리"
+            },
+            {
+              "code": "12",
+              "classification_number": "2102010212_18v3",
+              "name": "베이커리경영"
+            },
+            {
+              "code": "14",
+              "classification_number": "2102010214_23v5",
+              "name": "빵류제품 스트레이트 반죽"
+            },
+            {
+              "code": "15",
+              "classification_number": "2102010215_23v5",
+              "name": "빵류제품 스펀지 도우 반죽"
+            },
+            {
+              "code": "16",
+              "classification_number": "2102010216_23v5",
+              "name": "빵류제품 특수 반죽"
+            },
+            {
+              "code": "17",
+              "classification_number": "2102010217_23v2",
+              "name": "페이스트리 만들기"
+            },
+            {
+              "code": "18",
+              "classification_number": "2102010218_23v2",
+              "name": "조리빵 만들기"
+            },
+            {
+              "code": "21",
+              "classification_number": "2102010221_23v1",
+              "name": "식빵류 만들기"
+            },
+            {
+              "code": "22",
+              "classification_number": "2102010222_23v1",
+              "name": "단과자빵류 만들기"
+            },
+            {
+              "code": "23",
+              "classification_number": "2102010223_23v1",
+              "name": "하드계열빵류 만들기"
+            }
+          ]
+        },
+        "21020103": {
+          "name_20260427": "떡제조",
+          "occupation_definition": "떡제조란 곡류와 다양한 식재료를 이용하여 찌기, 치기, 삶기, 지지기 등의 과정을 거쳐 소비자의 기호에 맞는 떡 제품을 만드는 업무에 종사.",
+          "units": [
+            {
+              "code": "02",
+              "classification_number": "2102010302_24v4",
+              "name": "켜떡류 만들기"
+            },
+            {
+              "code": "03",
+              "classification_number": "2102010303_24v3",
+              "name": "빚어 찌는 떡류 만들기"
+            },
+            {
+              "code": "04",
+              "classification_number": "2102010304_24v3",
+              "name": "부풀려서 찌는 떡 만들기"
+            },
+            {
+              "code": "05",
+              "classification_number": "2102010305_24v4",
+              "name": "약밥 만들기"
+            },
+            {
+              "code": "08",
+              "classification_number": "2102010308_24v3",
+              "name": "개피떡류 만들기"
+            },
+            {
+              "code": "09",
+              "classification_number": "2102010309_24v4",
+              "name": "인절미류 만들기"
+            },
+            {
+              "code": "10",
+              "classification_number": "2102010310_24v3",
+              "name": "단자류 만들기"
+            },
+            {
+              "code": "15",
+              "classification_number": "2102010315_24v4",
+              "name": "경단류 만들기"
+            },
+            {
+              "code": "19",
+              "classification_number": "2102010319_24v3",
+              "name": "떡 공예"
+            },
+            {
+              "code": "20",
+              "classification_number": "2102010320_24v3",
+              "name": "떡제조 생산관리"
+            },
+            {
+              "code": "21",
+              "classification_number": "2102010321_24v3",
+              "name": "떡제조 위생관리"
+            },
+            {
+              "code": "22",
+              "classification_number": "2102010322_24v3",
+              "name": "떡제조 안전관리"
+            },
+            {
+              "code": "23",
+              "classification_number": "2102010323_24v4",
+              "name": "가래떡류 만들기"
+            },
+            {
+              "code": "24",
+              "classification_number": "2102010324_24v4",
+              "name": "지지는 떡류 만들기"
+            },
+            {
+              "code": "25",
+              "classification_number": "2102010325_24v4",
+              "name": "고물류 만들기"
+            },
+            {
+              "code": "26",
+              "classification_number": "2102010326_24v3",
+              "name": "찌는 찰떡류 만들기"
+            },
+            {
+              "code": "27",
+              "classification_number": "2102010327_24v2",
+              "name": "떡 기초 제조실무"
+            },
+            {
+              "code": "28",
+              "classification_number": "2102010328_24v2",
+              "name": "떡 제품 장식하기"
+            },
+            {
+              "code": "29",
+              "classification_number": "2102010329_24v2",
+              "name": "떡 제품 개발"
+            },
+            {
+              "code": "30",
+              "classification_number": "2102010330_24v3",
+              "name": "기본 설기떡류 만들기"
+            },
+            {
+              "code": "31",
+              "classification_number": "2102010331_24v3",
+              "name": "응용 설기떡류 만들기"
+            },
+            {
+              "code": "32",
+              "classification_number": "2102010332_24v1",
+              "name": "굽는 떡류 만들기"
+            }
+          ]
+        },
+        "21020104": {
+          "name_20260427": "한과제조",
+          "occupation_definition": "한과제조란 곡류, 두류, 해조류, 견과류, 채소류 등의 재료를 이용하여 찌기, 튀기기, 굽기, 졸이기, 절이기, 성형 및 고명하기 등의 방법으로 한과류를 제조하는 업무에 종사.",
+          "units": [
+            {
+              "code": "01",
+              "classification_number": "2102010401_17v1",
+              "name": "엿 제조"
+            },
+            {
+              "code": "02",
+              "classification_number": "2102010402_17v1",
+              "name": "과편 제조"
+            },
+            {
+              "code": "03",
+              "classification_number": "2102010403_17v1",
+              "name": "다식 제조"
+            },
+            {
+              "code": "04",
+              "classification_number": "2102010404_17v1",
+              "name": "숙실과 제조"
+            },
+            {
+              "code": "05",
+              "classification_number": "2102010405_17v1",
+              "name": "정과 제조"
+            },
+            {
+              "code": "06",
+              "classification_number": "2102010406_17v1",
+              "name": "매작과 제조"
+            },
+            {
+              "code": "07",
+              "classification_number": "2102010407_17v1",
+              "name": "엿강정 제조"
+            },
+            {
+              "code": "08",
+              "classification_number": "2102010408_17v1",
+              "name": "약과 제조"
+            },
+            {
+              "code": "09",
+              "classification_number": "2102010409_17v1",
+              "name": "유과 제조"
+            },
+            {
+              "code": "10",
+              "classification_number": "2102010410_17v1",
+              "name": "한과 디자인"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

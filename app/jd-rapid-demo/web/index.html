@@ -1,0 +1,152 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>JD Lens · 채용공고 분석</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#17263b;font:15px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;word-break:keep-all;letter-spacing:-.02em}
+main,nav{width:min(1056px,92%);margin:auto}header{background:white;border-bottom:1px solid #e2e7ef}nav,.flex,button,form,.brand{display:flex;align-items:center;gap:10px}nav,.spread{justify-content:space-between}nav{height:68px}.brand{font:bold 22px Arial;letter-spacing:-1px}svg{vertical-align:middle}small,footer,.quiet{color:#64748b;font-size:13px}
+h1{font-size:32px;letter-spacing:-1.4px;margin:36px 0 4px}h2{margin:10px 0 3px;font-size:24px}p{margin:5px 0 16px;color:#506079}button,a{cursor:pointer;color:#087563;text-decoration:none}button,input,textarea{font:inherit}button{background:none;border:0;font-size:14px;font-weight:600;padding:5px 0;white-space:nowrap}button:hover,a:hover{color:#0aa985}button:disabled{opacity:.6;cursor:wait}
+form{background:white;padding:7px 8px 7px 20px;border:1px solid #cfd8e3;border-radius:14px;box-shadow:0 4px 12px #233a5310;color:#69798a}form:focus-within,textarea:focus{outline:2px solid #45bca6}input{width:100%;min-width:0;border:none;outline:none;color:#1e3249}#go{background:#087967;color:white;padding:12px 24px;border-radius:9px;font-size:15px}#go:hover{background:#096356}textarea{width:100%;height:145px;border:1px solid #ced8e2;border-radius:10px;padding:12px;resize:vertical}
+.tools{margin:6px 0 12px;flex-wrap:wrap}.tools button{font-size:13px}#msg{color:#9f481b;margin-bottom:12px}
+article{background:white;border:1px solid #dce3eb;border-radius:17px;margin:24px 0 36px;overflow:hidden}.intro{padding:26px 30px 8px}.tag{color:#087563;background:#e5f6f1;font-weight:600;font-size:12px;padding:4px 10px;border-radius:6px}.outline{border:1px solid #dce3eb;padding:7px 12px;border-radius:8px;color:#34465c;font-size:13px}
+#summary{max-width:810px;margin-top:14px}.bar{height:7px;border-radius:5px;overflow:hidden;display:flex;gap:3px;margin-top:14px}.bar i{transition:flex .35s}.filters{display:flex;gap:16px;flex-wrap:wrap}.filters button{color:#64748b;font-weight:500;border-bottom:2px solid transparent}.filters button[aria-pressed=true]{border-color:#087967;color:#132a42;font-weight:bold}.dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:5px}.grid{display:grid;grid-template-columns:1.2fr 1fr 1fr .48fr 16px;align-items:center;gap:12px;padding:14px 30px;border-top:1px solid #e8edf3}.head{background:#f7f9fc;color:#586981;font-size:13px;padding-block:10px}summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary:hover{background:#f8fbfc}summary b{font-weight:600}code{display:block;font:12px/1.6 monospace;color:#687991}details[open] .arrow{transform:rotate(180deg)}.reason,footer{background:#f8fafc;padding:16px 30px}.reason{font-size:14px}.reason p{margin:4px 0}.arrow{color:#607587}.toolbar{margin-top:20px;flex-wrap:wrap}footer{border-top:1px solid #e7ebef}#meta{font-size:14px;color:#62738a}
+@media(max-width:720px){h1{font-size:26px;margin-top:22px}h2{font-size:21px}.intro,.grid,.reason,footer{padding:16px}.head{display:none}.grid:not(.head){grid-template-columns:1fr auto 14px;gap:4px}.grid b{grid-column:1}.grid span:nth-child(2),.grid span:nth-child(3){grid-column:1;font-size:13px;color:#52647a}.grid span:nth-child(4){grid-column:2;grid-row:1}.arrow{grid-area:1/3}.filters{gap:10px}.filters button{font-size:13px}#go{padding:12px}form{padding-left:10px}nav small{font-size:11px}.tools{gap:2px}#summary{font-size:14px}.outline{padding:5px 8px}}
+#progress{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin-bottom:16px}
+#progress:empty{display:none}
+#progress section{border-top:3px solid #0c9179;padding:8px;background:white;font-size:13px;overflow-wrap:anywhere}
+#progress section[data-state=wait]{border-color:#cbd5e1;color:#738295}
+#progress section[data-state=active]{border-color:#5384e6;animation:pulse 1.6s infinite alternate}
+#progress section[data-state=warn]{border-color:#db942b}
+#progress small{display:block}
+@keyframes pulse{to{background:#e1effc}}
+#roleView select{max-width:100%;width:100%;padding:12px;border:1px solid #b8cbd8;background:white;color:inherit;border-radius:8px;font:inherit}
+#roleView details{padding:8px 0;border-bottom:1px solid #e6ebef}
+#roleView summary{font-weight:600}#roleView p{margin:6px 0;font-size:14px}
+#roleView .review{color:#8a4a16}
+</style>
+<header><nav><div class="brand"><svg width="32" height="32" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#087967"/><path d="M8 10h15M8 16h10M8 22h6" stroke="white" stroke-width="2.6" stroke-linecap="round"/><circle cx="23" cy="22" r="3" fill="#8bf2cc"/></svg>JD Lens</div><small>Solar Mini 4.5　/　NCS 훈련기준 2026.04 · 능력단위 2025.12</small></nav></header>
+<main><h1>채용공고 분석</h1><p>공고의 주요 업무를 추출하고 업무별 NCS 능력단위를 확인하세요.</p>
+<form id="form"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 15 6-6m-5-2 3-3a5 5 0 0 1 7 7l-3 3m-3 3-3 3a5 5 0 0 1-7-7l3-3"/></svg><input id="url" type="url" aria-label="채용공고 URL" placeholder="채용공고 URL을 붙여넣으세요"><button id="go">공고 불러오기　→</button></form>
+<div class="flex spread tools"><div class="flex"><button id="paste">본문 직접 입력</button><small>·</small><button id="sample">예시 보기</button></div><small>URL로 불러온 본문을 확인한 뒤 분석 시 Upstage를 3회 호출합니다.</small></div>
+<textarea id="bodyText" hidden maxlength="60000" aria-label="채용공고 본문" placeholder="회사명, 직무명, 주요 업무를 붙여넣으세요. 입력한 본문을 우선 분석합니다."></textarea>
+<div id="progress" aria-live="polite"></div><div id="msg" role="status"></div>
+<article hidden id="report"><div class="intro">
+<div class="flex spread"><div class="flex"><span class="tag" id="label"></span><a id="source" target="_blank" rel="noopener">공고 원문 ↗</a></div><button class="outline" id="download">↓　JSON 저장</button></div>
+<h2 id="title"></h2><div id="meta"></div><p id="summary"></p>
+<div id="roleView"></div><div class="flex spread toolbar"><strong id="counts">업무별 NCS 매핑</strong><div class="filters" id="filters"></div></div>
+<div class="bar" id="bar"></div><p class="quiet">업무를 선택하면 매핑 근거를 볼 수 있습니다.</p></div>
+<div class="grid head"><span>주요 업무</span><span>NCS 세분류</span><span>능력단위</span><span>대응</span></div>
+<div id="rows"></div><footer id="note"></footer></article></main>
+<script>
+let loadedUrl=null;
+const $=id=>document.getElementById(id),colors={직접:'#0a9378',부분:'#df9529',미배정:'#94a3b8','검토 필요':'#ae5046'};
+let data;
+function el(parent,tag,text,cls){const n=document.createElement(tag);n.textContent=text||'';n.className=cls||'';parent.append(n);return n}
+function render(d,example){
+ data=d;$('report').hidden=false;
+ for(const key of ['title','meta','summary','note'])$(key).textContent=d[key];
+ $('label').textContent=example?'저장된 분석 예시':d.manual?'본문 분석 초안':'URL 분석 초안';
+ $('source').hidden=!d.source;$('source').href=d.source||'';
+ const panel=$('roleView');panel.replaceChildren();
+ if(!d.roles){renderRows(d);return}
+ const stats=el(panel,'details');
+ el(stats,'summary','토큰 사용량 · '+(d.tokens.total?.toLocaleString()??'미보고')+' 토큰');
+ d.requests.forEach((r,i)=>el(stats,'p',['직무 분리','매핑','검수'][i]+' · 입력 '+(r.usage?.prompt_tokens??'—')+' / 출력 '+(r.usage?.completion_tokens??'—')));
+ for(const w of [...d.warnings,...(d.audit.omissions||[])])el(panel,'p',w,'review');
+ const select=el(panel,'select');select.setAttribute('aria-label','모집 직무 선택');
+ el(select,'option','전체 직무 ('+d.roles.length+')').value='';
+ const label=r=>[r.team,r.name,r.location].filter(Boolean).join(' · ');
+ for(const r of d.roles)el(select,'option',label(r)).value=r.roleId;
+ const info=el(panel,'div');
+ select.onchange=()=>{
+   info.replaceChildren();
+   const selected=Number(select.value);
+   for(const r of d.roles.filter(r=>!selected||r.roleId===selected)){
+     const section=el(info,'details');section.open=!!selected;
+     el(section,'summary',label(r)+' · '+r.review.verdict);
+     el(section,'p',r.requirements);
+     el(section,'p','세분류 '+(r.codes.join(', ')||'미선택'));
+     el(section,'p','검수 의견 · '+r.review.reason,'review');
+   }
+   const filter=r=>!selected||r.roleId===selected;
+   renderRows({...d,rows:d.rows.filter(filter),blocks:d.blocks.filter(filter)});
+ };
+ select.onchange();
+}
+function renderRows(d){
+ $('bar').replaceChildren();$('filters').replaceChildren();
+ $('counts').textContent=d.blocks?'원문 '+d.blocks.length+'개 · 능력단위 연결 '+d.rows.filter(r=>r.id).length+'건':'업무별 NCS 매핑';
+ for(const fit of ['전체',...Object.keys(colors)]){
+ if(fit==='검토 필요'&&!d.rows.some(r=>r.fit===fit))continue;
+ const list=d.rows.filter(r=>fit==='전체'||r.fit===fit);
+ const btn=el($('filters'),'button',fit+' '+list.length);
+ if(colors[fit]&&list.length){const part=el($('bar'),'i');part.style.flex=list.length;part.style.background=colors[fit]}
+ btn.onclick=()=>{
+ for(const b of $('filters').children)b.setAttribute('aria-pressed',b===btn);
+ $('rows').replaceChildren();
+ if(!list.length)el($('rows'),'div','해당 업무가 없습니다.','reason');
+ let previous;
+ for(const r of list){
+ if(r.blockId&&previous!==r.blockId){
+   previous=r.blockId;
+   const b=d.blocks.find(b=>b.blockId===previous);
+   const header=el($('rows'),'div','','reason');
+   el(header,'b',(b.roleId?d.roles[b.roleId-1].team+' · '+b.task+' / ':'')+'블록 '+b.blockId+' · '+b.mappings.length+'건 연결');
+   el(header,'p',b.quote);
+   if(b.issues.length)el(header,'small','검토 필요 · '+b.issues.join(', '));
+   if(b.unmatched)el(header,'small','미배정 활동 · '+b.unmatched);
+ }
+ const det=el($('rows'),'details'),s=el(det,'summary','','grid');
+ el(s,'b',r.activity||r.evidence||r.task);el(el(s,'span',r.occupation||'—'),'code',r.classification);el(el(s,'span',r.unit||'—'),'code',r.id);
+ const f=el(s,'span',r.fit),dot=el(f,'i','','dot');dot.style.background=colors[r.fit];f.prepend(dot);
+ el(s,'span','⌄','arrow');const box=el(det,'div','','reason');
+ if(r.quote)el(box,'p','“'+(r.evidence||r.quote)+'”');el(box,'b','매핑 근거');el(box,'p',r.reason);
+ }};
+ }
+ $('filters').firstChild.click();
+}
+function updateButton(){
+ $('go').textContent=$('bodyText').hidden||(!$('bodyText').value.trim()&&$('url').value.trim())?'공고 불러오기　→':'분석하기　→';
+}
+$('bodyText').oninput=updateButton;
+function toggle(on){$('go').textContent=on?'분석하기　→':'공고 불러오기　→';$('bodyText').hidden=!on;$('paste').textContent=on?'본문 닫기':'본문 직접 입력';updateButton();if(on)$('bodyText').focus()}
+$('paste').onclick=()=>toggle($('bodyText').hidden);
+$('url').oninput=()=>{$('progress').replaceChildren();toggle(false);$('bodyText').value='';loadedUrl=null;$('msg').textContent='';$('report').hidden=true};
+$('sample').onclick=async()=>{$('progress').replaceChildren();const d=await(await fetch('/example')).json();loadedUrl=null;$('url').value='';$('bodyText').value='';toggle(false);$('msg').textContent='';render(d,true)};
+$('download').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='JD-Lens.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+const stages={html:'HTML 추출',render:'브라우저 렌더링',ocr:'이미지 OCR',split:'직무 분리',ncs:'NCS 후보 검색',solar:'능력단위 매핑',review:'독립 검수'};
+function progress(step,message,state){
+ let item=$('stage-'+step);
+ if(!item){item=el($('progress'),'section');item.id='stage-'+step;el(item,'b',stages[step]);el(item,'small')}
+ item.dataset.state=state||(/부족|중단|필요/.test(message)?'warn':/중|인식 중/.test(message)?'active':'done');
+ item.lastChild.textContent=message;
+}
+async function request(path,payload){
+ const response=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/x-ndjson'},body:JSON.stringify(payload)});
+ let pending='',result;
+ function line(s){if(!s.trim())return;const d=JSON.parse(s);if(d.step)progress(d.step,d.message);else result=d}
+ for await(const chunk of response.body.pipeThrough(new TextDecoderStream())){
+   const parts=(pending+chunk).split('\n');pending=parts.pop();parts.forEach(line);
+ }
+ line(pending);
+ for(const item of $('progress').children){
+   if(item.dataset.state==='active')progress(item.id.slice(6),'중단됨','warn');
+   if(item.dataset.state==='wait'&&['stage-ocr','stage-render'].includes(item.id))progress(item.id.slice(6),'건너뜀','wait');
+ }
+ return result;
+}
+$('form').onsubmit=async e=>{
+ e.preventDefault();const preview=$('bodyText').hidden||(!$('bodyText').value.trim()&&!!$('url').value.trim());
+ if(preview&&!$('url').value.trim()){ $('msg').textContent='공고 URL을 입력하거나 본문 직접 입력을 선택하세요.';return }
+ const text=$('bodyText').hidden?'':$('bodyText').value.trim();
+ const controls=['go','paste','sample','url','bodyText'];
+ controls.forEach(k=>$(k).disabled=true);$('go').textContent=preview?'불러오는 중…':'분석 중…';$('msg').textContent=preview?'공개 페이지에서 본문을 찾고 있습니다.':'업무와 NCS 후보를 분석하고 있습니다.';$('report').hidden=true;
+ try{
+ if(preview||loadedUrl===null)$('progress').replaceChildren();
+ for(const step of Object.keys(stages))if(preview||['split','ncs','solar','review'].includes(step))progress(step,'대기','wait');
+ const d=await request(preview?'/preview':'/analyze',{url:$('url').value.trim(),text,fromUrl:loadedUrl===$('url').value});
+ if(d.body){loadedUrl=$('url').value;$('bodyText').value=d.body;toggle(true);$('msg').textContent='회사명과 업무가 맞는지 확인하고 불필요한 내용을 지운 뒤 분석하기를 누르세요.';return}
+ if(d.error){if(d.paste)toggle(true);$('msg').textContent=d.error;return}
+ $('msg').textContent='';render(d,false)
+ }catch{$('msg').textContent='로컬 서버 연결을 확인하세요.'}
+ finally{controls.forEach(k=>$(k).disabled=false);updateButton()}
+};
+$('sample').click();
+</script></html>
