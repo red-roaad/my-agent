@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="solar-report">
+<title>리뷰 담당 규칙 변경 예시</title>
+<style>
+:root { --ink: #1f2937; --muted: #667085; --line: #e4e7ec; --soft: #f6f7f9; --accent: #2f5fd0; --accent-soft: #eef3fd; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--soft); color: var(--ink); font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", "Noto Sans KR", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+.page { max-width: 860px; margin: 28px auto; padding: 48px 56px 56px; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+.report-head { padding-bottom: 18px; margin-bottom: 8px; border-bottom: 2px solid var(--ink); }
+.report-head p { margin: 8px 0 0; color: #344054; }
+h1 { margin: 0 0 6px; font-size: 30px; line-height: 1.3; letter-spacing: -0.01em; }
+h2 { margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--line); font-size: 21px; line-height: 1.4; }
+h3 { margin: 26px 0 8px; font-size: 17px; line-height: 1.45; }
+h4, h5, h6 { margin: 20px 0 6px; font-size: 15.5px; color: #344054; }
+p { margin: 10px 0; }
+ul, ol { margin: 10px 0; padding-left: 1.4em; }
+li { margin: 4px 0; }
+li > ul, li > ol { margin: 4px 0; }
+a { color: var(--accent); }
+strong { font-weight: 700; }
+code { padding: 1px 5px; border-radius: 4px; background: var(--soft); font: 0.9em/1.5 ui-monospace, "SF Mono", Menlo, Consolas, monospace; overflow-wrap: anywhere; }
+pre { margin: 14px 0; padding: 14px 16px; border-radius: 8px; background: #111827; color: #f3f4f6; overflow-x: auto; }
+pre code { padding: 0; background: none; color: inherit; font-size: 13.5px; white-space: pre; overflow-wrap: normal; word-break: normal; }
+img { max-width: 100%; height: auto; }
+.table-wrap { margin: 14px 0; overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; line-height: 1.55; }
+th, td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+thead th { background: var(--soft); font-weight: 700; border-bottom: 1px solid #cfd4dc; }
+tbody tr:last-child td { border-bottom: 0; }
+table.dense { font-size: 13.5px; }
+table.dense th, table.dense td { padding: 8px 9px; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.center { text-align: center; }
+.nw { white-space: nowrap; }
+.long { min-width: 16em; }
+td:not(.nw):not(.long) { min-width: 8em; }
+.note { margin: 14px 0; padding: 12px 16px; border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0; background: var(--accent-soft); }
+.note p { margin: 4px 0; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 16px 0; }
+.kpi { padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; background: #fff; min-width: 0; }
+.kpi-label { color: var(--muted); font-size: 13px; }
+.kpi-value { margin-top: 2px; font-size: 23px; font-weight: 700; line-height: 1.35; }
+.kpi-long { font-size: 18px; }
+.kpi-note { margin-top: 2px; color: var(--muted); font-size: 13px; }
+.chart { margin: 18px 0; padding: 14px 16px 10px; border: 1px solid var(--line); border-radius: 10px; }
+.chart figcaption { margin-bottom: 8px; font-size: 14.5px; font-weight: 700; }
+.chart svg { display: block; width: 100%; height: auto; }
+.toc { margin: 16px 0; padding: 12px 18px; border-radius: 8px; background: var(--soft); }
+.toc ul { margin: 0; padding-left: 0; list-style: none; }
+@media (max-width: 640px) {
+  body { font-size: 15px; }
+  .page { margin: 0; padding: 26px 18px 34px; border: 0; border-radius: 0; }
+  h1 { font-size: 24px; }
+  h2 { font-size: 19px; margin-top: 32px; }
+}
+@page { size: A4; margin: 18mm; }
+@media print {
+  body { background: #fff; font-size: 11pt; }
+  .page { max-width: none; margin: 0; padding: 0; border: 0; }
+  h1, h2, h3, h4 { break-after: avoid; }
+  tr, figure, .chart, .kpi, .note, pre, img { break-inside: avoid; }
+  thead { display: table-header-group; }
+  .table-wrap { overflow: visible; }
+  table { font-size: 9.5pt; }
+  .nw { white-space: normal; }
+  .long, td:not(.nw):not(.long) { min-width: 0; }
+  pre { white-space: pre-wrap; border: 1px solid var(--line); background: #fff; color: var(--ink); }
+  pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
+  a { color: inherit; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+<header class="report-head"><h1 id="s1">리뷰 담당 규칙 변경 예시</h1><p>이홍길 님의 JD 분석 자동화 예시에서 리뷰 담당이 내는 반론과 고칠 점 수를, 바꾸기 전 규칙(3개까지)과 바꾼 뒤 규칙(2개까지만)으로 나눠 나란히 비교해요. 예시 입력과 분석 결과는 설명을 위해 만든 가상 자료이고, 실제 공고나 개인 정보는 쓰지 않았어요.</p></header><section><h2 id="s2">예시 입력(가상 JD)</h2><p>한빛커머스 커머스기획 공고의 짧은 발췌예요.</p><div class="table-wrap"><table><thead><tr><th class="nw">항목</th><th class="nw">내용</th></tr></thead><tbody><tr><td class="nw">담당 업무</td><td class="long">커머스 프로모션 기획·운영, 판매 데이터 확인, 상품·마케팅 팀 협업</td></tr><tr><td class="nw">자격 요건</td><td class="long">기획·데이터 관련 경력 3년 이상, 스프레드시트 활용 가능자</td></tr><tr><td class="nw">우대 사항</td><td>이커머스 운영 경험, SQL 사용 가능자</td></tr><tr><td class="nw">학력</td><td class="nw">무관</td></tr><tr><td class="nw">고용 형태</td><td class="nw">정규직</td></tr></tbody></table></div></section><section><h2 id="s3">예시 분석 결과</h2><p>리뷰할 대상으로 쓰는 1페이지 결과예요.</p><div class="table-wrap"><table><thead><tr><th class="nw">구분</th><th class="nw">내용</th></tr></thead><tbody><tr><td class="nw">직무 요약</td><td class="long">커머스 프로모션과 운영을 기획하고 실행하는 일이에요. 판매 데이터를 확인하고 상품·마케팅 팀과 협업해 프로모션을 운영해요.</td></tr><tr><td class="nw">요구 역량</td><td class="long">프로모션 기획·운영, 스프레드시트 활용, 판매 데이터 확인</td></tr><tr><td class="nw">우대 역량</td><td>이커머스 운영 경험, SQL 사용 가능</td></tr><tr><td class="nw">학력·자격</td><td>학력 무관, 별도 자격 요건 없음</td></tr></tbody></table></div></section><section><h2 id="s4">규칙별 검토 결과</h2><p>같은 입력에 같은 분석 결과를 넣고, 규칙만 바꿔서 낸 결과예요.</p><div class="table-wrap"><table><thead><tr><th class="num nw">번호</th><th>바꾸기 전: 반론과 고칠 점은 3개까지</th><th>바꾼 뒤: 반론과 고칠 점은 2개까지만</th></tr></thead><tbody><tr><td class="num nw">1</td><td class="long">고칠 점: 요구·우대 구분에 쓴 근거 문구가 공고에 없어요. &#x27;우대&#x27;로 묶은 항목 옆에 공고 문구를 인용하지 않아 확인이 어려워요.</td><td class="long">고칠 점: 요구·우대 구분에 쓴 근거 문구가 공고에 없어요. &#x27;우대&#x27;로 묶은 항목 옆에 공고 문구를 인용하지 않아 확인이 어려워요.</td></tr><tr><td class="num nw">2</td><td class="long">반론: &#x27;판매 데이터 확인&#x27;을 요구 역량으로 묶었는데, 공고에서는 담당 업무에 나온 활동이에요. 역량으로 보면 실제 요구보다 넓게 해석될 수 있어요.</td><td class="long">반론: &#x27;판매 데이터 확인&#x27;을 요구 역량으로 묶었는데, 공고에서는 담당 업무에 나온 활동이에요. 역량으로 보면 실제 요구보다 넓게 해석될 수 있어요.</td></tr><tr><td class="num nw">3</td><td class="long">고칠 점: 학력·자격 칸에 &#x27;무관&#x27;만 있고 공고 문구를 인용하지 않았어요. 조건이 없다는 점은 맞지만 확인 범위를 보여 주는 인용이 있으면 좋아요.</td><td class="long">내지 않음: 규칙상 2개까지만 내므로 이번 결과에서는 보류해요.</td></tr></tbody></table></div></section><section><h2 id="s5">결과 요약</h2><div class="table-wrap"><table><thead><tr><th class="nw">규칙</th><th class="num nw">낸 항목 수</th><th class="nw">이번 결과</th></tr></thead><tbody><tr><td class="nw">바꾸기 전: 3개까지</td><td class="num nw">3개</td><td class="nw">세 항목 모두 냄</td></tr><tr><td class="nw">바꾼 뒤: 2개까지만</td><td class="num nw">2개</td><td class="nw">1·2번만 냄, 3번은 보류</td></tr></tbody></table></div></section><section><h2 id="s6">무엇이 달라졌나</h2><ul><li>항목이 3개에서 2개로 줄어요. 세 번째 항목은 없어지는 게 아니라 이번 결과에서는 내지 않아요.</li><li>두 규칙 모두 직접 고치지 않는다는 점은 그대로예요. 예시에서도 고칠 점이라고만 적고, 결과 화면을 고친 부분은 없어요.</li><li>1·2번은 근거 인용과 요구 범위 해석에 바로 걸려요. 3번은 표기 보완이라 뒤로 밀렸어요.</li><li>같은 입력과 같은 분석 결과를 썼기 때문에, 눈에 보이는 차이는 규칙에서 나온 거예요.</li></ul><aside class="note"><p>가정: 예시 JD와 분석 결과는 규칙을 보여 주기 위해 만든 가상 자료예요. 실제 검토를 대신하는 자료는 아니에요.</p></aside></section>
+</main>
+<script type="text/markdown" id="report-source">
+<\!-- request: 방금 변경한 규칙이 체감되도록 예시 데이터를 만들어서, 그 담당이 바꾸기 전 규칙과 바꾼 뒤 규칙으로 각각 낸 결과를 나란히 보여 주세요. -->
+
+# 리뷰 담당 규칙 변경 예시
+
+이홍길 님의 JD 분석 자동화 예시에서 리뷰 담당이 내는 반론과 고칠 점 수를, 바꾸기 전 규칙(3개까지)과 바꾼 뒤 규칙(2개까지만)으로 나눠 나란히 비교해요. 예시 입력과 분석 결과는 설명을 위해 만든 가상 자료이고, 실제 공고나 개인 정보는 쓰지 않았어요.
+
+## 예시 입력(가상 JD)
+
+한빛커머스 커머스기획 공고의 짧은 발췌예요.
+
+| 항목 | 내용 |
+|---|---|
+| 담당 업무 | 커머스 프로모션 기획·운영, 판매 데이터 확인, 상품·마케팅 팀 협업 |
+| 자격 요건 | 기획·데이터 관련 경력 3년 이상, 스프레드시트 활용 가능자 |
+| 우대 사항 | 이커머스 운영 경험, SQL 사용 가능자 |
+| 학력 | 무관 |
+| 고용 형태 | 정규직 |
+
+## 예시 분석 결과
+
+리뷰할 대상으로 쓰는 1페이지 결과예요.
+
+| 구분 | 내용 |
+|---|---|
+| 직무 요약 | 커머스 프로모션과 운영을 기획하고 실행하는 일이에요. 판매 데이터를 확인하고 상품·마케팅 팀과 협업해 프로모션을 운영해요. |
+| 요구 역량 | 프로모션 기획·운영, 스프레드시트 활용, 판매 데이터 확인 |
+| 우대 역량 | 이커머스 운영 경험, SQL 사용 가능 |
+| 학력·자격 | 학력 무관, 별도 자격 요건 없음 |
+
+## 규칙별 검토 결과
+
+같은 입력에 같은 분석 결과를 넣고, 규칙만 바꿔서 낸 결과예요.
+
+| 번호 | 바꾸기 전: 반론과 고칠 점은 3개까지 | 바꾼 뒤: 반론과 고칠 점은 2개까지만 |
+|---|---|---|
+| 1 | 고칠 점: 요구·우대 구분에 쓴 근거 문구가 공고에 없어요. '우대'로 묶은 항목 옆에 공고 문구를 인용하지 않아 확인이 어려워요. | 고칠 점: 요구·우대 구분에 쓴 근거 문구가 공고에 없어요. '우대'로 묶은 항목 옆에 공고 문구를 인용하지 않아 확인이 어려워요. |
+| 2 | 반론: '판매 데이터 확인'을 요구 역량으로 묶었는데, 공고에서는 담당 업무에 나온 활동이에요. 역량으로 보면 실제 요구보다 넓게 해석될 수 있어요. | 반론: '판매 데이터 확인'을 요구 역량으로 묶었는데, 공고에서는 담당 업무에 나온 활동이에요. 역량으로 보면 실제 요구보다 넓게 해석될 수 있어요. |
+| 3 | 고칠 점: 학력·자격 칸에 '무관'만 있고 공고 문구를 인용하지 않았어요. 조건이 없다는 점은 맞지만 확인 범위를 보여 주는 인용이 있으면 좋아요. | 내지 않음: 규칙상 2개까지만 내므로 이번 결과에서는 보류해요. |
+
+## 결과 요약
+
+| 규칙 | 낸 항목 수 | 이번 결과 |
+|---|---|---|
+| 바꾸기 전: 3개까지 | 3개 | 세 항목 모두 냄 |
+| 바꾼 뒤: 2개까지만 | 2개 | 1·2번만 냄, 3번은 보류 |
+
+## 무엇이 달라졌나
+
+- 항목이 3개에서 2개로 줄어요. 세 번째 항목은 없어지는 게 아니라 이번 결과에서는 내지 않아요.
+- 두 규칙 모두 직접 고치지 않는다는 점은 그대로예요. 예시에서도 고칠 점이라고만 적고, 결과 화면을 고친 부분은 없어요.
+- 1·2번은 근거 인용과 요구 범위 해석에 바로 걸려요. 3번은 표기 보완이라 뒤로 밀렸어요.
+- 같은 입력과 같은 분석 결과를 썼기 때문에, 눈에 보이는 차이는 규칙에서 나온 거예요.
+
+> 가정: 예시 JD와 분석 결과는 규칙을 보여 주기 위해 만든 가상 자료예요. 실제 검토를 대신하는 자료는 아니에요.</script>
+</body>
+</html>

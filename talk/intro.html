@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JD Lens — 발표 소개</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    background: #0f1115;
+    color: #f3f3f3;
+    font-family: "맑은 고딕", "Apple SD Gothic Neo", sans-serif;
+    font-size: 24px;
+    line-height: 1.5;
+    word-break: keep-all;
+    overflow-wrap: normal;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 40px 48px;
+  }
+  .card {
+    max-width: 1100px;
+    width: 100%;
+    background: #16181d;
+    border: 1px solid #2a2a32;
+    border-radius: 20px;
+    padding: 52px 60px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+  }
+  .eyebrow {
+    display: inline-block;
+    color: #a78bfa;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  h1 {
+    font-size: 64px;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    color: #ffffff;
+    margin-bottom: 12px;
+    font-weight: 800;
+  }
+  .lede {
+    font-size: 28px;
+    color: #b0b0b8;
+    line-height: 1.5;
+    margin-bottom: 40px;
+    max-width: 820px;
+  }
+  .section {
+    margin-bottom: 36px;
+  }
+  .section-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-title .badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background: #a78bfa;
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 24px;
+    font-weight: 700;
+  }
+  .user-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    background: #1c1e24;
+    border: 1px solid #2a2a32;
+    border-radius: 12px;
+    padding: 28px 32px;
+  }
+  .user-label {
+    font-size: 24px;
+    font-weight: 700;
+    color: #a78bfa;
+    margin-bottom: 6px;
+  }
+  .user-name {
+    font-size: 36px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 4px;
+  }
+  .user-role {
+    font-size: 24px;
+    color: #b0b0b8;
+  }
+  .user-desc {
+    font-size: 24px;
+    color: #c8c8d0;
+    line-height: 1.5;
+    margin-top: 12px;
+  }
+  .pain-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .pain-item {
+    background: #1c1e24;
+    border: 1px solid #2a2a32;
+    border-radius: 10px;
+    padding: 18px 22px;
+    font-size: 24px;
+    color: #d0d0d8;
+    line-height: 1.4;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .pain-item .mark {
+    color: #a78bfa;
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+  .metrics {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 24px;
+  }
+  .metrics th, .metrics td {
+    padding: 16px 12px;
+    border-bottom: 1px solid #2a2a32;
+    text-align: left;
+    vertical-align: middle;
+  }
+  .metrics thead th {
+    font-size: 24px;
+    font-weight: 700;
+    color: #88889a;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #a78bfa;
+  }
+  .metrics tbody th {
+    font-weight: 700;
+    color: #e0e0e0;
+    width: 38%;
+  }
+  .metrics td.num {
+    text-align: right;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .metrics .now {
+    color: #ffffff;
+  }
+  .metrics .target {
+    color: #b0b0b8;
+  }
+  .metrics .status {
+    font-weight: 700;
+    text-align: center;
+  }
+  .status-achieved {
+    color: #4ade80;
+  }
+  .status-not-achieved {
+    color: #f87171;
+  }
+  .status-na {
+    color: #a78bfa;
+  }
+  .footnote {
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid #2a2a32;
+    font-size: 24px;
+    color: #78788a;
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <span class="eyebrow">JD Lens · 발표 소개</span>
+  <h1>JD와 내 역량을<br>NCS 역량기준으로 비교</h1>
+  <p class="lede">채용공고(JD)를 NCS 세분류·능력단위로 쪼개 분석하고, 내 역량과 매칭적합도를 알려주는 도구예요. Solar mini 4.5 기반.</p>
+
+  <div class="section">
+    <div class="section-title"><span class="badge">1</span>누가 쓰는지</div>
+    <div class="user-grid">
+      <div>
+        <div class="user-label">사용자</div>
+        <div class="user-name">이홍길</div>
+        <div class="user-role">IT PM · 서비스기획자 취업준비생</div>
+      </div>
+      <div>
+        <div class="user-label">쓰는 방식</div>
+        <div class="user-desc">공고 URL과 내 역량 문서(자소서·이력서·포트폴리오)를 입력하면 JD 분석·NCS 매칭 결과를 확인해요. 실명·연락처 같은 개인 정보는 넣지 않아요.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="badge">2</span>지금 불편한 점</div>
+    <div class="pain-list">
+      <div class="pain-item"><span class="mark">①</span><span>실제 프로필·증거 데이터가 없어요. 지금은 가상 예시(demo-001)로만 검증해요.</span></div>
+      <div class="pain-item"><span class="mark">②</span><span>20~30건 라벨 평가셋과 섀도 운영이 아직 없어요. 수치는 합성 30건 기준이에요.</span></div>
+      <div class="pain-item"><span class="mark">③</span><span>Solar/LLM 연동은 미결정·미구현이에요. API·약관·비용·구조화 출력 확인이 필요해요.</span></div>
+      <div class="pain-item"><span class="mark">④</span><span>실제 JD·페르소나 일반화 검증이 부족해요. 규칙 커버리지와 오통과율은 실제 데이터로 봐야 해요.</span></div>
+      <div class="pain-item"><span class="mark">⑤</span><span>JD 구조화 출력(JSON 사이드카)·오케스트레이터와 기업 Context 수집 도구는 아직이에요.</span></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="badge">3</span>바뀌는 숫자 — 지금 vs 목표</div>
+    <table class="metrics">
+      <thead>
+        <tr>
+          <th scope="col">지표</th>
+          <th scope="col">지금 값</th>
+          <th scope="col">목표</th>
+          <th scope="col">상태</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">URL 본문 파싱 성공률</th>
+          <td class="num now">76.2%</td>
+          <td class="num target">80% 이상</td>
+          <td class="status status-not-achieved">미달성</td>
+        </tr>
+        <tr>
+          <th scope="row">JD 분석 — 필수정보 포함률</th>
+          <td class="num now">91.82%</td>
+          <td class="num target">90% 이상</td>
+          <td class="status status-achieved">달성</td>
+        </tr>
+        <tr>
+          <th scope="row">JD 분석 — 정보 왜곡률</th>
+          <td class="num now">1.44%</td>
+          <td class="num target">3% 이하</td>
+          <td class="status status-achieved">달성</td>
+        </tr>
+        <tr>
+          <th scope="row">NCS 세분류 후보 포함률</th>
+          <td class="num now">78.8%</td>
+          <td class="num target">80% 이상</td>
+          <td class="status status-not-achieved">미달성 (근접)</td>
+        </tr>
+        <tr>
+          <th scope="row">NCS 세분류 적합률 (정확 매칭)</th>
+          <td class="num now">47.28%</td>
+          <td class="num target">아직</td>
+          <td class="status status-na">아직</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="footnote">수치는 topic.html 성공 기준(2026-12-28 독립 평가, 합성 공고 30건, Solar mini 4.5 실제 API 90회 호출) 기준이에요. NCS 세분류 적합률은 topic.html에 목표 값이 없어서 '아직'이에요.</p>
+</div>
+</body>
+</html>

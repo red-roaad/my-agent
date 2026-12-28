@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>요구사항 다시 선택하기</title>
+<style>
+  :root {
+    --ink: #1f2937;
+    --muted: #6b7280;
+    --line: #d1d5db;
+    --brand: #2563eb;
+    --soft: #eff6ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    color: var(--ink);
+    background: #f9fafb;
+    line-height: 1.55;
+  }
+  main { max-width: 780px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.5rem; margin: 0 0 8px; }
+  h2 { font-size: 1.05rem; margin: 0 0 12px; }
+  .lead { color: var(--muted); margin: 0 0 24px; }
+  section {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 18px 14px;
+    margin: 0 0 16px;
+  }
+  .options { display: grid; gap: 8px; }
+  .option {
+    text-align: left;
+    border: 1px solid var(--line);
+    background: #fff;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .option:hover { border-color: #93c5fd; }
+  .option.selected {
+    border-color: var(--brand);
+    background: var(--soft);
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+  }
+  .key { flex: 0 0 auto; font-weight: 700; color: var(--brand); }
+  .desc { color: var(--muted); font-size: 0.9rem; }
+  .badge {
+    font-size: 0.75rem;
+    color: var(--brand);
+    background: #dbeafe;
+    border-radius: 999px;
+    padding: 1px 8px;
+    margin-left: 6px;
+    white-space: nowrap;
+  }
+  .panel {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: 24px;
+  }
+  #summary { white-space: pre-line; margin: 0 0 4px; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  button.action {
+    border: 1px solid var(--brand);
+    background: #fff;
+    color: var(--brand);
+    border-radius: 10px;
+    padding: 8px 14px;
+    font: inherit;
+    cursor: pointer;
+  }
+  button.action.primary { background: var(--brand); color: #fff; }
+  button.action:hover { filter: brightness(0.97); }
+  #status { color: var(--muted); font-size: 0.9rem; min-height: 1.4em; margin: 10px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>요구사항 다시 선택하기</h1>
+  <p class="lead">각 질문에서 원하는 항목을 클릭하세요. 고른 내용은 아래 요약에 바로 나타나고, 마지막에 복사할 수 있어요.</p>
+
+  <section data-q="1">
+    <h2>1. 입력은 어떻게 받을까요?</h2>
+    <div class="options">
+      <button type="button" class="option" data-q="1" data-value="a"
+        data-label="공고 텍스트 1건 + 경험·역량 메모 5~7줄 붙여넣기(가상 자료)"
+        aria-pressed="false">
+        <span class="key">a</span><span>공고 텍스트 1건과 경험·역량 메모 5~7줄을 붙여넣기<span class="badge">추천</span><span class="desc"><br>실제 개인 정보는 쓰지 않고, 가상의 '한빛커머스' 공고로 두며 파일 업로드·자동 수집은 빼요.</span></span>
+      </button>
+      <button type="button" class="option" data-q="1" data-value="b"
+        data-label="공고 텍스트 1건 + 고정 프로필"
+        aria-pressed="false">
+        <span class="key">b</span><span>공고 텍스트 1건만 넣고, 내 경험은 미리 정한 고정 프로필로 사용</span>
+      </button>
+      <button type="button" class="option" data-q="1" data-value="c"
+        data-label="파일 업로드"
+        aria-pressed="false">
+        <span class="key">c</span><span>파일 업로드로 받기<span class="desc"> 이번 범위에서는 빼는 쪽이에요.</span></span>
+      </button>
+    </div>
+  </section>
+
+  <section data-q="2">
+    <h2>2. 결과 화면은 몇 페이지이고 어떤 순서일까요?</h2>
+    <div class="options">
+      <button type="button" class="option" data-q="2" data-value="a"
+        data-label="2페이지 — 1페이지 요약·대조 표, 2페이지 보완 점 3개"
+        aria-pressed="false">
+        <span class="key">a</span><span>2페이지 — 1페이지 요약·대조 표, 2페이지 보완 점 3개<span class="badge">추천</span></span>
+      </button>
+      <button type="button" class="option" data-q="2" data-value="b"
+        data-label="1페이지 한 화면"
+        aria-pressed="false">
+        <span class="key">b</span><span>1페이지 한 화면에 요약·표·보완 점 3개</span>
+      </button>
+      <button type="button" class="option" data-q="2" data-value="c"
+        data-label="3페이지 이상 — 요약, 상세 표, 보완 계획"
+        aria-pressed="false">
+        <span class="key">c</span><span>3페이지 이상 — 요약, 상세 표, 보완 계획</span>
+      </button>
+    </div>
+  </section>
+
+  <section data-q="3">
+    <h2>3. 도구와 개인정보 범위는 어디까지 허용할까요?</h2>
+    <div class="options">
+      <button type="button" class="option" data-q="3" data-value="a"
+        data-label="무료 웹 채팅 붙여넣기, 개인 정보 미포함, 외부 저장 없음"
+        aria-pressed="false">
+        <span class="key">a</span><span>무료 웹 채팅에 붙여넣기, 개인 정보 미포함, 외부 저장 없음<span class="badge">추천</span></span>
+      </button>
+      <button type="button" class="option" data-q="3" data-value="b"
+        data-label="내 컴퓨터 프로그램 설치"
+        aria-pressed="false">
+        <span class="key">b</span><span>내 컴퓨터에 프로그램을 설치해 처리</span>
+      </button>
+      <button type="button" class="option" data-q="3" data-value="c"
+        data-label="유료 API 사용"
+        aria-pressed="false">
+        <span class="key">c</span><span>유료 API 사용</span>
+      </button>
+    </div>
+  </section>
+
+  <section data-q="4">
+    <h2>4. 무엇을 보고 성공이라고 볼까요?</h2>
+    <div class="options">
+      <button type="button" class="option" data-q="4" data-value="a"
+        data-label="60분→20분 이하 + 보완 점 3개 중 2개 이상 실제 준비 활용"
+        aria-pressed="false">
+        <span class="key">a</span><span>60분에서 20분 이하로 줄이고, 보완 점 3개 중 2개 이상을 실제 준비에 활용<span class="badge">추천</span></span>
+      </button>
+      <button type="button" class="option" data-q="4" data-value="b"
+        data-label="시간 절감만 (20분 이하)"
+        aria-pressed="false">
+        <span class="key">b</span><span>시간 절감만 (20분 이하)</span>
+      </button>
+      <button type="button" class="option" data-q="4" data-value="c"
+        data-label="결과 유용성만 (보완 점 2개 이상 활용)"
+        aria-pressed="false">
+        <span class="key">c</span><span>결과 유용성만 (보완 점 2개 이상 활용)</span>
+      </button>
+    </div>
+  </section>
+
+  <section data-q="5">
+    <h2>5. 이번 자동화에서 제외할 것은 무엇일까요?</h2>
+    <div class="options">
+      <button type="button" class="option" data-q="5" data-value="a"
+        data-label="자동 수집·자동 작성·지원·비교 제외, 학력·자격은 참고만"
+        aria-pressed="false">
+        <span class="key">a</span><span>자동 수집·자동 작성·지원·비교 제외, 학력·자격은 참고만<span class="badge">추천</span></span>
+      </button>
+      <button type="button" class="option" data-q="5" data-value="b"
+        data-label="자동 수집만 제외, 나머지 포함"
+        aria-pressed="false">
+        <span class="key">b</span><span>자동 수집만 제외하고 나머지는 포함</span>
+      </button>
+      <button type="button" class="option" data-q="5" data-value="c"
+        data-label="제외 없이 필요한 기능만 추가"
+        aria-pressed="false">
+        <span class="key">c</span><span>제외 없이 필요한 기능만 추가</span>
+      </button>
+    </div>
+  </section>
+
+  <div class="panel">
+    <h2>선택 요약</h2>
+    <p id="summary">아직 선택한 항목이 없어요.</p>
+    <div class="actions">
+      <button type="button" class="action primary" id="copy">선택 내용 복사</button>
+      <button type="button" class="action" id="reset">추천대로 다시 선택</button>
+    </div>
+    <p id="status" role="status"></p>
+  </div>
+</main>
+
+<script>
+  const questions = ["1", "2", "3", "4", "5"];
+  const summaryEl = document.getElementById("summary");
+  const statusEl = document.getElementById("status");
+
+  function selectedButton(q) {
+    return document.querySelector('[data-q="' + q + '"].option.selected');
+  }
+
+  function updateSummary() {
+    const lines = [];
+    questions.forEach((q) => {
+      const btn = selectedButton(q);
+      lines.push(q + ". " + (btn ? btn.dataset.label : "아직 선택하지 않음"));
+    });
+    summaryEl.textContent = lines.join("\n");
+  }
+
+  document.querySelectorAll(".option").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const q = btn.dataset.q;
+      document.querySelectorAll('[data-q="' + q + '"] .option').forEach((other) => {
+        const on = other === btn;
+        other.classList.toggle("selected", on);
+        other.setAttribute("aria-pressed", String(on));
+      });
+      statusEl.textContent = "";
+      updateSummary();
+    });
+  });
+
+  function codes() {
+    return questions.map((q) => {
+      const btn = selectedButton(q);
+      return btn ? q + "-" + btn.dataset.value : q + "-?";
+    }).join(", ");
+  }
+
+  document.getElementById("copy").addEventListener("click", async () => {
+    const text = summaryEl.textContent + "\n\n코드: " + codes();
+    try {
+      await navigator.clipboard.writeText(text);
+      statusEl.textContent = "선택 내용을 복사했어요. 이 대화에 붙여 넣어 주세요.";
+    } catch (err) {
+      statusEl.textContent = "복사가 안 되면 요약을 직접 선택해 복사해 주세요.";
+    }
+  });
+
+  document.getElementById("reset").addEventListener("click", () => {
+    questions.forEach((q) => {
+      const btn = document.querySelector('[data-q="' + q + '"][data-value="a"].option');
+      if (btn) btn.click();
+    });
+    statusEl.textContent = "추천 항목(a)으로 다시 선택했어요.";
+  });
+
+  updateSummary();
+</script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JD Lens — 로드맵</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    background: #0f1115;
+    color: #f3f3f3;
+    font-family: "맑은 고딕", "Apple SD Gothic Neo", sans-serif;
+    font-size: 24px;
+    line-height: 1.5;
+    word-break: keep-all;
+    overflow-wrap: normal;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 32px 36px;
+  }
+  .roadmap {
+    max-width: 1200px;
+    width: 100%;
+    background: #16181d;
+    border: 1px solid #2a2a32;
+    border-radius: 20px;
+    padding: 44px 48px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+  }
+  .title-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 36px;
+  }
+  .title-row .badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background: #a78bfa;
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 28px;
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+  h1 {
+    font-size: 44px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+    font-weight: 800;
+  }
+  .subtitle {
+    font-size: 24px;
+    color: #88889a;
+    margin-top: 6px;
+  }
+  .timeline-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 28px;
+  }
+  .timeline-dot-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    position: relative;
+  }
+  .timeline-dot-row::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 80px;
+    right: 80px;
+    height: 3px;
+    background: #2a2a32;
+    transform: translateY(-50%);
+    z-index: 0;
+  }
+  .dot {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    position: relative;
+    z-index: 1;
+    flex-shrink: 0;
+  }
+  .dot.week { background: #a78bfa; }
+  .dot.month { background: #4ade80; }
+  .dot.quarter { background: #f59e0b; }
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+  }
+  .card {
+    background: #1c1e24;
+    border: 1px solid #2a2a32;
+    border-radius: 14px;
+    padding: 28px 28px 24px;
+  }
+  .card-label {
+    font-size: 24px;
+    font-weight: 700;
+    color: #a78bfa;
+    margin-bottom: 6px;
+  }
+  .card-period {
+    font-size: 24px;
+    color: #b0b0b8;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #2a2a32;
+  }
+  .card-do {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 14px;
+    line-height: 1.45;
+  }
+  .card-change {
+    background: #111116;
+    border-left: 4px solid #a78bfa;
+    border-radius: 0 8px 8px 0;
+    padding: 16px 18px;
+    font-size: 24px;
+    color: #c8c8d0;
+    line-height: 1.5;
+  }
+  .card-change .change-label {
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+    color: #a78bfa;
+    margin-bottom: 6px;
+  }
+  .footnote {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid #2a2a32;
+    font-size: 24px;
+    color: #78788a;
+    line-height: 1.5;
+  }
+  .footnote strong {
+    color: #b0b0b8;
+  }
+</style>
+</head>
+<body>
+<div class="roadmap">
+  <div class="title-row">
+    <div class="badge">R</div>
+    <div>
+      <h1>앞으로 3개월 로드맵</h1>
+      <div class="subtitle">일주일 뒤 · 한 달 뒤 · 세 달 뒤</div>
+    </div>
+  </div>
+
+  <div class="cards">
+    <!-- 일주일 뒤 -->
+    <div class="card">
+      <div class="card-label">① 일주일 뒤</div>
+      <div class="card-period">가장 시급한 오류부터</div>
+      <div class="card-do">정보 왜곡 최다 원인 고치기 — 원문에 적힌 협업 대상(함께 일하는 팀·조직)을 앱의 소속 팀으로 잘못 표시하는 오류를 규칙 보완으로 잡기</div>
+      <div class="card-change">
+        <span class="change-label">그때 달라지는 점</span>
+        정보 왜곡률(지금 1.44%)이 내려가고, 소속 조직 오표시가 줄어요. 줄어든 왜곡 수치는 topic.html에 아직 없어서 '아직'이에요.
+      </div>
+    </div>
+
+    <!-- 한 달 뒤 -->
+    <div class="card">
+      <div class="card-label">② 한 달 뒤</div>
+      <div class="card-period">합성 벗어나 실제 데이터로</div>
+      <div class="card-do">20~30건 라벨 평가셋 준비 + 실제 JD·페르소나로 규칙 커버리지와 오통과율 확인 시작</div>
+      <div class="card-change">
+        <span class="change-label">그때 달라지는 점</span>
+        합성 30건 말고 실제·라벨 데이터로 적합률(지금 47.28%) 근거를 처음 확보해요. 확인되는 커버리지·오통과율 수치는 topic.html에 아직 없어서 '아직'이에요.
+      </div>
+    </div>
+
+    <!-- 세 달 뒤 -->
+    <div class="card">
+      <div class="card-label">③ 세 달 뒤</div>
+      <div class="card-period">LLM 연동 + 구조화 출력</div>
+      <div class="card-do">Solar 정식 LLM 연동 + JD 구조화 출력(JSON 사이드카)·오케스트레이터·기업 Context 수집 도구 도입</div>
+      <div class="card-change">
+        <span class="change-label">그때 달라지는 점</span>
+        LLM이 매핑·근거 후보를 만들고 점수/게이트는 코드가 계산하는 하이브리드 방식으로 바뀌어요. NCS 적합률(지금 47.28%) 개선 여지를 확보해요. 세 달 뒤 목표 fit 점수는 topic.html에 없어서 '아직'이에요.
+      </div>
+    </div>
+  </div>
+
+  <p class="footnote"><strong>근거:</strong> topic.html 성공 기준(정보 왜곡률 1.44%, NCS 적합률 47.28%) · index.html panel-04 막힌 것(협업 대상→소속 팀 오표시, 라벨 평가셋 없음, Solar/LLM 미연동, 구조화 출력 없음). 각 시점에 '아직'으로 둔 수치는 topic.html·index.html에 없는 값이에요.</p>
+</div>
+</body>
+</html>
