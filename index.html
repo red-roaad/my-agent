@@ -448,30 +448,28 @@
         <h2><span class="sec-num">03</span>로드맵</h2>
         <div class="timeline">
           <svg viewBox="0 0 960 120" role="img" aria-labelledby="timeline-title timeline-desc">
-            <title id="timeline-title">Day 1부터 Day 5~6까지의 상태</title>
-            <desc id="timeline-desc">Day 1~4는 완료, Day 5~6은 예정이에요.</desc>
+            <title id="timeline-title">Phase 1부터 Phase 4까지의 상태</title>
+            <desc id="timeline-desc">Phase 1~3은 완료, Phase 4는 진행 중이에요.</desc>
             <line x1="40" y1="62" x2="920" y2="62" stroke="#d8d8d8" stroke-width="1"></line>
             <circle cx="80" cy="62" r="9" fill="#2f5d8a"></circle>
-            <circle cx="220" cy="62" r="9" fill="#2f5d8a"></circle>
-            <circle cx="360" cy="62" r="9" fill="#2f5d8a"></circle>
-            <circle cx="660" cy="62" r="9" fill="#2f5d8a"></circle>
-            <circle cx="800" cy="62" r="9" fill="#ffffff" stroke="#9a9a9a" stroke-width="1"></circle>
+            <circle cx="300" cy="62" r="9" fill="#2f5d8a"></circle>
+            <circle cx="540" cy="62" r="9" fill="#2f5d8a"></circle>
+            <circle cx="780" cy="62" r="9" fill="#b7791f"></circle>
             <g fill="#1a1a1a" font-size="12" text-anchor="middle" font-family="'맑은 고딕', 'Apple SD Gothic Neo', sans-serif">
-              <text x="80" y="102">Day 1</text>
-              <text x="220" y="102">Day 2</text>
-              <text x="360" y="102">Day 3</text>
-              <text x="660" y="102">Day 4</text>
-              <text x="800" y="102">Day 5~6</text>
+              <text x="80" y="102">Phase 1</text>
+              <text x="300" y="102">Phase 2</text>
+              <text x="540" y="102">Phase 3</text>
+              <text x="780" y="102">Phase 4</text>
             </g>
           </svg>
           <p class="timeline-legend">
-            <span><i class="dot done"></i>완료 4</span>
-            <span><i class="dot planned"></i>예정 2</span>
+            <span><i class="dot done"></i>완료 3</span>
+            <span><i class="dot active"></i>진행 중 1</span>
           </p>
         </div>
         <div class="table-wrap">
           <table>
-            <caption class="sr-only">Day 1부터 Day 5~6까지의 목표와 확인할 것, 상태</caption>
+            <caption class="sr-only">Phase 1부터 Phase 4까지의 목표와 확인할 것, 상태</caption>
             <thead>
               <tr>
                 <th scope="col">목표</th>
@@ -481,34 +479,29 @@
             </thead>
             <tbody>
               <tr>
-                <th scope="row">Day 1 · 입력/수집/추출 기초</th>
-                <td>task1-4 결과/백로그</td>
+                <th scope="row">Phase 1 · 공고 URL 수집·본문 파싱 엔진</th>
+                <td>HTML 파싱 + Playwright JS 렌더링 + Tesseract.js OCR, body.txt 76.2%</td>
                 <td><span class="status status-done">완료</span></td>
               </tr>
               <tr>
-                <th scope="row">Day 2 · 주제/에이전트 팀/문서</th>
-                <td>agents-plan/문서 정리</td>
+                <th scope="row">Phase 2 · NCS 기준표 로컬 데이터</th>
+                <td>세분류 1,096개·능력단위 13,304개, reference/ncs/, ncs-units.mjs</td>
                 <td><span class="status status-done">완료</span></td>
               </tr>
               <tr>
-                <th scope="row">Day 3 · 검수 단위/리뷰/문서</th>
-                <td>2026-12-23, 69.4/100 리뷰</td>
+                <th scope="row">Phase 3 · JD 분석 → NCS 매핑 파이프라인</th>
+                <td>Solar mini 4.5 연동, run.mjs/web-analysis.mjs, 합성 30건 전체 분석(roadmap-results.json)</td>
                 <td><span class="status status-done">완료</span></td>
               </tr>
               <tr>
-                <th scope="row">Day 4 · 계산 검증/평가셋/LLM 연동/실제 프로필</th>
-                <td>19/19 통과, 샘플 70.96 / 레코드 4건·버전 교체 확인</td>
-                <td><span class="status status-done">완료</span></td>
-              </tr>
-              <tr>
-                <th scope="row">Day 5~6 · GitHub/발표 준비/발표</th>
-                <td>-</td>
-                <td><span class="status status-planned">예정</span></td>
+                <th scope="row">Phase 4 · 평가·정량·발표 정리</th>
+                <td>12건 CLI 벤치마크 2조건, presentation.md, GitHub 업로드(Pages 준비 중)</td>
+                <td><span class="status status-active">진행 중</span></td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p class="note">완료 4 · 예정 2. 확인할 것은 파일에 없어 '아직'이에요. Day 4의 점수/매핑 재설계와 19/19 테스트는 완료했고, 경계 테스트도 추가했어요. 모의 5케이스 전체 검증과 평가셋/LLM 연동/실제 프로필은 다음 단계예요.</p>
+        <p class="note">완료 3 · 진행 중 1. Phase 1~3은 app/jd-rapid-demo 기준으로 완료했어요. Phase 1은 body.txt 실측 76.2%(목표 80% 이상), Phase 3은 roadmap-results.json 30건 전체 분석(2026-12-28)과 Solar mini 4.5 실제 API 90회 호출로 완료했어요. Phase 4는 12건 CLI 벤치마크 2조건과 발표 자료 정리, GitHub 업로드까지 진행 중이에요.</p>
       </section>
 
       <section class="panel" id="panel-4" role="tabpanel" aria-labelledby="tab-4" tabindex="0" hidden>
