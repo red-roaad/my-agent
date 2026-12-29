@@ -127,6 +127,117 @@
     font-weight: 800;
     flex-shrink: 0;
   }
+  .subsection {
+    margin-bottom: 20px;
+  }
+  .subsection:last-child {
+    margin-bottom: 0;
+  }
+  .subsection-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #a78bfa;
+    margin-bottom: 10px;
+    letter-spacing: 0.04em;
+  }
+  .problem-text {
+    font-size: 24px;
+    color: #c8c8d0;
+    line-height: 1.6;
+    margin: 0 0 10px 0;
+  }
+  .problem-text:last-child {
+    margin-bottom: 0;
+  }
+  .problem-text strong {
+    color: #ffffff;
+    font-weight: 700;
+  }
+  .problem-block {
+    margin: 0;
+  }
+  .goal-text-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .goal-text-item {
+    background: #1c1e24;
+    border: 1px solid #2a2a32;
+    border-radius: 10px;
+    padding: 16px 22px;
+    font-size: 24px;
+    color: #d0d0d8;
+    line-height: 1.5;
+  }
+  .goal-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .goal-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #1c1e24;
+    border: 1px solid #2a2a32;
+    border-radius: 10px;
+    padding: 14px 20px;
+    font-size: 24px;
+    color: #d0d0d8;
+    line-height: 1.4;
+  }
+  .goal-item span:first-child {
+    font-weight: 700;
+    color: #e0e0e0;
+    flex-shrink: 0;
+  }
+  .goal-arrow {
+    color: #a78bfa;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .goal-target {
+    color: #ffffff;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .goal-now {
+    color: #78788a;
+    font-size: 22px;
+    margin-left: auto;
+  }
+  .scope-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .scope-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: #1c1e24;
+    border: 1px solid #2a2a32;
+    border-radius: 10px;
+    padding: 14px 20px;
+    font-size: 24px;
+    color: #d0d0d8;
+    line-height: 1.4;
+  }
+  .scope-item span:first-child {
+    font-weight: 700;
+    flex-shrink: 0;
+    padding-top: 2px;
+  }
+  .scope-in span:first-child {
+    color: #4ade80;
+  }
+  .scope-pending span:first-child {
+    color: #fbbf24;
+  }
+  .scope-out span:first-child {
+    color: #f87171;
+  }
   .metrics {
     width: 100%;
     border-collapse: collapse;
@@ -184,6 +295,76 @@
     color: #78788a;
     line-height: 1.5;
   }
+  .methodology {
+    margin-top: 32px;
+    padding: 28px 32px;
+    background: #1c1e24;
+    border: 1px solid #2a2a32;
+    border-radius: 14px;
+  }
+  .methodology-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #a78bfa;
+    margin-bottom: 18px;
+    letter-spacing: 0.02em;
+  }
+  .method-row {
+    margin-bottom: 18px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #2a2a32;
+  }
+  .method-row:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+  .method-label {
+    font-size: 22px;
+    font-weight: 700;
+    color: #78788a;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 6px;
+  }
+  .method-text {
+    font-size: 24px;
+    color: #c8c8d0;
+    line-height: 1.5;
+    margin: 0;
+  }
+  .method-text strong {
+    color: #ffffff;
+    font-weight: 700;
+  }
+  .method-metrics {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .method-metric {
+    padding: 14px 18px;
+    background: #16181d;
+    border: 1px solid #2a2a32;
+    border-radius: 10px;
+  }
+  .method-metric-name {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 6px;
+  }
+  .method-metric-name .method-metric-value {
+    color: #a78bfa;
+    margin-left: 8px;
+    font-variant-numeric: tabular-nums;
+  }
+  .method-metric-desc {
+    font-size: 22px;
+    color: #b0b0b8;
+    line-height: 1.5;
+    margin: 0;
+  }
 </style>
 </head>
 <body>
@@ -208,13 +389,33 @@
   </div>
 
   <div class="section">
-    <div class="section-title"><span class="badge">2</span>지금 불편한 점</div>
-    <div class="pain-list">
-      <div class="pain-item"><span class="mark">①</span><span>실제 프로필·증거 데이터가 없어요. 지금은 가상 예시(demo-001)로만 검증해요.</span></div>
-      <div class="pain-item"><span class="mark">②</span><span>20~30건 라벨 평가셋과 섀도 운영이 아직 없어요. 수치는 합성 30건 기준이에요.</span></div>
-      <div class="pain-item"><span class="mark">③</span><span>Solar/LLM 연동은 미결정·미구현이에요. API·약관·비용·구조화 출력 확인이 필요해요.</span></div>
-      <div class="pain-item"><span class="mark">④</span><span>실제 JD·페르소나 일반화 검증이 부족해요. 규칙 커버리지와 오통과율은 실제 데이터로 봐야 해요.</span></div>
-      <div class="pain-item"><span class="mark">⑤</span><span>JD 구조화 출력(JSON 사이드카)·오케스트레이터와 기업 Context 수집 도구는 아직이에요.</span></div>
+    <div class="section-title"><span class="badge">2</span>문제 정의 · 목표 · 구현 범위</div>
+
+    <div class="subsection">
+      <div class="subsection-title">문제 정의 — 이 서비스를 왜 만드는가</div>
+      <div class="problem-block">
+        <p class="problem-text">취업 시장에서 채용공고(JD)는 늘 보이지만, 그 안의 요구사항을 <strong>내 역량과 한눈에 비교해 주는 도구</strong>는 많지 않아요.</p>
+        <p class="problem-text">JD는 회사마다 표현이 다르고, NCS 역량 기준으로 정리된 것도 아니에요. 그래서 지원자는 공고마다 자기 경험과 <strong>일일이 대응</strong>시켜야 해요.</p>
+        <p class="problem-text">이 서비스는 채용공고를 <strong>NCS 세분류·능력단위로 구조화</strong>하고, 내 역량 문서(자소서·이력서·포트폴리오)와 자동으로 매칭해 <strong>적합도</strong>를 보여줘요. 지원 결정을 감이 아니라 <strong>근거</strong>로 할 수 있게 하려고 만들었어요.</p>
+      </div>
+    </div>
+
+    <div class="subsection">
+      <div class="subsection-title">목표</div>
+      <div class="goal-text-list">
+        <div class="goal-text-item">JD를 NCS 세분류와 능력단위로 읽어내어, 공고마다 무엇을 요구하는지 구조적으로 파악할 수 있게 한다.</div>
+        <div class="goal-text-item">내 역량 문서를 넣으면, JD와의 매칭 결과와 적합도를 자동으로 보여줘서 자기소개서·포트폴리오의 어느 부분이 강점인지 스스로 확인하게 한다.</div>
+        <div class="goal-text-item">실제 공고와 실제 프로필 데이터로 검증해, 합성 예시에만 의존하지 않는 신뢰도 있는 결과를 낸다.</div>
+      </div>
+    </div>
+
+    <div class="subsection">
+      <div class="subsection-title">구현 범위 — 목표 안에서 지금까지 구현한 것</div>
+      <div class="scope-list">
+        <div class="scope-item scope-in"><span>구현 완료</span>공고 URL에서 본문을 가져와 파싱하고, JD의 핵심 정보를 추출해 NCS 세분류·능력단위 후보로 분해하는 파이프라인. 내 역량 문서와 매칭해 적합도를 산출하는 흐름까지 연결되어 있다.</div>
+        <div class="scope-item scope-pending"><span>진행 중 / 결정 필요</span>Solar/LLM 연동 — API·약관·비용·구조화 출력 방식을 확인한 뒤 연동 여부와 범위를 정한다.</div>
+        <div class="scope-item scope-out"><span>아직 미구현</span>실제 프로필·증거 데이터 기반 검증, 20~30건 라벨 평가셋과 섀도 운영, JSON 사이드카 출력·오케스트레이터·기업 Context 수집 도구, 실제 JD·페르소나 일반화 검증.</div>
+      </div>
     </div>
   </div>
 
@@ -264,7 +465,53 @@
     </table>
   </div>
 
-  <p class="footnote">수치는 topic.html 성공 기준(2026-12-28 독립 평가, 합성 공고 30건, Solar mini 4.5 실제 API 90회 호출) 기준이에요. NCS 세분류 적합률은 topic.html에 목표 값이 없어서 '아직'이에요.</p>
+  <div class="methodology">
+    <div class="methodology-title">숫자를 이렇게 뽑았어요</div>
+
+    <div class="method-row">
+      <div class="method-label">평가 설계</div>
+      <div class="method-text">
+        2026-12-28 독립 평가 기준이에요. 합성 공고 <strong>30건</strong>을 대상으로, Solar mini 4.5 실제 API를 <strong>90회</strong> 호출해 결과를 냈어요. 각 지표는 공고별 결과를 모은 뒤 전체 건수로 나누어 계산했어요.
+      </div>
+    </div>
+
+    <div class="method-metrics">
+      <div class="method-metric">
+        <div class="method-metric-name">URL 본문 파싱 성공률 <span class="method-metric-value">76.2%</span></div>
+        <div class="method-metric-desc">
+          30건 중 본문 텍스트가 정상적으로 추출돼 후속 분석으로 넘어갈 수 있었던 공고 수를 나눈 값이에요. 추출 실패·공백·의미 없는 텍스트만 나온 경우는 실패로 쳤어요.
+        </div>
+      </div>
+
+      <div class="method-metric">
+        <div class="method-metric-name">JD 분석 — 필수정보 포함률 <span class="method-metric-value">91.82%</span></div>
+        <div class="method-metric-desc">
+          채용공고에서 일반적으로 빠지지 않아야 하는 핵심 정보(직무명·자격요건·담당업무·근무조건 등)를 정의해 두고, 파싱 결과가 그 정보를 얼마나 담고 있는지 확인했어요. 포함된 항목 수 ÷ 정의된 필수 항목 수 기준이에요.
+        </div>
+      </div>
+
+      <div class="method-metric">
+        <div class="method-metric-name">JD 분석 — 정보 왜곡률 <span class="method-metric-value">1.44%</span></div>
+        <div class="method-metric-desc">
+          공고 원문에 있는 정보가 분석 결과에서 빠지거나, 반대로 원문에는 없는 내용이 덧붙여진 경우를 왜곡으로 봤어요. 왜곡된 정보 수 ÷ 전체 추출 정보 수 기준이에요.
+        </div>
+      </div>
+
+      <div class="method-metric">
+        <div class="method-metric-name">NCS 세분류 후보 포함률 <span class="method-metric-value">78.8%</span></div>
+        <div class="method-metric-desc">
+          각 공고의 직무 내용과 의미상 가까운 NCS 세분류를 사람이 미리 라벨링해 두고, 분석 결과가 그 라벨을 후보 안에 포함했는지 확인했어요. 포함된 공고 수 ÷ 전체 30건 기준이에요.
+        </div>
+      </div>
+
+      <div class="method-metric">
+        <div class="method-metric-name">NCS 세분류 적합률 (정확 매칭) <span class="method-metric-value">47.28%</span></div>
+        <div class="method-metric-desc">
+          분석 결과의 최우선 추천 세분류가 사람이 라벨링한 정답 세분류와 정확히 일치한 비율이에요. 정답 라벨이 없는 공고는 집계에서 제외했어요. topic.html에 목표 값이 정의되지 않아 아직은 기준치 없이 당기 폭만 보고 있어요.
+        </div>
+      </div>
+    </div>
+  </div>
 </div>
 </body>
 </html>
