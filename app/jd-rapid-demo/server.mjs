@@ -10,7 +10,7 @@ const pages={'/':['index.html','text/html'],'/example':['example.json','applicat
 let busy=false,posterCache;
 import {extract,publicUrl} from './public-jd.mjs';
 import {rendered} from './render-jd.mjs';
-import {localDutyStatus,mergePreviewLines,previewDecision} from './preview-duty.mjs';
+import {cleanOcrText,localDutyStatus,mergePreviewLines,previewDecision} from './preview-duty.mjs';
 createServer(async(req,res)=>{
  const stream=req.headers.accept==='application/x-ndjson';
  const emit=(step,message)=>{if(stream)res.write(JSON.stringify({step,message})+'\n')};
@@ -88,7 +88,7 @@ createServer(async(req,res)=>{
      let ocrText='';
      if(decision.status==='insufficient'){
        emit('ocr','상세 공고 이미지 확인 중');
-       try{ocrText=await rendered(source,emit,initial,{ocr:true})}
+       try{ocrText=cleanOcrText(await rendered(source,emit,initial,{ocr:true}))}
        catch(e){emit('ocr',e.code==='ERR_MODULE_NOT_FOUND'?'선택 패키지 설치 필요':'이미지 인식 중단')}
        if(!ocrText)emit('ocr','추가로 인식된 본문 없음');
      }else emit('ocr','자동 인식 건너뜀');

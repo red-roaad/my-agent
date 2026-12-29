@@ -62,5 +62,48 @@ assert.deepEqual(unitShortlist('상품 판매전략 수립',[
  {id:'unrelated',name:'위생 검사'},{id:'related',name:'상품 판매전략 수립'}
 ]),['related']);
 const restricted={...codeTasks[0],unitIds:[]};
-assert.equal(mappingResponseFormat([restricted],groups).json_schema.schema.$defs.block1.maxItems,0);
+assert.equal(mappingResponseFormat([restricted],groups).json_schema.schema.$defs.block1.properties.ids.maxItems,0);
 assert.equal(resolveUnitCodes({byBlock:{B1:[prediction.id]}},[restricted],groups,[])[0].mappings.length,0);
+const inlinePosting=sourceRows([
+ '[코스닥기업] AX 프로젝트 담당자',
+ '모집분야 프로젝트지원 📋 주요업무 ㆍAI 솔루션 PoC 기획 및 수행 ㆍAI 솔루션 신규 기능 테스트(QA) 및 이슈 대응 ㆍAI 프로젝트 지원 📋 자격요건 • 경력 3년 이상'
+].join('\n'));
+assert.deepEqual(mappingDuties(inlinePosting.cells,['1.1'],{singleRole:true}).map(d=>[d.key,d.quote]),[
+ ['2.1','ㆍAI 솔루션 PoC 기획 및 수행'],
+ ['2.1','ㆍAI 솔루션 신규 기능 테스트(QA) 및 이슈 대응'],
+ ['2.1','ㆍAI 프로젝트 지원']
+]);
+const {groundedSkills}=await import('./web-analysis.mjs');
+const skillsSource=sourceRows('자격요건 · 생성형 AI 관련 지식 보유자\n우대사항 · Text to SQL 업무 경험').cells;
+assert.deepEqual(groundedSkills([
+ {name:'생성형 AI 지식',source:'[1.1]',evidence:'생성형 AI 관련 지식 보유자'},
+ {name:'생성형 AI 지식',source:'1.1',evidence:'생성형 AI 관련 지식 보유자'},
+ {name:'SQL 인증',source:'2.1',evidence:'SQL 인증 자격증'}
+],skillsSource),[{name:'생성형 AI 지식',sourceId:'1.1',evidence:'생성형 AI 관련 지식 보유자'}]);
+const sameLine=sourceRows('📋 자격요건 • 생성형 AI 관련 지식 보유자 📋 우대사항 ㆍText to SQL 업무 경험').cells;
+const requiredClaim={name:'생성형 AI 지식',source:'1.1',evidence:'생성형 AI 관련 지식 보유자'};
+const preferredClaim={name:'Text to SQL',source:'1.1',evidence:'Text to SQL 업무 경험'};
+assert.deepEqual(groundedSkills([requiredClaim,preferredClaim],sameLine,'required').map(s=>s.name),['생성형 AI 지식']);
+assert.deepEqual(groundedSkills([requiredClaim,preferredClaim],sameLine,'preferred').map(s=>s.name),['Text to SQL']);
+const offset=sourceRows('공고 제목\n📋 자격요건 • 생성형 AI 관련 지식 보유자 📋 우대사항 ㆍText to SQL 업무 경험').cells;
+assert.equal(groundedSkills([requiredClaim],offset,'required')[0].sourceId,'2.1');
+const ambiguous=sourceRows('공고 제목\n자격요건: 생성형 AI 관련 지식 보유자\n우대사항: 생성형 AI 관련 지식 보유자').cells;
+assert.deepEqual(groundedSkills([requiredClaim],ambiguous,'required'),[]);
+
+const reasonTask={...codeTasks[0],unitIds:[prediction.id]};
+const {mappings:reasonMappings,unmatched:reason}=resolveUnitCodes({byBlock:{B1:{
+ ids:[],unmatchedReason:'원문에는 품질 검사만 있으며 모델 학습은 언급되지 않습니다.'
+}}},[reasonTask],groups,[])[0];
+assert.deepEqual(reasonMappings,[]);
+assert.equal(reason,'원문에는 품질 검사만 있으며 모델 학습은 언급되지 않습니다.');
+assert.deepEqual(mappingResponseFormat([reasonTask],groups).json_schema.schema.$defs.block1.required,['ids','unmatchedReason']);
+assert.match(resolveUnitCodes({byBlock:{B1:{ids:[],unmatchedReason:''}}},[restricted],groups,[])[0].unmatched,/후보 검색/);
+const {titleClassFallback}=await import('./web-analysis.mjs');
+assert.ok(titleClassFallback('게임 컨텐츠 기획자').includes('08030205'));
+const gamePosting=sourceRows([
+ '주요업무','프로젝트 소개','회사가 제작하는 2D 액션 게임에 대한 소개입니다.',
+ '[합류하게 될 팀은 이런 업무를 하고 있어요]','던전과 몬스터를 기획하는 팀입니다.',
+ '[합류하면 하게 될 업무를 소개해 드려요]','던전 시스템과 몬스터 콘텐츠를 기획합니다.',
+ '자격요건','게임 콘텐츠 기획 경험을 보유하신 분'
+].join('\n'));
+assert.deepEqual(mappingDuties(gamePosting.cells,['1.1.7'],{singleRole:true}).map(d=>d.key),['7.1']);

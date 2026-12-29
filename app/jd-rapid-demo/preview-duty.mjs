@@ -1,4 +1,5 @@
 import {solar} from './run.mjs';
+import {nearOcrDuplicate} from './mapping-input.mjs';
 
 const heading=/^(?:주요\s*업무|담당\s*업무|업무\s*내용|responsibilities|duties)(?=\s|[:：|]|$)/iu;
 const other=/^(?:자격\s*(?:요건|사항)|우대\s*(?:조건|요건|사항)|지원\s*자격|근무\s*조건|복리\s*후생|회사\s*소개|포지션\s*개요)(?=\s|[:：|]|$)/u;
@@ -50,6 +51,29 @@ export function mergePreviewLines(...texts){
    if(!lines.has(key))lines.set(key,trimmed);
  }
  return [...lines.values()].join('\n');
+}
+
+export function cleanOcrText(text){
+ const kept=[],seen=new Set();
+ for(const [line,raw] of text.split('\n').entries()){
+   const excerpt=raw.trim();
+   if(!excerpt)continue;
+   const signature=excerpt.normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+   const korean=(signature.match(/[가-힣]/gu)||[]).length;
+   const punctuation=(excerpt.match(/[^\p{L}\p{N}\s]/gu)||[]).length;
+   const broken=!signature||/^[으읏음]$/u.test(signature)||/^\p{Script=Hangul}{1,2}$/u.test(signature)&&!korean
+     ||signature.length<=2&&punctuation>=2
+     ||signature.length>=12&&korean>0&&korean/signature.length<0.3&&punctuation>=4;
+   if(broken||seen.has(signature))continue;
+   const previous=kept.at(-1);
+   if(previous&&line-previous.line<=2&&nearOcrDuplicate(previous.signature,signature)){
+     kept.pop();
+     seen.delete(previous.signature);
+   }
+   kept.push({excerpt,signature,line});
+   seen.add(signature);
+ }
+ return kept.map(row=>row.excerpt).join('\n');
 }
 
 export async function judgeDuties(text,call=solar){

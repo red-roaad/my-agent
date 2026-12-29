@@ -18,8 +18,12 @@ article{background:white;border:1px solid #dce3eb;border-radius:17px;margin:24px
 @keyframes pulse{to{background:#e1effc}}
 #roleView select{max-width:100%;width:100%;padding:12px;border:1px solid #b8cbd8;background:white;color:inherit;border-radius:8px;font:inherit}
 #roleView details{padding:8px 0;border-bottom:1px solid #e6ebef}
-#roleView summary{font-weight:600}#roleView p{margin:6px 0;font-size:14px}
+#roleView h4{margin:8px 0 2px}#roleView ul{margin:0 0 8px;padding-inline-start:22px}#roleView summary{font-weight:600}#roleView p{margin:6px 0;font-size:14px}
 #roleView .review{color:#8a4a16}
+#roleView .reviewDetails{border-bottom:0}
+#roleView .reviewDetails>summary{color:#087563}
+#roleView .reviewDetails>summary::before{content:'▸';display:inline-block;margin-right:6px}
+#roleView .reviewDetails[open]>summary::before{transform:rotate(90deg)}
 </style>
 <header><nav><div class="brand"><svg width="32" height="32" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#087967"/><path d="M8 10h15M8 16h10M8 22h6" stroke="white" stroke-width="2.6" stroke-linecap="round"/><circle cx="23" cy="22" r="3" fill="#8bf2cc"/></svg>JD Lens</div><small>Solar Mini 4.5　/　NCS 훈련기준 2026.04 · 능력단위 2025.12</small></nav></header>
 <main><h1>채용공고 분석</h1><p>공고의 주요 업무를 추출하고 업무별 NCS 능력단위를 확인하세요.</p>
@@ -47,7 +51,18 @@ function render(d,example){
  const stats=el(panel,'details');
  el(stats,'summary','토큰 사용량 · '+(d.tokens.total?.toLocaleString()??'미보고')+' 토큰');
  d.requests.forEach((r,i)=>el(stats,'p',['직무 분리','매핑','검수'][i]+' · 입력 '+(r.usage?.prompt_tokens??'—')+' / 출력 '+(r.usage?.completion_tokens??'—')));
- for(const w of [...d.warnings,...(d.audit.omissions||[])])el(panel,'p',w,'review');
+ const warnings=d.warnings||[];
+ const findings=d.audit?.omissions||[];
+ if(warnings.length||findings.length){
+   const issues=el(panel,'details','','reviewDetails');
+   el(issues,'summary','오류 및 검수 지적 ('+(warnings.length+findings.length)+'건)');
+   for(const [label,entries] of [['처리 경고',warnings],['검수 지적',findings]]){
+     if(!entries.length)continue;
+     el(issues,'h4',label+' '+entries.length+'건');
+     const list=el(issues,'ul');
+     for(const entry of entries)el(list,'li',entry,'review');
+   }
+ }
  const select=el(panel,'select');select.setAttribute('aria-label','모집 직무 선택');
  el(select,'option','전체 직무 ('+d.roles.length+')').value='';
  const label=r=>[r.team,r.name,r.location].filter(Boolean).join(' · ');
@@ -57,10 +72,25 @@ function render(d,example){
    info.replaceChildren();
    const selected=Number(select.value);
    for(const r of d.roles.filter(r=>!selected||r.roleId===selected)){
-     const section=el(info,'details');section.open=!!selected;
+     const section=el(info,'details');section.open=!!selected||d.roles.length===1;
      el(section,'summary',label(r)+' · '+r.review.verdict);
-     el(section,'p',r.requirements);
-     el(section,'p','검수 의견 · '+r.review.reason,'review');
+     if(r.requirements)el(section,'p',r.requirements);
+     for(const [title,skills] of [['필수 역량',r.requiredSkills],['우대 역량',r.preferredSkills]]){
+       if(!skills)continue;
+       el(section,'h4',title);
+       if(!skills.length){el(section,'p','원문에서 확인된 항목 없음','quiet');continue}
+       const list=el(section,'ul');
+       for(const skill of skills){
+         const item=el(list,'li');
+         el(item,'b',skill.name);
+         el(item,'p',skill.evidence,'quiet');
+       }
+     }
+     if(r.review.reason){
+       const review=el(section,'details','','reviewDetails');
+       el(review,'summary','검수 의견');
+       el(review,'p',r.review.reason,'review');
+     }
    }
    const filter=r=>!selected||r.roleId===selected;
    renderRows({...d,rows:d.rows.filter(filter),blocks:d.blocks.filter(filter)});
@@ -141,6 +171,18 @@ function renderRows(d){
    for(const {row,excerpt} of more){
      const example=el(examples,'li',excerpt);
      if(row.reason&&row.reason!=='Solar가 이 업무 블록에 연결한 공식 능력단위')el(example,'p',row.reason);
+   }
+ }
+ const unmatched=d.rows.filter(row=>!row.id);
+ if(unmatched.length){
+   const details=el(panel,'details','','all');
+   details.open=!ranked.length;
+   el(details,'summary','미배정 업무 및 사유 ('+unmatched.length+'건)');
+   const items=el(details,'ul');
+   for(const row of unmatched){
+     const item=el(items,'li');
+     el(item,'b',activityText(row));
+     el(item,'p',row.reason||'저장된 미배정 사유가 없습니다.');
    }
  }
  if(!d.rows.length)return;

@@ -30,3 +30,19 @@ assert.equal((await judgeDuties('서비스 개편 업무',async(_stage,_prompt,{
  return {status:'sufficient',evidence:[1]};
 })).status,'sufficient');
 assert.equal(mergePreviewLines('업무   내용\n원문','업무 내용\n추가 인식'), '업무   내용\n원문\n추가 인식');
+const {cleanOcrText}=await import('./preview-duty.mjs');
+assert.equal(cleanOcrText([
+ '담당업무',
+ '-클로벌 시장 및 소비자 트렌드 분석을 통한 상품 전략 및 연간 신제품 로드맵 수립',
+ 'ㅡ 시제포이 BME 서브 HIS! 5% Ol lI +13) XH2E 718)',
+ '-글로벌 시장 및 소비자 트렌드 분석을 통한 상품 전략 및 연간 신제품 로드맵 수립',
+ '으',
+ 'OEM·ODM',
+ '경력 5년 이상',
+ '경력  5년 이상'
+].join('\n')),[
+ '담당업무',
+ '-글로벌 시장 및 소비자 트렌드 분석을 통한 상품 전략 및 연간 신제품 로드맵 수립',
+ 'OEM·ODM',
+ '경력 5년 이상'
+].join('\n'));
